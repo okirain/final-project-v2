@@ -239,6 +239,8 @@
 \usepackage{array}
 \usepackage{indentfirst}
 \usepackage{microtype}
+% Halaman lampiran dicetak landscape agar baris kode panjang tidak terpotong.
+\usepackage{pdflscape}
 
 % Alinea rata kiri-kanan, awal alinea menjorok 1,27 cm (sama dengan templat)
 \setlength{\parindent}{1.27cm}
@@ -579,21 +581,60 @@ Lambang & Kuantitas & Satuan \\
 \endhead
 \bottomrule\noalign{}
 \endlastfoot
-\(A\) & Luas penampang & m² \\
-\(D_v\) & Diameter ruang uap & m \\
-\(f\) & Faktor gesek Darcy & -- \\
-\(g_{\mathrm{eff}}\) & Percepatan efektif & m/s² \\
+\(A_v\) & Luas penampang inti uap & m² \\
+\(A_w\) & Luas penampang aliran wick & m² \\
+\(Bo\) & Bilangan Bond & -- \\
+\(C_i\) & Kapasitas panas node dinding & J/K \\
+\(C_w\) & Konstanta korelasi Tien--Chung & -- \\
+\(D\) & Diameter & m \\
+\(d\) & Diameter kawat layar & m \\
+\(d_p\) & Diameter partikel sinter & m \\
+\(g\) & Percepatan gravitasi & m/s² \\
+\(G_{\mathrm{rad}}\) & Konduktansi radial dinding--uap & W/K \\
+\(G_{\mathrm{sink}}\) & Konduktansi ke sink eksternal & W/K \\
 \(h_{fg}\) & Kalor laten penguapan & J/kg \\
-\(K\) & Permeabilitas sumbu kapiler & m² \\
-\(L\) & Panjang pipa kalor & m \\
-\(\dot m\) & Laju aliran massa & kg/s \\
-\(P\) & Tekanan & Pa \\
-\(Q\) & Laju transportasi kalor & W \\
-\(r_c\) & Jari-jari pori efektif & m \\
-\(R_c\) & Resistansi termal kondenser & K/W \\
+\(K\) & Permeabilitas wick & m² \\
+\(k_{\mathrm{eff}}\) & Konduktivitas termal efektif wick & W/(m·K) \\
+\(k_l\) & Konduktivitas termal cairan & W/(m·K) \\
+\(k_s\) & Konduktivitas termal material wick & W/(m·K) \\
+\(k_w\) & Konduktivitas termal dinding & W/(m·K) \\
+\(L\) & Panjang \emph{heat pipe} & m \\
+\(L_a\) & Panjang bagian adiabatik & m \\
+\(L_c\) & Panjang bagian kondensor & m \\
+\(L_e\) & Panjang bagian evaporator & m \\
+\(\ell_{\mathrm{eff}}\) & Panjang efektif \emph{heat pipe} & m \\
+\(\dot{m}\) & Laju aliran massa & kg/s \\
+\(M_w\) & Massa molar fluida kerja & kg/mol \\
+\(N\) & Kerapatan kawat layar per arah & kawat/m \\
+\(p\) & Tekanan & Pa \\
+\(p_{\mathrm{sat}}\) & Tekanan saturasi & Pa \\
+\(P_{\mathrm{pompa}}\) & Daya pompa & W \\
+\(q_i\) & Sumber panas pada node & W \\
+\(Q\) & Daya (laju transportasi kalor) & W \\
+\(r_b\) & Jari-jari gelembung nukleasi kritis & m \\
+\(r_{\mathrm{eff}}\) & Jari-jari pori efektif wick & m \\
+\(r_i\) & Jari-jari dalam dinding & m \\
+\(r_o\) & Jari-jari luar dinding & m \\
+\(r_v\) & Jari-jari inti uap & m \\
+\(R_{eq}\) & Resistansi termal ekuivalen & K/W \\
+\(R_g\) & Konstanta gas spesifik fluida kerja & J/(kg·K) \\
+\(R_u\) & Konstanta gas universal & J/(mol·K) \\
+\(Re_v\) & Bilangan Reynolds aliran uap & -- \\
+\(t\) & Waktu (transien) atau lebar celah annular & s atau m \\
 \(T\) & Temperatur & K \\
-\(u\) & Kecepatan uap & m/s \\
-\(x\) & Koordinat aksial & m \\
+\(T_b\) & Titik didih normal & K \\
+\(T_c\) & Suhu kritis & K \\
+\(T_m\) & Titik leleh & K \\
+\(T_{\mathrm{sink}}\) & Suhu sink eksternal & K \\
+\(T_v\) & Suhu uap & K \\
+\(We\) & Bilangan Weber & -- \\
+\(\Delta p\) & Penurunan tekanan & Pa \\
+\(\Delta p_{c,\max}\) & Tekanan kapiler maksimum & Pa \\
+\(\Delta p_g\) & Penurunan tekanan akibat gravitasi & Pa \\
+\(\Delta p_l\) & Penurunan tekanan aliran cair & Pa \\
+\(\Delta p_v\) & Penurunan tekanan aliran uap & Pa \\
+\(\Delta T\) & Beda suhu & K \\
+\(\Delta z\) & Panjang volume hingga node & m \\
 \end{longtable}
 }
 
@@ -607,31 +648,64 @@ Lambang & Kuantitas & Satuan \\
 \endhead
 \bottomrule\noalign{}
 \endlastfoot
-\(\theta\) & Sudut kontak atau kemiringan, sesuai konteks & ° \\
+\(\gamma\) & Rasio kalor spesifik uap (\(c_p/c_v\)) & -- \\
+\(\varepsilon\) & Porositas wick & -- \\
+\(\eta\) & Efisiensi pompa & -- \\
+\(\theta\) & Sudut kontak atau kemiringan, sesuai konteks & rad atau
+° \\
 \(\mu\) & Viskositas dinamis & Pa·s \\
-\(\rho\) & Densitas & kg/m³ \\
+\(\rho\) & Massa jenis & kg/m³ \\
 \(\sigma\) & Tegangan permukaan & N/m \\
+\(\tau\) & Fraksi suhu ternormalisasi (\(T/T_{\mathrm{nom}}\)) & -- \\
 \end{longtable}
 }
 
-\textbf{Subskrip dan Singkatan}
+\textbf{Subskrip}
 
 {\def\LTcaptype{none} % do not increment counter
 \begin{longtable}[]{@{}cl@{}}
 \toprule\noalign{}
-Lambang & Deskripsi \\
+Subskrip & Deskripsi \\
 \midrule\noalign{}
 \endhead
 \bottomrule\noalign{}
 \endlastfoot
 \(c\) & Kondenser atau kapiler, sesuai konteks \\
 \(e\) & Evaporator \\
+\(\mathrm{eff}\) & Efektif \\
+\(g\) & Gravitasi \\
+\(i,\,j\) & Indeks node \\
 \(l\) & Fasa cair \\
+\(\max\) & Nilai maksimum \\
+\(o\) & Sisi luar \\
 \(v\) & Fasa uap \\
+\(w\) & Wick \\
+\end{longtable}
+}
+
+\textbf{Singkatan}
+
+{\def\LTcaptype{none} % do not increment counter
+\begin{longtable}[]{@{}cl@{}}
+\toprule\noalign{}
+Singkatan & Deskripsi \\
+\midrule\noalign{}
+\endhead
+\bottomrule\noalign{}
+\endlastfoot
 CFD & \emph{Computational Fluid Dynamics} \\
-HPCR & \emph{Heat Pipe Cooled Reactor} \\
+EM & Elektromagnetik \\
+FMEA & \emph{Failure Mode and Effects Analysis} \\
+ISR & \emph{Indonesian Space Reactor} \\
+KRUSTY & \emph{Kilowatt Reactor Using Stirling TechnologY} \\
+MCNP & \emph{Monte Carlo N-Particle} \\
+MTBF & \emph{Mean Time Between Failures} \\
+Na-78K & Paduan natrium--kalium (NaK) dengan 78\% K \\
 NIM & Nomor Induk Mahasiswa \\
+OpenMC & \emph{Open-source Monte Carlo} \\
+RK4 & \emph{Runge--Kutta} orde empat \\
 UGM & Universitas Gadjah Mada \\
+UN & Uranium Nitrida \\
 \end{longtable}
 }
 
@@ -802,8 +876,9 @@ Batasan masalah dalam penelitian ini adalah:
   pada layar (\emph{screen}), serbuk sinter (\emph{sintered powder}),
   dan celah annular dengan permukaan berpori halus.
 \item
-  Rentang operasi dibatasi pada 900--1200 K untuk ISR dan 500--800 °C
-  untuk validasi KRUSTY.
+  Rentang operasi dibatasi pada 900--1200 K untuk ISR, sedangkan
+  validasi KRUSTY memakai asersi kuantitatif pada 550--800 °C; titik 500
+  °C diperlakukan sebagai titik operasi di bawah limit (bukan asersi).
 \item
   Validasi menggunakan data yang didigitalisasi dari literatur; ketidak-
   pastian digitalisasi diperhitungkan dalam analisis galat.
@@ -1985,26 +2060,55 @@ pengguna dapat menulis kode sesingkat:
 Data validasi dikumpulkan dari literatur dan disimpan pada
 \texttt{data/benchmark.csv}. Nilai limit KRUSTY didigitalisasi dari
 Gambar 7 Poston dkk. (2020), yang memuat kurva limit viskos, sonik, dan
-\emph{flooding} beserta titik operasi pada \(T=0{,}7\), 0,9, 1,0, dan
-nominal {[}\citeproc{ref-poston2020results}{5}{]}. Ketidakpastian
-digitalisasi diperkirakan 5--10\% tergantung kemiringan kurva. Data
-Walker dkk. diambil dari Tabel 4 dan Tabel 5 publikasi mereka
+\emph{flooding} beserta titik operasi pada fraksi suhu ternormalisasi
+\(\tau=T/T_{\mathrm{nom}}\), dengan \(T_{\mathrm{nom}}=1073{,}15\) K
+(\(\approx 800\) °C): yaitu \(\tau\approx0{,}7\) (500 °C),
+\(\approx0{,}9\) (700 °C), \(1{,}0\) (800 °C), dan titik nominal 310 W
+{[}\citeproc{ref-poston2020results}{5}{]}. Ketidakpastian digitalisasi
+diperkirakan 5--10\% tergantung kemiringan kurva. Data Walker dkk.
+diambil dari Tabel 4 dan Tabel 5 publikasi mereka
 {[}\citeproc{ref-walker2013}{12}{]}.
 
-\begin{longtable}[]{@{}llrrr@{}}
+\begin{longtable}[]{@{}
+  >{\raggedright\arraybackslash}p{(\linewidth - 8\tabcolsep) * \real{0.1818}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 8\tabcolsep) * \real{0.1591}}
+  >{\raggedleft\arraybackslash}p{(\linewidth - 8\tabcolsep) * \real{0.2045}}
+  >{\raggedleft\arraybackslash}p{(\linewidth - 8\tabcolsep) * \real{0.2045}}
+  >{\raggedleft\arraybackslash}p{(\linewidth - 8\tabcolsep) * \real{0.2500}}@{}}
 \caption{Titik benchmark yang digunakan untuk
 validasi.}\label{tbl-bench}\tabularnewline
 \toprule\noalign{}
-Sumber & Kasus & \(T\) (°C) & \(Q\) (W) & \(u_Q\) (W) \\
+\begin{minipage}[b]{\linewidth}\raggedright
+Sumber
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Kasus
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedleft
+\(T\) (°C)
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedleft
+\(Q\) (W)
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedleft
+\(u_Q\) (W)
+\end{minipage} \\
 \midrule\noalign{}
 \endfirsthead
 \toprule\noalign{}
-Sumber & Kasus & \(T\) (°C) & \(Q\) (W) & \(u_Q\) (W) \\
+\begin{minipage}[b]{\linewidth}\raggedright
+Sumber
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Kasus
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedleft
+\(T\) (°C)
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedleft
+\(Q\) (W)
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedleft
+\(u_Q\) (W)
+\end{minipage} \\
 \midrule\noalign{}
 \endhead
 \bottomrule\noalign{}
 \endlastfoot
-Gibson dkk. (2020) & Limit KRUSTY & 500 & 30 & 5 \\
+Gibson dkk. (2020) & Titik operasi KRUSTY (\(\tau\approx0{,}7\)) & 500 &
+30 & 5 \\
 Gibson dkk. (2020) & Limit KRUSTY & 550 & 200 & 20 \\
 Gibson dkk. (2020) & Limit KRUSTY & 600 & 300 & 30 \\
 Gibson dkk. (2020) & Limit KRUSTY & 700 & 500 & 50 \\
@@ -2053,13 +2157,18 @@ fluida, bukan korelasi \emph{flooding} pertama-prinsip.
 \section{Model Walker}\label{model-walker}
 
 \emph{Heat pipe} arterial \emph{self-venting} Walker dkk. memiliki
-diameter luar 1,91 cm, panjang 1 m, dan diuji pada 725 °C dengan elevasi
-lawan 0,25 cm {[}\citeproc{ref-walker2013}{12}{]}. Model menggunakan
-wick arterial dengan \(K=10^{-7}\) m\(^2\) dan
-\(r_{\mathrm{eff}}=0{,}35\) mm. Sudut orientasi diatur sangat kecil
-(\(\sin\theta=0{,}0025\)) agar sesuai dengan head hidrostatik elevasi
-0,25 cm, bukan orientasi vertikal penuh. Validasi ini menguji limit
-\emph{entrainment} pada rezim permeabilitas tinggi.
+diameter luar 1,91 cm dan panjang 1 m, diuji pada 725 °C dengan elevasi
+lawan 0,25 cm {[}\citeproc{ref-walker2013}{12}{]}. Geometri model: tebal
+dinding 0,90 mm (\(r_o=9{,}55\) mm, \(r_i=8{,}65\) mm), tebal wick
+arterial 0,50 mm sehingga \(r_v=8{,}15\) mm, dengan panjang
+evaporator/adiabatik/kondensor \(L_e=0{,}25\), \(L_a=0{,}30\), dan
+\(L_c=0{,}45\) m. Wick arterial dimodelkan dengan \(K=10^{-7}\) m\(^2\),
+\(r_{\mathrm{eff}}=0{,}35\) mm, dan \(\varepsilon=0{,}70\). Sudut
+orientasi diatur sangat kecil (\(\sin\theta=0{,}0025\)) agar sesuai
+dengan head hidrostatik elevasi 0,25 cm, bukan orientasi vertikal penuh.
+Validasi ini menguji limit \emph{entrainment} pada rezim permeabilitas
+tinggi; model menghasilkan \(Q_{\mathrm{model}}=2897{,}8\) W dengan
+\emph{entrainment} sebagai pengendali.
 
 \section{Model ISR Mark 2}\label{model-isr-mark-2}
 
@@ -2067,8 +2176,14 @@ Untuk retrofit, \emph{heat pipe} harus muat di dalam kanal renium yang
 ada. Diameter luar dibatasi 0,6 cm. Tebal dinding ditetapkan 6\% dari
 diameter (0,36 mm) dan tebal wick 8\% (0,48 mm), sehingga jari-jari inti
 uap \(r_v=2{,}16\) mm. Panjang evaporator 0,25 m (setinggi teras aktif),
-adiabatik 0,30 m, dan kondensor 0,45 m. Suhu sink 600 K digunakan untuk
-perhitungan limit; suhu uap divariasikan 900--1200 K.
+adiabatik 0,30 m, dan kondensor 0,45 m. Suhu uap divariasikan 900--1200
+K; persamaan limit (mis. Persamaan~\ref{eq-viscous},
+Persamaan~\ref{eq-sonic}, Persamaan~\ref{eq-entrainment},
+Persamaan~\ref{eq-boiling}) hanya bergantung pada \(T_v\), bukan pada
+\(T_{\mathrm{sink}}\). Suhu sink baru berpengaruh pada model jaringan
+termal tunak/transien; untuk profil suhu pada Gambar~\ref{fig-profil}
+digunakan \(T_{\mathrm{sink}}=1150\) K agar kondensor dinding berada di
+sekitar 887 °C pada 1,0 kW.
 
 Tiga jenis wick dibandingkan:
 
@@ -2206,10 +2321,11 @@ Eksperimen}\label{validasi-model-terhadap-data-eksperimen}
 Hasil validasi terhadap kurva limit KRUSTY ditunjukkan pada
 Gambar~\ref{fig-krusty} dan Tabel~\ref{tbl-valid}. Model mereproduksi
 limit viskos pada suhu rendah dan limit \emph{flooding} pada suhu
-tinggi. Titik 500 °C merupakan titik operasi pada \(T=0{,}7\) yang
-berada di bawah limit; model memprediksi limit viskos 31,0 W, konsisten
-dengan titik operasi 30 W. Titik 550--800 °C digunakan untuk asersi
-kuantitatif.
+tinggi. Titik 500 °C merupakan titik operasi pada fraksi suhu
+ternormalisasi \(\tau=T/T_{\mathrm{nom}}\approx0{,}7\)
+(\(T_{\mathrm{nom}}=1073{,}15\) K) yang berada di bawah limit; model
+memprediksi limit viskos 31,0 W, konsisten dengan titik operasi 30 W.
+Titik 550--800 °C digunakan untuk asersi kuantitatif.
 
 Galat maksimum pada rentang 550--800 °C adalah \textbf{1,29\%}, jauh di
 bawah batas 15\%. Pada 600, 700, dan 800 °C, limit \emph{flooding} yang
@@ -2579,14 +2695,17 @@ Termal}\label{profil-suhu-dan-kinerja-termal}
 
 Gambar~\ref{fig-profil} menunjukkan profil suhu dinding sepanjang pipa
 untuk KRUSTY pada 310 W dan untuk \emph{heat pipe} ISR 0,6 cm pada 1,0
-kW. Pada KRUSTY, suhu evaporator sekitar 811 °C, adiabatik 808 °C, dan
-kondensor 798 °C, dengan beda suhu total 14,1 K. Profil ISR menunjukkan
-penurunan yang lebih besar di kondensor---sekitar 41 K---karena fluks
-panas per satuan luas lebih tinggi dan koefisien film kondensasi yang
-diasumsikan 5000 W/(m\(^2\)\(\cdot\)K). Penurunan tajam pada awal
-kondensor merupakan konsekuensi diskretisasi peralihan dari konduksi
-wick ke film kondensasi; model 1D terpusat tidak dapat menangkap gradien
-aksial halus di daerah transisi.
+kW. Pada KRUSTY, suhu dinding evaporator sekitar 812 °C dan kondensor
+sekitar 798 °C; bagian adiabatik berada di antara keduanya, dekat suhu
+uap 810,3 °C (sekitar 810 °C), sehingga beda suhu total
+evaporator--kondensor \(812-798{,}4\approx14{,}1\) K. Profil ISR
+dihitung dengan \(T_{\mathrm{sink}}=1150\) K dan \(\dot{Q}=1{,}0\) kW,
+dan menunjukkan penurunan yang lebih besar di kondensor---sekitar 41
+K---karena fluks panas per satuan luas lebih tinggi dan koefisien film
+kondensasi yang diasumsikan 5000 W/(m\(^2\)\(\cdot\)K). Penurunan tajam
+pada awal kondensor merupakan konsekuensi diskretisasi peralihan dari
+konduksi wick ke film kondensasi; model 1D terpusat tidak dapat
+menangkap gradien aksial halus di daerah transisi.
 
 \begin{figure}[htbp]
 
@@ -3038,6 +3157,8 @@ Lavine. {``Fundamentals of Heat and Mass Transfer''} 2007.}
 \end{CSLReferences}
 
 \appendixmode
+\begin{landscape}
+\sloppy
 
 \chapter{LISTING PROGRAM}\label{listing-program}
 
@@ -3200,20 +3321,51 @@ di-\emph{include} oleh modul utama:
 
 \section{Data Benchmark}\label{data-benchmark}
 
-\begin{longtable}[]{@{}lllrrr@{}}
+\begin{longtable}[]{@{}
+  >{\raggedright\arraybackslash}p{(\linewidth - 10\tabcolsep) * \real{0.1538}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 10\tabcolsep) * \real{0.1346}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 10\tabcolsep) * \real{0.1538}}
+  >{\raggedleft\arraybackslash}p{(\linewidth - 10\tabcolsep) * \real{0.1731}}
+  >{\raggedleft\arraybackslash}p{(\linewidth - 10\tabcolsep) * \real{0.1731}}
+  >{\raggedleft\arraybackslash}p{(\linewidth - 10\tabcolsep) * \real{0.2115}}@{}}
 \caption{Data benchmark lengkap
 (\protect\texttt{data/benchmark.csv}).}\label{tbl-benchB}\tabularnewline
 \toprule\noalign{}
-Sumber & Kasus & Fluida & \(T\) (°C) & \(Q\) (W) & \(u_Q\) (W) \\
+\begin{minipage}[b]{\linewidth}\raggedright
+Sumber
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Kasus
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Fluida
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedleft
+\(T\) (°C)
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedleft
+\(Q\) (W)
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedleft
+\(u_Q\) (W)
+\end{minipage} \\
 \midrule\noalign{}
 \endfirsthead
 \toprule\noalign{}
-Sumber & Kasus & Fluida & \(T\) (°C) & \(Q\) (W) & \(u_Q\) (W) \\
+\begin{minipage}[b]{\linewidth}\raggedright
+Sumber
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Kasus
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Fluida
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedleft
+\(T\) (°C)
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedleft
+\(Q\) (W)
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedleft
+\(u_Q\) (W)
+\end{minipage} \\
 \midrule\noalign{}
 \endhead
 \bottomrule\noalign{}
 \endlastfoot
-Gibson dkk. (2020) & Limit KRUSTY & Na & 500 & 30 & 5 \\
+Gibson dkk. (2020) & Titik operasi KRUSTY (\(\tau\approx0{,}7\)) & Na &
+500 & 30 & 5 \\
 Gibson dkk. (2020) & Limit KRUSTY & Na & 550 & 200 & 20 \\
 Gibson dkk. (2020) & Limit KRUSTY & Na & 600 & 300 & 30 \\
 Gibson dkk. (2020) & Limit KRUSTY & Na & 700 & 500 & 50 \\
@@ -3453,6 +3605,9 @@ Keluaran numerik tersimpan pada \texttt{data/results\_summary.json},
 \texttt{data/results\_validation.csv},
 \texttt{data/results\_isr\_feasibility.csv}, dan
 \texttt{data/results\_isr\_options.csv}.
+
+\fussy
+\end{landscape}
 
 
 

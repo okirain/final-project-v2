@@ -1,4 +1,4 @@
-This is XeTeX, Version 3.141592653-2.6-0.999998 (TeX Live 2026) (preloaded format=xelatex 2026.11.28)  28 NOV 2026 17:58
+This is XeTeX, Version 3.141592653-2.6-0.999998 (TeX Live 2026) (preloaded format=xelatex 2026.11.28)  30 NOV 2026 12:12
 entering extended mode
  restricted \write18 enabled.
  %&-line parsing enabled.
@@ -856,7 +856,15 @@ Package: enumitem 2025/02/06 v3.11 Customized lists
 \enitdp@description=\count339
 ) (/home/okirain/.TinyTeX/texmf-dist/tex/latex/tools/indentfirst.sty
 Package: indentfirst 2023/07/02 v1.03 Indent first paragraph (DPC)
-) (/home/okirain/.TinyTeX/texmf-dist/tex/latex/float/float.sty
+) (/home/okirain/.TinyTeX/texmf-dist/tex/latex/pdflscape/pdflscape.sty
+Package: pdflscape 2025-06-23 v0.14 Display of landscape pages in PDF
+ (/home/okirain/.TinyTeX/texmf-dist/tex/latex/pdflscape/pdflscape-nometadata.sty
+Package: pdflscape-nometadata 2025-06-23 v0.14 Display of landscape pages in PDF (HO)
+ (/home/okirain/.TinyTeX/texmf-dist/tex/latex/graphics/lscape.sty
+Package: lscape 2020/05/28 v3.02 Landscape Pages (DPC)
+)
+Package pdflscape Info: Auto-detected driver: dvipdfm (xetex) on input line 98.
+)) (/home/okirain/.TinyTeX/texmf-dist/tex/latex/float/float.sty
 Package: float 2001/11/08 v1.3d Float enhancements (AL)
 \c@float@type=\count340
 \float@exts=\toks31
@@ -990,7 +998,7 @@ Package babel Info: The following font families will use the default
 
 (/home/okirain/.TinyTeX/texmf-dist/tex/generic/babel/locale/en/babel-english.tex)
 Package babel Info: Importing data for 'english'
-(babel)             from babel-en.ini. Reported on input line 32.
+(babel)             from babel-en.ini. Reported on input line 35.
 
 Package fontspec Info: 
 (fontspec)             Language 'English' not explicitly supported within font
@@ -1102,30 +1110,30 @@ Package fontspec Info:
 (fontspec)             Termes/BI/OT:script=latn;language=ENG;+smcp;mapping=tex-text;"
 
 LaTeX Font Info:    Font shape `TU/TeXGyreTermes(3)/m/n' will be
-(Font)              scaled to size 12.0pt on input line 32.
+(Font)              scaled to size 12.0pt on input line 35.
 )
 \openout1 = `skripsi.aux'.
 
-LaTeX Font Info:    Checking defaults for OML/cmm/m/it on input line 392.
-LaTeX Font Info:    ... okay on input line 392.
-LaTeX Font Info:    Checking defaults for OMS/cmsy/m/n on input line 392.
-LaTeX Font Info:    ... okay on input line 392.
-LaTeX Font Info:    Checking defaults for OT1/cmr/m/n on input line 392.
-LaTeX Font Info:    ... okay on input line 392.
-LaTeX Font Info:    Checking defaults for T1/cmr/m/n on input line 392.
-LaTeX Font Info:    ... okay on input line 392.
-LaTeX Font Info:    Checking defaults for TS1/cmr/m/n on input line 392.
-LaTeX Font Info:    ... okay on input line 392.
-LaTeX Font Info:    Checking defaults for TU/lmr/m/n on input line 392.
-LaTeX Font Info:    ... okay on input line 392.
-LaTeX Font Info:    Checking defaults for OMX/cmex/m/n on input line 392.
-LaTeX Font Info:    ... okay on input line 392.
-LaTeX Font Info:    Checking defaults for U/cmr/m/n on input line 392.
-LaTeX Font Info:    ... okay on input line 392.
-LaTeX Font Info:    Checking defaults for PD1/pdf/m/n on input line 392.
-LaTeX Font Info:    ... okay on input line 392.
-LaTeX Font Info:    Checking defaults for PU/pdf/m/n on input line 392.
-LaTeX Font Info:    ... okay on input line 392.
+LaTeX Font Info:    Checking defaults for OML/cmm/m/it on input line 394.
+LaTeX Font Info:    ... okay on input line 394.
+LaTeX Font Info:    Checking defaults for OMS/cmsy/m/n on input line 394.
+LaTeX Font Info:    ... okay on input line 394.
+LaTeX Font Info:    Checking defaults for OT1/cmr/m/n on input line 394.
+LaTeX Font Info:    ... okay on input line 394.
+LaTeX Font Info:    Checking defaults for T1/cmr/m/n on input line 394.
+LaTeX Font Info:    ... okay on input line 394.
+LaTeX Font Info:    Checking defaults for TS1/cmr/m/n on input line 394.
+LaTeX Font Info:    ... okay on input line 394.
+LaTeX Font Info:    Checking defaults for TU/lmr/m/n on input line 394.
+LaTeX Font Info:    ... okay on input line 394.
+LaTeX Font Info:    Checking defaults for OMX/cmex/m/n on input line 394.
+LaTeX Font Info:    ... okay on input line 394.
+LaTeX Font Info:    Checking defaults for U/cmr/m/n on input line 394.
+LaTeX Font Info:    ... okay on input line 394.
+LaTeX Font Info:    Checking defaults for PD1/pdf/m/n on input line 394.
+LaTeX Font Info:    ... okay on input line 394.
+LaTeX Font Info:    Checking defaults for PU/pdf/m/n on input line 394.
+LaTeX Font Info:    ... okay on input line 394.
 
 *geometry* driver: auto-detecting
 *geometry* detected driver: xetex
@@ -1162,13 +1170,13 @@ LaTeX Font Info:    ... okay on input line 392.
 * (1in=72.27pt=25.4mm, 1cm=28.453pt)
 
 LaTeX Font Info:    Overwriting math alphabet `\mathsf' in version `normal'
-(Font)                  OT1/lmss/m/n --> TU/lmss/m/n on input line 392.
+(Font)                  OT1/lmss/m/n --> TU/lmss/m/n on input line 394.
 LaTeX Font Info:    Overwriting math alphabet `\mathsf' in version `bold'
-(Font)                  OT1/lmss/bx/n --> TU/lmss/b/n on input line 392.
+(Font)                  OT1/lmss/bx/n --> TU/lmss/b/n on input line 394.
 LaTeX Font Info:    Overwriting math alphabet `\mathtt' in version `normal'
-(Font)                  OT1/lmtt/m/n --> TU/lmtt/m/n on input line 392.
+(Font)                  OT1/lmtt/m/n --> TU/lmtt/m/n on input line 394.
 LaTeX Font Info:    Overwriting math alphabet `\mathtt' in version `bold'
-(Font)                  OT1/lmtt/m/n --> TU/lmtt/b/n on input line 392.
+(Font)                  OT1/lmtt/m/n --> TU/lmtt/b/n on input line 394.
 
 Package fontspec Info: 
 (fontspec)             latinmodern-math scale = 1.044079857679383.
@@ -1196,7 +1204,7 @@ Package fontspec Info:
 (fontspec)             <->s*[1.044079857679383]"[latinmodern-math.otf]/OT:script=math;language=dflt;"
 
 LaTeX Font Info:    Font shape `TU/latinmodern-math.otf(0)/m/n' will be
-(Font)              scaled to size 12.52899pt on input line 392.
+(Font)              scaled to size 12.52899pt on input line 394.
 
 Package fontspec Info: 
 (fontspec)             latinmodern-math scale = 1.044079857679383.
@@ -1232,15 +1240,15 @@ Package fontspec Info:
 (fontspec)             <->s*[1.044079857679383]"[latinmodern-math.otf]/OT:script=math;language=dflt;"
 
 LaTeX Font Info:    Font shape `TU/latinmodern-math.otf(1)/m/n' will be
-(Font)              scaled to size 12.52899pt on input line 392.
+(Font)              scaled to size 12.52899pt on input line 394.
 LaTeX Font Info:    Encoding `OT1' has changed to `TU' for symbol font
-(Font)              `operators' in the math version `normal' on input line 392.
+(Font)              `operators' in the math version `normal' on input line 394.
 LaTeX Font Info:    Overwriting symbol font `operators' in version `normal'
-(Font)                  OT1/lmr/m/n --> TU/latinmodern-math.otf(1)/m/n on input line 392.
+(Font)                  OT1/lmr/m/n --> TU/latinmodern-math.otf(1)/m/n on input line 394.
 LaTeX Font Info:    Encoding `OT1' has changed to `TU' for symbol font
-(Font)              `operators' in the math version `bold' on input line 392.
+(Font)              `operators' in the math version `bold' on input line 394.
 LaTeX Font Info:    Overwriting symbol font `operators' in version `bold'
-(Font)                  OT1/lmr/bx/n --> TU/latinmodern-math.otf(1)/b/n on input line 392.
+(Font)                  OT1/lmr/bx/n --> TU/latinmodern-math.otf(1)/b/n on input line 394.
 
 Package fontspec Info: 
 (fontspec)             latinmodern-math scale = 1.044079857679383.
@@ -1306,13 +1314,13 @@ Package fontspec Info:
 (fontspec)             <->s*[1.044184265665151]"[latinmodern-math.otf]/OT:script=math;language=dflt;"
 
 LaTeX Font Info:    Encoding `OMS' has changed to `TU' for symbol font
-(Font)              `symbols' in the math version `normal' on input line 392.
+(Font)              `symbols' in the math version `normal' on input line 394.
 LaTeX Font Info:    Overwriting symbol font `symbols' in version `normal'
-(Font)                  OMS/lmsy/m/n --> TU/latinmodern-math.otf(2)/m/n on input line 392.
+(Font)                  OMS/lmsy/m/n --> TU/latinmodern-math.otf(2)/m/n on input line 394.
 LaTeX Font Info:    Encoding `OMS' has changed to `TU' for symbol font
-(Font)              `symbols' in the math version `bold' on input line 392.
+(Font)              `symbols' in the math version `bold' on input line 394.
 LaTeX Font Info:    Overwriting symbol font `symbols' in version `bold'
-(Font)                  OMS/lmsy/b/n --> TU/latinmodern-math.otf(2)/b/n on input line 392.
+(Font)                  OMS/lmsy/b/n --> TU/latinmodern-math.otf(2)/b/n on input line 394.
 
 Package fontspec Info: 
 (fontspec)             latinmodern-math scale = 1.044079857679383.
@@ -1372,20 +1380,20 @@ Package fontspec Info:
 (fontspec)             <->s*[1.043975449693615]"[latinmodern-math.otf]/OT:script=math;language=dflt;"
 
 LaTeX Font Info:    Encoding `OMX' has changed to `TU' for symbol font
-(Font)              `largesymbols' in the math version `normal' on input line 392.
+(Font)              `largesymbols' in the math version `normal' on input line 394.
 LaTeX Font Info:    Overwriting symbol font `largesymbols' in version `normal'
-(Font)                  OMX/lmex/m/n --> TU/latinmodern-math.otf(3)/m/n on input line 392.
+(Font)                  OMX/lmex/m/n --> TU/latinmodern-math.otf(3)/m/n on input line 394.
 LaTeX Font Info:    Encoding `OMX' has changed to `TU' for symbol font
-(Font)              `largesymbols' in the math version `bold' on input line 392.
+(Font)              `largesymbols' in the math version `bold' on input line 394.
 LaTeX Font Info:    Overwriting symbol font `largesymbols' in version `bold'
-(Font)                  OMX/lmex/m/n --> TU/latinmodern-math.otf(3)/b/n on input line 392.
-LaTeX Info: Redefining \microtypecontext on input line 392.
-Package microtype Info: Applying patch `item' on input line 392.
-Package microtype Info: Applying patch `toc' on input line 392.
-Package microtype Info: Applying patch `eqnum' on input line 392.
-Package microtype Info: Applying patch `footnote' on input line 392.
-Package microtype Info: Applying patch `verbatim' on input line 392.
-LaTeX Info: Redefining \microtypesetup on input line 392.
+(Font)                  OMX/lmex/m/n --> TU/latinmodern-math.otf(3)/b/n on input line 394.
+LaTeX Info: Redefining \microtypecontext on input line 394.
+Package microtype Info: Applying patch `item' on input line 394.
+Package microtype Info: Applying patch `toc' on input line 394.
+Package microtype Info: Applying patch `eqnum' on input line 394.
+Package microtype Info: Applying patch `footnote' on input line 394.
+Package microtype Info: Applying patch `verbatim' on input line 394.
+LaTeX Info: Redefining \microtypesetup on input line 394.
 Package microtype Info: Character protrusion enabled (level 2).
 Package microtype Info: Using protrusion set `basicmath'.
 Package microtype Info: No adjustment of tracking.
@@ -1399,54 +1407,54 @@ Package caption Info: Begin \AtBeginDocument code.
 Package caption Info: float package is loaded.
 Package caption Info: hyperref package is loaded.
 Package caption Info: End \AtBeginDocument code.
-Package hyperref Info: Link coloring OFF on input line 392.
+Package hyperref Info: Link coloring OFF on input line 394.
 Package babel Info: Main language set to 'indonesian'.
 LaTeX Font Info:    Font shape `TU/TeXGyreTermes(2)/b/n' will be
-(Font)              scaled to size 12.0pt on input line 403.
+(Font)              scaled to size 12.0pt on input line 405.
 File: figures/Lambang-UGM-hitam.png Graphic file (type bmp)
 <figures/Lambang-UGM-hitam.png>
 [1
 
 ]
 LaTeX Font Info:    Font shape `TU/latinmodern-math.otf(1)/m/n' will be
-(Font)              scaled to size 8.77028pt on input line 439.
+(Font)              scaled to size 8.77028pt on input line 441.
 LaTeX Font Info:    Font shape `TU/latinmodern-math.otf(1)/m/n' will be
-(Font)              scaled to size 6.2645pt on input line 439.
-LaTeX Font Info:    Trying to load font information for OML+lmm on input line 439.
+(Font)              scaled to size 6.2645pt on input line 441.
+LaTeX Font Info:    Trying to load font information for OML+lmm on input line 441.
  (/home/okirain/.TinyTeX/texmf-dist/tex/latex/lm/omllmm.fd
 File: omllmm.fd 2015/05/01 v1.6.1 Font defs for Latin Modern
 )
 LaTeX Font Info:    Font shape `TU/latinmodern-math.otf(2)/m/n' will be
-(Font)              scaled to size 12.53027pt on input line 439.
+(Font)              scaled to size 12.53027pt on input line 441.
 LaTeX Font Info:    Font shape `TU/latinmodern-math.otf(2)/m/n' will be
-(Font)              scaled to size 8.77118pt on input line 439.
+(Font)              scaled to size 8.77118pt on input line 441.
 LaTeX Font Info:    Font shape `TU/latinmodern-math.otf(2)/m/n' will be
-(Font)              scaled to size 6.26514pt on input line 439.
+(Font)              scaled to size 6.26514pt on input line 441.
 LaTeX Font Info:    Font shape `TU/latinmodern-math.otf(3)/m/n' will be
-(Font)              scaled to size 12.52771pt on input line 439.
+(Font)              scaled to size 12.52771pt on input line 441.
 LaTeX Font Info:    Font shape `TU/latinmodern-math.otf(3)/m/n' will be
-(Font)              scaled to size 8.76938pt on input line 439.
+(Font)              scaled to size 8.76938pt on input line 441.
 LaTeX Font Info:    Font shape `TU/latinmodern-math.otf(3)/m/n' will be
-(Font)              scaled to size 6.26385pt on input line 439.
-LaTeX Font Info:    Trying to load font information for U+msa on input line 439.
+(Font)              scaled to size 6.26385pt on input line 441.
+LaTeX Font Info:    Trying to load font information for U+msa on input line 441.
  (/home/okirain/.TinyTeX/texmf-dist/tex/latex/amsfonts/umsa.fd
 File: umsa.fd 2013/01/14 v3.01 AMS symbols A
 ) (/home/okirain/.TinyTeX/texmf-dist/tex/latex/microtype/mt-msa.cfg
 File: mt-msa.cfg 2006/02/04 v1.1 microtype config. file: AMS symbols (a) (RS)
 )
-LaTeX Font Info:    Trying to load font information for U+msb on input line 439.
+LaTeX Font Info:    Trying to load font information for U+msb on input line 441.
  (/home/okirain/.TinyTeX/texmf-dist/tex/latex/amsfonts/umsb.fd
 File: umsb.fd 2013/01/14 v3.01 AMS symbols B
 ) (/home/okirain/.TinyTeX/texmf-dist/tex/latex/microtype/mt-msb.cfg
 File: mt-msb.cfg 2005/06/01 v1.0 microtype config. file: AMS symbols (b) (RS)
 )
 LaTeX Font Info:    Font shape `TU/TeXGyreTermes(2)/m/n' will be
-(Font)              scaled to size 10.95pt on input line 465.
+(Font)              scaled to size 10.95pt on input line 467.
  [2
 
 ]
 LaTeX Font Info:    Font shape `TU/TeXGyreTermes(2)/m/it' will be
-(Font)              scaled to size 12.0pt on input line 493.
+(Font)              scaled to size 12.0pt on input line 495.
  [3
 
 ] [4
@@ -1479,20 +1487,20 @@ LaTeX Font Info:    Font shape `TU/TeXGyreTermes(2)/m/it' will be
 
 ]
 LaTeX Font Info:    Font shape `TU/TeXGyreTermes(1)/m/n' will be
-(Font)              scaled to size 12.0pt on input line 585.
+(Font)              scaled to size 12.0pt on input line 593.
 LaTeX Font Info:    Font shape `TU/TeXGyreTermes(1)/m/n' will be
-(Font)              scaled to size 8.4pt on input line 585.
+(Font)              scaled to size 8.4pt on input line 593.
 LaTeX Font Info:    Font shape `TU/TeXGyreTermes(1)/m/n' will be
-(Font)              scaled to size 6.0pt on input line 585.
+(Font)              scaled to size 6.0pt on input line 593.
  [12
 
 
-] [13]
+] [13] [14] [15]
 LaTeX Font Info:    Font shape `TU/TeXGyreTermes(2)/b/it' will be
-(Font)              scaled to size 12.0pt on input line 663.
- [14
+(Font)              scaled to size 12.0pt on input line 737.
+ [16
 
-] [15
+] [17
 
 ]
 \bbl@ensure@indonesian {Bab} BAB~I.
@@ -1500,246 +1508,200 @@ LaTeX Font Info:    Font shape `TU/TeXGyreTermes(2)/b/it' will be
 
 
 ] [2]
-Underfull \hbox (badness 1810) in paragraph at lines 856--860
+Underfull \hbox (badness 1810) in paragraph at lines 931--935
 []\TU/TeXGyreTermes(2)/b/n/12 Manfaat strategis: \TU/TeXGyreTermes(2)/m/n/12 memperkuat kapasitas riset teknologi nuklir luar
  []
 
-[3]
+[3] [4]
 \bbl@ensure@indonesian {Bab} BAB~II.
-[4
+[5
 
-] [5] [6] [7] [8] [9]
+] [6] [7] [8] [9] [10]
 \bbl@ensure@indonesian {Bab} BAB~III.
-[10
+[11
 
-] [11] [12] [13] [14] [15] [16] [17] [18] [19]
+] [12] [13] [14] [15] [16] [17] [18] [19] [20]
 LaTeX Font Info:    Font shape `TU/TeXGyreTermes(1)/b/n' will be
-(Font)              scaled to size 11.71362pt on input line 1770.
+(Font)              scaled to size 11.71362pt on input line 1845.
 LaTeX Font Info:    Font shape `TU/TeXGyreTermes(1)/b/n' will be
-(Font)              scaled to size 8.19952pt on input line 1770.
+(Font)              scaled to size 8.19952pt on input line 1845.
 LaTeX Font Info:    Font shape `TU/TeXGyreTermes(1)/b/n' will be
-(Font)              scaled to size 5.85681pt on input line 1770.
- [20] [21]
-Underfull \hbox (badness 1147) in paragraph at lines 1888--1897
+(Font)              scaled to size 5.85681pt on input line 1845.
+ [21] [22]
+Underfull \hbox (badness 1147) in paragraph at lines 1963--1972
 \TU/TeXGyreTermes(2)/m/n/12 menjadi turbulen sehingga penurunan tekanan uap sesungguhnya \TU/TeXGyreTermes(2)/b/n/12 lebih besar
  []
 
 
-Underfull \hbox (badness 1371) in paragraph at lines 1888--1897
+Underfull \hbox (badness 1371) in paragraph at lines 1963--1972
 \TU/TeXGyreTermes(2)/b/n/12 melebih-lebihkan \TU/TeXGyreTermes(2)/m/n/12 (\TU/TeXGyreTermes(2)/m/it/12 overpredict\TU/TeXGyreTermes(2)/m/n/12 ) limit kapiler—yakni bersifat \TU/TeXGyreTermes(2)/b/n/12 non-konservatif
  []
 
 
-Underfull \hbox (badness 1371) in paragraph at lines 1888--1897
+Underfull \hbox (badness 1371) in paragraph at lines 1963--1972
 \TU/TeXGyreTermes(2)/b/n/12 (optimistis)\TU/TeXGyreTermes(2)/m/n/12 , bukan konservatif, karena kapasitas sesungguhnya lebih rendah
  []
 
-[22] [23]
+[23] [24]
 \bbl@ensure@indonesian {Bab} BAB~IV.
 
-Underfull \hbox (badness 3579) in paragraph at lines 1935--1937
+Underfull \hbox (badness 3579) in paragraph at lines 2010--2012
 []\TU/lmtt/m/n/12 HeatPipeCore \TU/TeXGyreTermes(2)/m/n/12 dibagi menjadi enam modul dengan tanggung jawab
  []
 
-[24
+[25
 
 ]
 LaTeX Font Info:    Font shape `TU/lmtt/bx/n' in size <12> not available
-(Font)              Font shape `TU/lmtt/b/n' tried instead on input line 1942.
+(Font)              Font shape `TU/lmtt/b/n' tried instead on input line 2017.
 
-Underfull \hbox (badness 10000) in paragraph at lines 1949--1954
+Underfull \hbox (badness 10000) in paragraph at lines 2024--2029
 \TU/lmtt/m/n/12 sintered_wick\TU/TeXGyreTermes(2)/m/n/12 , serta \TU/lmtt/m/n/12 annular_wick\TU/TeXGyreTermes(2)/m/n/12 , termasuk korelasi porositas,
  []
 
 
-Overfull \hbox (30.02054pt too wide) in paragraph at lines 1985--1993
+Overfull \hbox (30.02054pt too wide) in paragraph at lines 2060--2071
 []\TU/TeXGyreTermes(2)/m/n/12 Data validasi dikumpulkan dari literatur dan disimpan pada \TU/lmtt/m/n/12 data/benchmark.csv\TU/TeXGyreTermes(2)/m/n/12 .
  []
 
-[25] [26] [27] [28]
-Overfull \hbox (9.64056pt too wide) in paragraph at lines 2187--2190
+[26] [27] [28] [29] [30]
+Overfull \hbox (9.64056pt too wide) in paragraph at lines 2302--2305
 []\TU/TeXGyreTermes(2)/m/n/12 Seluruh gambar dan tabel dihasilkan oleh satu skrip, \TU/lmtt/m/n/12 scripts/run_study.jl\TU/TeXGyreTermes(2)/m/n/12 ,
  []
 
-[29] [30]
+[31]
 \bbl@ensure@indonesian {Bab} BAB~V.
 File: figures/krusty_val.png Graphic file (type bmp)
 <figures/krusty_val.png>
 
-Overfull \hbox (8.33598pt too wide) in paragraph at lines 2248--2249
+Overfull \hbox (8.33598pt too wide) in paragraph at lines 2364--2365
 []\TU/TeXGyreTermes(2)/m/n/12 Sumber  
  []
 
 
-Overfull \hbox (8.33598pt too wide) in paragraph at lines 2264--2265
+Overfull \hbox (8.33598pt too wide) in paragraph at lines 2380--2381
 []\TU/TeXGyreTermes(2)/m/n/12 Sumber  
  []
 
 
-Overfull \hbox (18.42798pt too wide) in paragraph at lines 2280--2280
+Overfull \hbox (18.42798pt too wide) in paragraph at lines 2396--2396
 []|\TU/TeXGyreTermes(2)/m/n/12 KRUSTY|  
  []
 
 
-Overfull \hbox (18.42798pt too wide) in paragraph at lines 2281--2281
+Overfull \hbox (18.42798pt too wide) in paragraph at lines 2397--2397
 []|\TU/TeXGyreTermes(2)/m/n/12 KRUSTY|  
  []
 
 
-Overfull \hbox (18.42798pt too wide) in paragraph at lines 2282--2282
+Overfull \hbox (18.42798pt too wide) in paragraph at lines 2398--2398
 []|\TU/TeXGyreTermes(2)/m/n/12 KRUSTY|  
  []
 
 
-Overfull \hbox (18.42798pt too wide) in paragraph at lines 2283--2283
+Overfull \hbox (18.42798pt too wide) in paragraph at lines 2399--2399
 []|\TU/TeXGyreTermes(2)/m/n/12 KRUSTY|  
  []
 
 
-Overfull \hbox (18.42798pt too wide) in paragraph at lines 2284--2284
+Overfull \hbox (18.42798pt too wide) in paragraph at lines 2400--2400
 []|\TU/TeXGyreTermes(2)/m/n/12 KRUSTY|  
  []
 
 
-Overfull \hbox (5.32397pt too wide) in paragraph at lines 2285--2285
+Overfull \hbox (5.32397pt too wide) in paragraph at lines 2401--2401
 []|\TU/TeXGyreTermes(2)/m/n/12 Walker|  
  []
 
 
-Overfull \hbox (3.91083pt too wide) in paragraph at lines 2285--2286
+Overfull \hbox (3.91083pt too wide) in paragraph at lines 2401--2402
 []|\TU/TeXGyreTermes(2)/m/it/12 entrainment|  
  []
 
-[31
+[32
 
-] [32]
+] [33]
 File: figures/isr_limits_sweep.png Graphic file (type bmp)
 <figures/isr_limits_sweep.png>
- [33]
+ [34]
 File: figures/isr_required_diameter.png Graphic file (type bmp)
 <figures/isr_required_diameter.png>
 
-Overfull \vbox (236.48178pt too high) has occurred while \output is active []
+Overfull \vbox (259.09776pt too high) has occurred while \output is active []
 
- [34] [35] [36] [37]
+ [35] [36] [37] [38]
 File: figures/isr_options.png Graphic file (type bmp)
 <figures/isr_options.png>
 
-Underfull \hbox (badness 3219) in paragraph at lines 2580--2590
+Underfull \hbox (badness 3219) in paragraph at lines 2696--2709
 []\TU/TeXGyreTermes(2)/m/n/12 Gambar []5.5[] menunjukkan profil suhu dinding sepanjang pipa untuk
  []
 
-[38]
+
+Underfull \hbox (badness 1082) in paragraph at lines 2696--2709
+\TU/TeXGyreTermes(2)/m/n/12 penurunan yang lebih besar di kondensor—sekitar 41 K—karena fluks panas
+ []
+
+
+Underfull \hbox (badness 1314) in paragraph at lines 2696--2709
+\TU/TeXGyreTermes(2)/m/n/12 per satuan luas lebih tinggi dan koefisien film kondensasi yang diasumsikan
+ []
+
+[39]
 File: figures/core_temp_profile.png Graphic file (type bmp)
 <figures/core_temp_profile.png>
 File: figures/startup_transient.png Graphic file (type bmp)
 <figures/startup_transient.png>
- [39] [40] [41] [42]
+ [40] [41] [42] [43]
 \bbl@ensure@indonesian {Bab} BAB~VI.
-[43
+[44
 
 ]
-Underfull \hbox (badness 1314) in paragraph at lines 2808--2812
+Underfull \hbox (badness 1314) in paragraph at lines 2927--2931
 \TU/TeXGyreTermes(2)/m/n/12 hotspot bahan bakar, gradien radial dalam pin, dan kopling konduksi
  []
 
-[44] [45] [46
+[45] [46] [47
 
-] [47] [48]
+] [48] [49]
 \bbl@ensure@indonesian {Lampiran} LAMPIRAN~A.
-[49
+[50
+
 
 ]
-Overfull \hbox (53.76137pt too wide) detected at line 3105
-[][]\TU/lmtt/b/n/12 function[] []\TU/lmtt/m/n/12 q_capillary[][](hp[][]::[][]HeatPipe[][], T[][]::[][]Real[][]; include_gravity[][]::[][]Bool [][]=[] []true[][])[] 
- []
-
-
-Overfull \hbox (58.98126pt too wide) detected at line 3111
-[][]        \TU/lmtt/m/n/12 dp_g [][]=[] []rho_l[][](f, T) [][]*[][] hp.g [][]*[] []total_length[][](hp) [][]*[] []sin[][](hp.orientation)[] 
- []
-
-
-Underfull \vbox (badness 1466) detected at line 3125
- []
-
-[50]
-Overfull \hbox (3.36127pt too wide) detected at line 3166
-[][]            \TU/lmtt/m/n/12 dT_ec [][]=[] []maximum[][](T_wall[net.region [][].==[] []:[][]evaporator]) [][]-[] 
- []
-
-
-Overfull \vbox (1.19942pt too high) detected at line 3171
+Underfull \vbox (badness 2119) detected at line 3220
  []
 
 [51]
-Underfull \vbox (badness 1406) detected at line 3197
+Underfull \vbox (badness 1596) detected at line 3246
  []
 
-[52] [53]
+[52]
+Underfull \vbox (badness 1596) detected at line 3292
+ []
+
+[53]
+Underfull \vbox (badness 10000) detected at line 3292
+ []
+
+
+Underfull \vbox (badness 10000) detected at line 3292
+ []
+
+[54] [55] [56] [57]
 \bbl@ensure@indonesian {Lampiran} LAMPIRAN~B.
-[54
+[58
 
-]
-Overfull \hbox (11.18413pt too wide) in paragraph at lines 3272--3273
-[]\TU/TeXGyreTermes(2)/m/n/12 Fluida  
- []
-
-
-Overfull \hbox (11.18413pt too wide) in paragraph at lines 3292--3293
-[]\TU/TeXGyreTermes(2)/m/n/12 Fluida  
- []
-
-
-Overfull \hbox (2.06116pt too wide) in paragraph at lines 3312--3312
- []|\TU/TeXGyreTermes(2)/m/n/12 1000|
- []
-
-
-Overfull \hbox (2.06116pt too wide) in paragraph at lines 3313--3313
- []|\TU/TeXGyreTermes(2)/m/n/12 1200|
- []
-
-
-Overfull \hbox (2.06116pt too wide) in paragraph at lines 3314--3314
- []|\TU/TeXGyreTermes(2)/m/n/12 1000|
- []
-
-
-Overfull \hbox (2.06116pt too wide) in paragraph at lines 3315--3315
- []|\TU/TeXGyreTermes(2)/m/n/12 1200|
- []
-
-
-Overfull \hbox (2.06116pt too wide) in paragraph at lines 3316--3316
- []|\TU/TeXGyreTermes(2)/m/n/12 1000|
- []
-
-
-Overfull \hbox (2.06116pt too wide) in paragraph at lines 3318--3318
- []|\TU/TeXGyreTermes(2)/m/n/12 1200|
- []
-
-
-Overfull \hbox (2.50702pt too wide) in paragraph at lines 3365--3365
-[]|\TU/TeXGyreTermes(2)/m/n/12 Annular 
- []
-
-
-Overfull \hbox (1.24701pt too wide) in paragraph at lines 3366--3366
-[]|\TU/TeXGyreTermes(2)/m/n/12 Arterial|  
- []
-
-[55] [56]
+] [59] [60] [61]
 \bbl@ensure@indonesian {Lampiran} LAMPIRAN~C.
-[57
+[62
 
-]
-Underfull \hbox (badness 10000) in paragraph at lines 3452--3456
-[]\TU/TeXGyreTermes(2)/m/n/12 Keluaran numerik tersimpan pada \TU/lmtt/m/n/12 data/results_summary.json\TU/TeXGyreTermes(2)/m/n/12 ,
+] [63]
+Underfull \hbox (badness 10000) in paragraph at lines 3604--3608
+[]\TU/TeXGyreTermes(2)/m/n/12 Keluaran numerik tersimpan pada \TU/lmtt/m/n/12 data/results_summary.json\TU/TeXGyreTermes(2)/m/n/12 , \TU/lmtt/m/n/12 data/results_validation.csv\TU/TeXGyreTermes(2)/m/n/12 ,
  []
 
-[58] (./skripsi.aux)
+[64] (./skripsi.aux)
  ***********
 LaTeX2e <2026-11-01>
 L3 programming layer <2026-11-16>
@@ -1750,12 +1712,12 @@ LaTeX Warning: Label(s) may have changed. Rerun to get cross-references right.
 
  ) 
 Here is how much of TeX's memory you used:
- 24157 strings out of 469520
- 447479 string characters out of 5459803
- 1076150 words of memory out of 5000000
- 53041 multiletter control sequences out of 15000+600000
+ 24233 strings out of 469520
+ 449653 string characters out of 5459803
+ 1077047 words of memory out of 5000000
+ 53107 multiletter control sequences out of 15000+600000
  632294 words of font info for 107 fonts, out of 8000000 for 9000
  36 hyphenation exceptions out of 8191
- 90i,12n,131p,1004b,645s stack positions out of 10000i,1000n,20000p,200000b,200000s
+ 90i,12n,131p,1004b,801s stack positions out of 10000i,1000n,20000p,200000b,200000s
 
-Output written on skripsi.pdf (73 pages).
+Output written on skripsi.pdf (81 pages).

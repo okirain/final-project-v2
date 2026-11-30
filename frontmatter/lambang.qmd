@@ -5,43 +5,106 @@
 
 | Lambang | Kuantitas | Satuan |
 |:-------:|:----------|:------:|
-| $A$ | Luas penampang | m² |
-| $D_v$ | Diameter ruang uap | m |
-| $f$ | Faktor gesek Darcy | – |
-| $g_{\mathrm{eff}}$ | Percepatan efektif | m/s² |
+| $A_v$ | Luas penampang inti uap | m² |
+| $A_w$ | Luas penampang aliran wick | m² |
+| $Bo$ | Bilangan Bond | – |
+| $C_i$ | Kapasitas panas node dinding | J/K |
+| $C_w$ | Konstanta korelasi Tien–Chung | – |
+| $D$ | Diameter | m |
+| $d$ | Diameter kawat layar | m |
+| $d_p$ | Diameter partikel sinter | m |
+| $g$ | Percepatan gravitasi | m/s² |
+| $G_{\mathrm{rad}}$ | Konduktansi radial dinding–uap | W/K |
+| $G_{\mathrm{sink}}$ | Konduktansi ke sink eksternal | W/K |
 | $h_{fg}$ | Kalor laten penguapan | J/kg |
-| $K$ | Permeabilitas sumbu kapiler | m² |
-| $L$ | Panjang pipa kalor | m |
-| $\dot m$ | Laju aliran massa | kg/s |
-| $P$ | Tekanan | Pa |
-| $Q$ | Laju transportasi kalor | W |
-| $r_c$ | Jari-jari pori efektif | m |
-| $R_c$ | Resistansi termal kondenser | K/W |
+| $K$ | Permeabilitas wick | m² |
+| $k_{\mathrm{eff}}$ | Konduktivitas termal efektif wick | W/(m·K) |
+| $k_l$ | Konduktivitas termal cairan | W/(m·K) |
+| $k_s$ | Konduktivitas termal material wick | W/(m·K) |
+| $k_w$ | Konduktivitas termal dinding | W/(m·K) |
+| $L$ | Panjang *heat pipe* | m |
+| $L_a$ | Panjang bagian adiabatik | m |
+| $L_c$ | Panjang bagian kondensor | m |
+| $L_e$ | Panjang bagian evaporator | m |
+| $\ell_{\mathrm{eff}}$ | Panjang efektif *heat pipe* | m |
+| $\dot{m}$ | Laju aliran massa | kg/s |
+| $M_w$ | Massa molar fluida kerja | kg/mol |
+| $N$ | Kerapatan kawat layar per arah | kawat/m |
+| $p$ | Tekanan | Pa |
+| $p_{\mathrm{sat}}$ | Tekanan saturasi | Pa |
+| $P_{\mathrm{pompa}}$ | Daya pompa | W |
+| $q_i$ | Sumber panas pada node | W |
+| $Q$ | Daya (laju transportasi kalor) | W |
+| $r_b$ | Jari-jari gelembung nukleasi kritis | m |
+| $r_{\mathrm{eff}}$ | Jari-jari pori efektif wick | m |
+| $r_i$ | Jari-jari dalam dinding | m |
+| $r_o$ | Jari-jari luar dinding | m |
+| $r_v$ | Jari-jari inti uap | m |
+| $R_{eq}$ | Resistansi termal ekuivalen | K/W |
+| $R_g$ | Konstanta gas spesifik fluida kerja | J/(kg·K) |
+| $R_u$ | Konstanta gas universal | J/(mol·K) |
+| $Re_v$ | Bilangan Reynolds aliran uap | – |
+| $t$ | Waktu (transien) atau lebar celah annular | s atau m |
 | $T$ | Temperatur | K |
-| $u$ | Kecepatan uap | m/s |
-| $x$ | Koordinat aksial | m |
+| $T_b$ | Titik didih normal | K |
+| $T_c$ | Suhu kritis | K |
+| $T_m$ | Titik leleh | K |
+| $T_{\mathrm{sink}}$ | Suhu sink eksternal | K |
+| $T_v$ | Suhu uap | K |
+| $We$ | Bilangan Weber | – |
+| $\Delta p$ | Penurunan tekanan | Pa |
+| $\Delta p_{c,\max}$ | Tekanan kapiler maksimum | Pa |
+| $\Delta p_g$ | Penurunan tekanan akibat gravitasi | Pa |
+| $\Delta p_l$ | Penurunan tekanan aliran cair | Pa |
+| $\Delta p_v$ | Penurunan tekanan aliran uap | Pa |
+| $\Delta T$ | Beda suhu | K |
+| $\Delta z$ | Panjang volume hingga node | m |
 
 **Lambang Yunani**
 
 | Lambang | Kuantitas | Satuan |
 |:-------:|:----------|:------:|
-| $\theta$ | Sudut kontak atau kemiringan, sesuai konteks | ° |
+| $\gamma$ | Rasio kalor spesifik uap ($c_p/c_v$) | – |
+| $\varepsilon$ | Porositas wick | – |
+| $\eta$ | Efisiensi pompa | – |
+| $\theta$ | Sudut kontak atau kemiringan, sesuai konteks | rad atau ° |
 | $\mu$ | Viskositas dinamis | Pa·s |
-| $\rho$ | Densitas | kg/m³ |
+| $\rho$ | Massa jenis | kg/m³ |
 | $\sigma$ | Tegangan permukaan | N/m |
+| $\tau$ | Fraksi suhu ternormalisasi ($T/T_{\mathrm{nom}}$) | – |
 
-**Subskrip dan Singkatan**
+**Subskrip**
 
-| Lambang | Deskripsi |
-|:-------:|:----------|
+| Subskrip | Deskripsi |
+|:--------:|:----------|
 | $c$ | Kondenser atau kapiler, sesuai konteks |
 | $e$ | Evaporator |
+| $\mathrm{eff}$ | Efektif |
+| $g$ | Gravitasi |
+| $i,\,j$ | Indeks node |
 | $l$ | Fasa cair |
+| $\max$ | Nilai maksimum |
+| $o$ | Sisi luar |
 | $v$ | Fasa uap |
+| $w$ | Wick |
+
+**Singkatan**
+
+| Singkatan | Deskripsi |
+|:---------:|:----------|
 | CFD | *Computational Fluid Dynamics* |
-| HPCR | *Heat Pipe Cooled Reactor* |
+| EM | Elektromagnetik |
+| FMEA | *Failure Mode and Effects Analysis* |
+| ISR | *Indonesian Space Reactor* |
+| KRUSTY | *Kilowatt Reactor Using Stirling TechnologY* |
+| MCNP | *Monte Carlo N-Particle* |
+| MTBF | *Mean Time Between Failures* |
+| Na-78K | Paduan natrium–kalium (NaK) dengan 78% K |
 | NIM | Nomor Induk Mahasiswa |
+| OpenMC | *Open-source Monte Carlo* |
+| RK4 | *Runge–Kutta* orde empat |
 | UGM | Universitas Gadjah Mada |
+| UN | Uranium Nitrida |
 
 ```{=latex}
 \clearpage

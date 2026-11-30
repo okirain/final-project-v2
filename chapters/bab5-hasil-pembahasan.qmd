@@ -7,8 +7,9 @@
 Hasil validasi terhadap kurva limit KRUSTY ditunjukkan pada
 @fig-krusty dan @tbl-valid. Model mereproduksi limit viskos pada suhu
 rendah dan limit *flooding* pada suhu tinggi. Titik 500 °C merupakan titik
-operasi pada $T=0{,}7$ yang berada di bawah limit; model memprediksi limit
-viskos 31,0 W, konsisten dengan titik operasi 30 W. Titik 550–800 °C
+operasi pada fraksi suhu ternormalisasi $\tau=T/T_{\mathrm{nom}}\approx0{,}7$
+($T_{\mathrm{nom}}=1073{,}15$ K) yang berada di bawah limit; model memprediksi
+limit viskos 31,0 W, konsisten dengan titik operasi 30 W. Titik 550–800 °C
 digunakan untuk asersi kuantitatif.
 
 Galat maksimum pada rentang 550–800 °C adalah **1,29%**, jauh di bawah
@@ -247,10 +248,14 @@ Opsi C diturunkan dayanya.](figures/isr_options.png){#fig-opsi width=80%}
 
 @fig-profil menunjukkan profil suhu dinding sepanjang pipa untuk KRUSTY
 pada 310 W dan untuk *heat pipe* ISR 0,6 cm pada 1,0 kW. Pada KRUSTY,
-suhu evaporator sekitar 811 °C, adiabatik 808 °C, dan kondensor 798 °C,
-dengan beda suhu total 14,1 K. Profil ISR menunjukkan penurunan yang lebih
-besar di kondensor—sekitar 41 K—karena fluks panas per satuan luas lebih
-tinggi dan koefisien film kondensasi yang diasumsikan 5000 W/(m$^2$$\cdot$K).
+suhu dinding evaporator sekitar 812 °C dan kondensor sekitar 798 °C;
+bagian adiabatik berada di antara keduanya, dekat suhu uap 810,3 °C
+(sekitar 810 °C), sehingga beda suhu total evaporator–kondensor
+$812-798{,}4\approx14{,}1$ K. Profil ISR dihitung dengan
+$T_{\mathrm{sink}}=1150$ K dan $\dot{Q}=1{,}0$ kW, dan menunjukkan
+penurunan yang lebih besar di kondensor—sekitar 41 K—karena fluks panas per
+satuan luas lebih tinggi dan koefisien film kondensasi yang diasumsikan
+5000 W/(m$^2$$\cdot$K).
 Penurunan tajam pada awal kondensor merupakan konsekuensi diskretisasi
 peralihan dari konduksi wick ke film kondensasi; model 1D terpusat tidak
 dapat menangkap gradien aksial halus di daerah transisi.

@@ -15,13 +15,32 @@ Bachelor of Engineering in \prodien\\[0.6cm]
 \selectlanguage{english}
 ```
 
-Teks dalam bahasa Inggris sangat disarankan dicek tata bahasanya misalnya dengan grammarly.com dan cek similarity misalnya dengan aplikasi TURNITIN.
+The Indonesian Space Reactor (ISR) proposed by Khandaq et al. (2020) is a
+500 kWth, 61-pin UN-fuelled fast reactor cooled by a pumped Na-78K loop. The
+electromagnetic pumps add mass, parasitic power, and a single-point failure
+mode. Alkali-metal heat pipes offer passive cooling, as demonstrated by
+KRUSTY, but their feasibility for the ISR geometry has not been quantified.
 
-First paragraph: background, briefly.
+This work develops a one-dimensional, non-CFD heat-pipe simulator in Julia.
+The model couples a lumped-parameter thermal resistance network with
+analytical operational limits—viscous, sonic, entrainment, capillary,
+boiling, and flooding—and with screen, sintered, and annular wick
+correlations. It is validated against KRUSTY and the Walker et al. arterial
+heat pipe, then applied to the ISR Mark 2 design space for Na, K, and Li at
+900–1200 K outlet temperature.
 
-Second paragraph: methodology, briefly.
+The KRUSTY validation gives a maximum error of 1.29% over 550–800 °C, while
+the nominal 310 W operating point at 810 °C shows a 14.1 K temperature
+difference. For the existing 0.6 cm channel, the maximum single-pipe power is
+only 1.23 kW (15.0% of the 8.2 kW per-pin requirement); lithium is unsuitable
+below 1300 K. Three architectures are quantified: channel enlargement to
+1.55 cm (18% fuel loss), a 72-pipe interstitial matrix of 1.42 cm pipes
+capable of 500 kWth, and down-rating to 75 kWth. The matrix option removes the
+120 kg pumped system and saves 85.4 kg (71%) of cooling-system mass; after
+core enlargement the total mass increases by 67.7 kg (11.9%), but the pump
+single-point failure is eliminated.
 
-Third paragraph: results and conclusion, briefly.
+**Keywords:** heat pipe, space reactor, ISR, sodium, passive cooling
 
 ```{=latex}
 \selectlanguage{indonesian}

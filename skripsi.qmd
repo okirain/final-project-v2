@@ -36,6 +36,8 @@ lang: id
 
 ```{=latex}
 \appendixmode
+\begin{landscape}
+\sloppy
 ```
 
 {{< include appendices/appendixA.qmd >}}
@@ -43,6 +45,11 @@ lang: id
 {{< include appendices/appendixB.qmd >}}
 
 {{< include appendices/appendixC.qmd >}}
+
+```{=latex}
+\fussy
+\end{landscape}
+```
 
 
  

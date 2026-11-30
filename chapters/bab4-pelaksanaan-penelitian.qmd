@@ -70,14 +70,17 @@ max_power(hp, 1073.15)
 Data validasi dikumpulkan dari literatur dan disimpan pada
 `data/benchmark.csv`. Nilai limit KRUSTY didigitalisasi dari Gambar 7
 Poston dkk. (2020), yang memuat kurva limit viskos, sonik, dan *flooding*
-beserta titik operasi pada $T=0{,}7$, 0,9, 1,0, dan nominal
+beserta titik operasi pada fraksi suhu ternormalisasi
+$\tau=T/T_{\mathrm{nom}}$, dengan $T_{\mathrm{nom}}=1073{,}15$ K
+($\approx 800$ °C): yaitu $\tau\approx0{,}7$ (500 °C), $\approx0{,}9$
+(700 °C), $1{,}0$ (800 °C), dan titik nominal 310 W
 [@poston2020results]. Ketidakpastian digitalisasi diperkirakan 5–10%
 tergantung kemiringan kurva. Data Walker dkk. diambil dari Tabel 4 dan
 Tabel 5 publikasi mereka [@walker2013].
 
 | Sumber | Kasus | $T$ (°C) | $Q$ (W) | $u_Q$ (W) |
 |:-------|:------|--------:|--------:|----------:|
-| Gibson dkk. (2020) | Limit KRUSTY | 500 | 30 | 5 |
+| Gibson dkk. (2020) | Titik operasi KRUSTY ($\tau\approx0{,}7$) | 500 | 30 | 5 |
 | Gibson dkk. (2020) | Limit KRUSTY | 550 | 200 | 20 |
 | Gibson dkk. (2020) | Limit KRUSTY | 600 | 300 | 30 |
 | Gibson dkk. (2020) | Limit KRUSTY | 700 | 500 | 50 |
@@ -125,12 +128,17 @@ bukan korelasi *flooding* pertama-prinsip.
 ## Model Walker
 
 *Heat pipe* arterial *self-venting* Walker dkk. memiliki diameter luar
-1,91 cm, panjang 1 m, dan diuji pada 725 °C dengan elevasi lawan 0,25 cm
-[@walker2013]. Model menggunakan wick arterial dengan
-$K=10^{-7}$ m$^2$ dan $r_{\mathrm{eff}}=0{,}35$ mm. Sudut orientasi diatur
-sangat kecil ($\sin\theta=0{,}0025$) agar sesuai dengan head hidrostatik
-elevasi 0,25 cm, bukan orientasi vertikal penuh. Validasi ini menguji
-limit *entrainment* pada rezim permeabilitas tinggi.
+1,91 cm dan panjang 1 m, diuji pada 725 °C dengan elevasi lawan 0,25 cm
+[@walker2013]. Geometri model: tebal dinding 0,90 mm ($r_o=9{,}55$ mm,
+$r_i=8{,}65$ mm), tebal wick arterial 0,50 mm sehingga $r_v=8{,}15$ mm,
+dengan panjang evaporator/adiabatik/kondensor $L_e=0{,}25$,
+$L_a=0{,}30$, dan $L_c=0{,}45$ m. Wick arterial dimodelkan dengan
+$K=10^{-7}$ m$^2$, $r_{\mathrm{eff}}=0{,}35$ mm, dan $\varepsilon=0{,}70$.
+Sudut orientasi diatur sangat kecil ($\sin\theta=0{,}0025$) agar sesuai
+dengan head hidrostatik elevasi 0,25 cm, bukan orientasi vertikal penuh.
+Validasi ini menguji limit *entrainment* pada rezim permeabilitas tinggi;
+model menghasilkan $Q_{\mathrm{model}}=2897{,}8$ W dengan *entrainment*
+sebagai pengendali.
 
 ## Model ISR Mark 2
 
@@ -138,8 +146,12 @@ Untuk retrofit, *heat pipe* harus muat di dalam kanal renium yang ada.
 Diameter luar dibatasi 0,6 cm. Tebal dinding ditetapkan 6% dari diameter
 (0,36 mm) dan tebal wick 8% (0,48 mm), sehingga jari-jari inti uap
 $r_v=2{,}16$ mm. Panjang evaporator 0,25 m (setinggi teras aktif),
-adiabatik 0,30 m, dan kondensor 0,45 m. Suhu sink 600 K digunakan untuk
-perhitungan limit; suhu uap divariasikan 900–1200 K.
+adiabatik 0,30 m, dan kondensor 0,45 m. Suhu uap divariasikan 900–1200 K;
+persamaan limit (mis. @eq-viscous, @eq-sonic, @eq-entrainment, @eq-boiling)
+hanya bergantung pada $T_v$, bukan pada $T_{\mathrm{sink}}$. Suhu sink baru
+berpengaruh pada model jaringan termal tunak/transien; untuk profil suhu
+pada @fig-profil digunakan $T_{\mathrm{sink}}=1150$ K agar kondensor dinding
+berada di sekitar 887 °C pada 1,0 kW.
 
 Tiga jenis wick dibandingkan:
 

@@ -4,7 +4,7 @@
 
 | Sumber | Kasus | Fluida | $T$ (°C) | $Q$ (W) | $u_Q$ (W) |
 |:-------|:------|:-------|--------:|--------:|----------:|
-| Gibson dkk. (2020) | Limit KRUSTY | Na | 500 | 30 | 5 |
+| Gibson dkk. (2020) | Titik operasi KRUSTY ($\tau\approx0{,}7$) | Na | 500 | 30 | 5 |
 | Gibson dkk. (2020) | Limit KRUSTY | Na | 550 | 200 | 20 |
 | Gibson dkk. (2020) | Limit KRUSTY | Na | 600 | 300 | 30 |
 | Gibson dkk. (2020) | Limit KRUSTY | Na | 700 | 500 | 50 |
