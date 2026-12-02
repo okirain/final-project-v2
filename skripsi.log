@@ -1,4 +1,4 @@
-This is XeTeX, Version 3.141592653-2.6-0.999998 (TeX Live 2026) (preloaded format=xelatex 2026.11.28)  30 NOV 2026 12:12
+This is XeTeX, Version 3.141592653-2.6-0.999998 (TeX Live 2026) (preloaded format=xelatex 2026.11.28)  1 DEC 2026 09:07
 entering extended mode
  restricted \write18 enabled.
  %&-line parsing enabled.
@@ -1496,11 +1496,18 @@ LaTeX Font Info:    Font shape `TU/TeXGyreTermes(1)/m/n' will be
 
 
 ] [13] [14] [15]
-LaTeX Font Info:    Font shape `TU/TeXGyreTermes(2)/b/it' will be
-(Font)              scaled to size 12.0pt on input line 737.
- [16
+Underfull \hbox (badness 1502) in paragraph at lines 729--736
+[]\TU/TeXGyreTermes(2)/m/n/12 Reaktor Luar Angkasa Indonesia (ISR) dirancang oleh Khandaq dkk.
+ []
 
-] [17
+LaTeX Font Info:    Font shape `TU/TeXGyreTermes(2)/b/it' will be
+(Font)              scaled to size 12.0pt on input line 761.
+[16
+
+]
+LaTeX Font Info:    Font shape `TU/TeXGyreTermes(3)/b/n' will be
+(Font)              scaled to size 12.0pt on input line 814.
+ [17
 
 ]
 \bbl@ensure@indonesian {Bab} BAB~I.
@@ -1508,7 +1515,7 @@ LaTeX Font Info:    Font shape `TU/TeXGyreTermes(2)/b/it' will be
 
 
 ] [2]
-Underfull \hbox (badness 1810) in paragraph at lines 931--935
+Underfull \hbox (badness 1810) in paragraph at lines 975--979
 []\TU/TeXGyreTermes(2)/b/n/12 Manfaat strategis: \TU/TeXGyreTermes(2)/m/n/12 memperkuat kapasitas riset teknologi nuklir luar
  []
 
@@ -1522,30 +1529,30 @@ Underfull \hbox (badness 1810) in paragraph at lines 931--935
 
 ] [12] [13] [14] [15] [16] [17] [18] [19] [20]
 LaTeX Font Info:    Font shape `TU/TeXGyreTermes(1)/b/n' will be
-(Font)              scaled to size 11.71362pt on input line 1845.
+(Font)              scaled to size 11.71362pt on input line 1889.
 LaTeX Font Info:    Font shape `TU/TeXGyreTermes(1)/b/n' will be
-(Font)              scaled to size 8.19952pt on input line 1845.
+(Font)              scaled to size 8.19952pt on input line 1889.
 LaTeX Font Info:    Font shape `TU/TeXGyreTermes(1)/b/n' will be
-(Font)              scaled to size 5.85681pt on input line 1845.
+(Font)              scaled to size 5.85681pt on input line 1889.
  [21] [22]
-Underfull \hbox (badness 1147) in paragraph at lines 1963--1972
+Underfull \hbox (badness 1147) in paragraph at lines 2007--2016
 \TU/TeXGyreTermes(2)/m/n/12 menjadi turbulen sehingga penurunan tekanan uap sesungguhnya \TU/TeXGyreTermes(2)/b/n/12 lebih besar
  []
 
 
-Underfull \hbox (badness 1371) in paragraph at lines 1963--1972
+Underfull \hbox (badness 1371) in paragraph at lines 2007--2016
 \TU/TeXGyreTermes(2)/b/n/12 melebih-lebihkan \TU/TeXGyreTermes(2)/m/n/12 (\TU/TeXGyreTermes(2)/m/it/12 overpredict\TU/TeXGyreTermes(2)/m/n/12 ) limit kapiler—yakni bersifat \TU/TeXGyreTermes(2)/b/n/12 non-konservatif
  []
 
 
-Underfull \hbox (badness 1371) in paragraph at lines 1963--1972
+Underfull \hbox (badness 1371) in paragraph at lines 2007--2016
 \TU/TeXGyreTermes(2)/b/n/12 (optimistis)\TU/TeXGyreTermes(2)/m/n/12 , bukan konservatif, karena kapasitas sesungguhnya lebih rendah
  []
 
 [23] [24]
 \bbl@ensure@indonesian {Bab} BAB~IV.
 
-Underfull \hbox (badness 3579) in paragraph at lines 2010--2012
+Underfull \hbox (badness 3579) in paragraph at lines 2054--2056
 []\TU/lmtt/m/n/12 HeatPipeCore \TU/TeXGyreTermes(2)/m/n/12 dibagi menjadi enam modul dengan tanggung jawab
  []
 
@@ -1553,19 +1560,19 @@ Underfull \hbox (badness 3579) in paragraph at lines 2010--2012
 
 ]
 LaTeX Font Info:    Font shape `TU/lmtt/bx/n' in size <12> not available
-(Font)              Font shape `TU/lmtt/b/n' tried instead on input line 2017.
+(Font)              Font shape `TU/lmtt/b/n' tried instead on input line 2061.
 
-Underfull \hbox (badness 10000) in paragraph at lines 2024--2029
+Underfull \hbox (badness 10000) in paragraph at lines 2068--2073
 \TU/lmtt/m/n/12 sintered_wick\TU/TeXGyreTermes(2)/m/n/12 , serta \TU/lmtt/m/n/12 annular_wick\TU/TeXGyreTermes(2)/m/n/12 , termasuk korelasi porositas,
  []
 
 
-Overfull \hbox (30.02054pt too wide) in paragraph at lines 2060--2071
+Overfull \hbox (30.02054pt too wide) in paragraph at lines 2104--2115
 []\TU/TeXGyreTermes(2)/m/n/12 Data validasi dikumpulkan dari literatur dan disimpan pada \TU/lmtt/m/n/12 data/benchmark.csv\TU/TeXGyreTermes(2)/m/n/12 .
  []
 
 [26] [27] [28] [29] [30]
-Overfull \hbox (9.64056pt too wide) in paragraph at lines 2302--2305
+Overfull \hbox (9.64056pt too wide) in paragraph at lines 2346--2349
 []\TU/TeXGyreTermes(2)/m/n/12 Seluruh gambar dan tabel dihasilkan oleh satu skrip, \TU/lmtt/m/n/12 scripts/run_study.jl\TU/TeXGyreTermes(2)/m/n/12 ,
  []
 
@@ -1574,47 +1581,47 @@ Overfull \hbox (9.64056pt too wide) in paragraph at lines 2302--2305
 File: figures/krusty_val.png Graphic file (type bmp)
 <figures/krusty_val.png>
 
-Overfull \hbox (8.33598pt too wide) in paragraph at lines 2364--2365
+Overfull \hbox (8.33598pt too wide) in paragraph at lines 2408--2409
 []\TU/TeXGyreTermes(2)/m/n/12 Sumber  
  []
 
 
-Overfull \hbox (8.33598pt too wide) in paragraph at lines 2380--2381
+Overfull \hbox (8.33598pt too wide) in paragraph at lines 2424--2425
 []\TU/TeXGyreTermes(2)/m/n/12 Sumber  
  []
 
 
-Overfull \hbox (18.42798pt too wide) in paragraph at lines 2396--2396
+Overfull \hbox (18.42798pt too wide) in paragraph at lines 2440--2440
 []|\TU/TeXGyreTermes(2)/m/n/12 KRUSTY|  
  []
 
 
-Overfull \hbox (18.42798pt too wide) in paragraph at lines 2397--2397
+Overfull \hbox (18.42798pt too wide) in paragraph at lines 2441--2441
 []|\TU/TeXGyreTermes(2)/m/n/12 KRUSTY|  
  []
 
 
-Overfull \hbox (18.42798pt too wide) in paragraph at lines 2398--2398
+Overfull \hbox (18.42798pt too wide) in paragraph at lines 2442--2442
 []|\TU/TeXGyreTermes(2)/m/n/12 KRUSTY|  
  []
 
 
-Overfull \hbox (18.42798pt too wide) in paragraph at lines 2399--2399
+Overfull \hbox (18.42798pt too wide) in paragraph at lines 2443--2443
 []|\TU/TeXGyreTermes(2)/m/n/12 KRUSTY|  
  []
 
 
-Overfull \hbox (18.42798pt too wide) in paragraph at lines 2400--2400
+Overfull \hbox (18.42798pt too wide) in paragraph at lines 2444--2444
 []|\TU/TeXGyreTermes(2)/m/n/12 KRUSTY|  
  []
 
 
-Overfull \hbox (5.32397pt too wide) in paragraph at lines 2401--2401
+Overfull \hbox (5.32397pt too wide) in paragraph at lines 2445--2445
 []|\TU/TeXGyreTermes(2)/m/n/12 Walker|  
  []
 
 
-Overfull \hbox (3.91083pt too wide) in paragraph at lines 2401--2402
+Overfull \hbox (3.91083pt too wide) in paragraph at lines 2445--2446
 []|\TU/TeXGyreTermes(2)/m/it/12 entrainment|  
  []
 
@@ -1633,17 +1640,17 @@ Overfull \vbox (259.09776pt too high) has occurred while \output is active []
 File: figures/isr_options.png Graphic file (type bmp)
 <figures/isr_options.png>
 
-Underfull \hbox (badness 3219) in paragraph at lines 2696--2709
+Underfull \hbox (badness 3219) in paragraph at lines 2740--2753
 []\TU/TeXGyreTermes(2)/m/n/12 Gambar []5.5[] menunjukkan profil suhu dinding sepanjang pipa untuk
  []
 
 
-Underfull \hbox (badness 1082) in paragraph at lines 2696--2709
+Underfull \hbox (badness 1082) in paragraph at lines 2740--2753
 \TU/TeXGyreTermes(2)/m/n/12 penurunan yang lebih besar di kondensor—sekitar 41 K—karena fluks panas
  []
 
 
-Underfull \hbox (badness 1314) in paragraph at lines 2696--2709
+Underfull \hbox (badness 1314) in paragraph at lines 2740--2753
 \TU/TeXGyreTermes(2)/m/n/12 per satuan luas lebih tinggi dan koefisien film kondensasi yang diasumsikan
  []
 
@@ -1657,7 +1664,7 @@ File: figures/startup_transient.png Graphic file (type bmp)
 [44
 
 ]
-Underfull \hbox (badness 1314) in paragraph at lines 2927--2931
+Underfull \hbox (badness 1314) in paragraph at lines 2971--2975
 \TU/TeXGyreTermes(2)/m/n/12 hotspot bahan bakar, gradien radial dalam pin, dan kopling konduksi
  []
 
@@ -1669,23 +1676,23 @@ Underfull \hbox (badness 1314) in paragraph at lines 2927--2931
 
 
 ]
-Underfull \vbox (badness 2119) detected at line 3220
+Underfull \vbox (badness 2119) detected at line 3264
  []
 
 [51]
-Underfull \vbox (badness 1596) detected at line 3246
+Underfull \vbox (badness 1596) detected at line 3290
  []
 
 [52]
-Underfull \vbox (badness 1596) detected at line 3292
+Underfull \vbox (badness 1596) detected at line 3336
  []
 
 [53]
-Underfull \vbox (badness 10000) detected at line 3292
+Underfull \vbox (badness 10000) detected at line 3336
  []
 
 
-Underfull \vbox (badness 10000) detected at line 3292
+Underfull \vbox (badness 10000) detected at line 3336
  []
 
 [54] [55] [56] [57]
@@ -1697,7 +1704,7 @@ Underfull \vbox (badness 10000) detected at line 3292
 [62
 
 ] [63]
-Underfull \hbox (badness 10000) in paragraph at lines 3604--3608
+Underfull \hbox (badness 10000) in paragraph at lines 3648--3652
 []\TU/TeXGyreTermes(2)/m/n/12 Keluaran numerik tersimpan pada \TU/lmtt/m/n/12 data/results_summary.json\TU/TeXGyreTermes(2)/m/n/12 , \TU/lmtt/m/n/12 data/results_validation.csv\TU/TeXGyreTermes(2)/m/n/12 ,
  []
 
@@ -1712,11 +1719,11 @@ LaTeX Warning: Label(s) may have changed. Rerun to get cross-references right.
 
  ) 
 Here is how much of TeX's memory you used:
- 24233 strings out of 469520
- 449653 string characters out of 5459803
- 1077047 words of memory out of 5000000
- 53107 multiletter control sequences out of 15000+600000
- 632294 words of font info for 107 fonts, out of 8000000 for 9000
+ 24236 strings out of 469520
+ 449778 string characters out of 5459803
+ 1077117 words of memory out of 5000000
+ 53109 multiletter control sequences out of 15000+600000
+ 632302 words of font info for 108 fonts, out of 8000000 for 9000
  36 hyphenation exceptions out of 8191
  90i,12n,131p,1004b,801s stack positions out of 10000i,1000n,20000p,200000b,200000s
 

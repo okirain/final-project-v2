@@ -191,8 +191,8 @@
 % ============================================================
 \usepackage{graphicx}
 
-\newcommand{\judul}{ANALISIS PENURUNAN TEKANAN DAN TRANSFER KALOR HEAT PIPE DI REAKTOR ANTARIKSA MENGGUNAKAN PYTHON}
-\newcommand{\judulinggris}{Thesis Title in English}
+\newcommand{\judul}{SIMULASI 1D DAN DESAIN RETROFIT HEAT PIPE PASIF REAKTOR LUAR ANGKASA INDONESIA MARK 2}
+\newcommand{\judulinggris}{ONE-DIMENSIONAL SIMULATION AND PASSIVE HEAT-PIPE RETROFIT DESIGN OF THE INDONESIAN SPACE REACTOR MARK 2}
 
 \newcommand{\nama}{Muhammad Naufal Tamimi}
 \newcommand{\nim}{20/456315/TK/50445}
@@ -726,12 +726,36 @@ Sarjana Program Studi \prodi\\[0.6cm]
 \end{center}
 \setlength{\parindent}{1.27cm}
 
-Abstrak ditulis dengan maksimum 200 kata yang disusun dalam tiga alinea.
-Alinea pertama berisi tentang latar belakang secara ringkas.
+Reaktor Luar Angkasa Indonesia (ISR) dirancang oleh Khandaq dkk. (2020)
+dengan daya termal 500 kWth, 61 pin bahan bakar UN, dan pendingin Na-78K
+yang disirkulasikan oleh pompa elektromagnetik. Sistem pompa aktif
+menambah massa, daya parasitik, dan titik tunggal kegagalan. \emph{Heat
+pipe} logam alkali menawarkan pendinginan pasif yang telah dibuktikan
+pada KRUSTY, tetapi kelayakannya untuk geometri ISR belum pernah
+dievaluasi secara kuantitatif.
 
-Alinea kedua berisi tentang metodologi secara ringkas.
+Penelitian ini membangun simulator \emph{heat pipe} 1D non-CFD dalam
+bahasa Julia. Model menggabungkan jaringan resistansi termal terpusat
+dengan limit operasional analitik---viskos, sonik, entrainment, kapiler,
+didih, dan flooding---serta korelasi wick layar, serbuk sinter, dan
+annular. Validasi dilakukan terhadap data KRUSTY dan \emph{heat pipe}
+arterial Walker dkk. Simulator kemudian diterapkan pada ruang desain ISR
+Mark 2 untuk fluida Na, K, dan Li pada rentang suhu keluar 900--1200 K.
 
-Alinea ketiga berisi tentang hasil dan kesimpulan secara ringkas.
+Validasi KRUSTY menghasilkan galat maksimum 1,29\% pada 550--800 °C,
+sedangkan titik operasi nominal 310 W pada 810 °C menunjukkan
+\(\Delta T\) sebesar 14,1 K. Untuk kanal 0,6 cm, daya maksimum satu
+\emph{heat pipe} natrium hanya 1,23 kW atau 15,0\% dari kebutuhan 8,2 kW
+per pin; litium bahkan tidak layak di bawah 1300 K. Tiga opsi
+arsitektural dikuantifikasi: perluasan kanal menjadi 1,55 cm (kehilangan
+bahan bakar 18\%), matriks 72 \emph{heat pipe} interstitial 1,42 cm yang
+mampu membawa 500 kWth, dan penurunan daya menjadi 75 kWth. Opsi matriks
+menghilangkan sistem pompa 120 kg dan menghemat 85,4 kg (71\%) massa
+subsistem pendingin; setelah pembesaran teras, massa total naik 67,7 kg
+(11,9\%), tetapi titik tunggal kegagalan pompa berhasil dihilangkan.
+
+\textbf{Kata kunci:} \emph{heat pipe}, reaktor luar angkasa, ISR,
+natrium, pendinginan pasif
 
 \vspace{0.3cm}
 \noindent\textbf{\textit{Kata kunci:}} \textit{kata kunci 1, kata kunci 2, kata kunci 3, kata kunci 4}
@@ -760,15 +784,35 @@ Bachelor of Engineering in \prodien\\[0.6cm]
 \end{center}
 \selectlanguage{english}
 
-Teks dalam bahasa Inggris sangat disarankan dicek tata bahasanya
-misalnya dengan grammarly.com dan cek similarity misalnya dengan
-aplikasi TURNITIN.
+The Indonesian Space Reactor (ISR) proposed by Khandaq et al.~(2020) is
+a 500 kWth, 61-pin UN-fuelled fast reactor cooled by a pumped Na-78K
+loop. The electromagnetic pumps add mass, parasitic power, and a
+single-point failure mode. Alkali-metal heat pipes offer passive
+cooling, as demonstrated by KRUSTY, but their feasibility for the ISR
+geometry has not been quantified.
 
-First paragraph: background, briefly.
+This work develops a one-dimensional, non-CFD heat-pipe simulator in
+Julia. The model couples a lumped-parameter thermal resistance network
+with analytical operational limits---viscous, sonic, entrainment,
+capillary, boiling, and flooding---and with screen, sintered, and
+annular wick correlations. It is validated against KRUSTY and the Walker
+et al.~arterial heat pipe, then applied to the ISR Mark 2 design space
+for Na, K, and Li at 900--1200 K outlet temperature.
 
-Second paragraph: methodology, briefly.
+The KRUSTY validation gives a maximum error of 1.29\% over 550--800 °C,
+while the nominal 310 W operating point at 810 °C shows a 14.1 K
+temperature difference. For the existing 0.6 cm channel, the maximum
+single-pipe power is only 1.23 kW (15.0\% of the 8.2 kW per-pin
+requirement); lithium is unsuitable below 1300 K. Three architectures
+are quantified: channel enlargement to 1.55 cm (18\% fuel loss), a
+72-pipe interstitial matrix of 1.42 cm pipes capable of 500 kWth, and
+down-rating to 75 kWth. The matrix option removes the 120 kg pumped
+system and saves 85.4 kg (71\%) of cooling-system mass; after core
+enlargement the total mass increases by 67.7 kg (11.9\%), but the pump
+single-point failure is eliminated.
 
-Third paragraph: results and conclusion, briefly.
+\textbf{Keywords:} heat pipe, space reactor, ISR, sodium, passive
+cooling
 
 \selectlanguage{indonesian}
 \vspace{0.3cm}

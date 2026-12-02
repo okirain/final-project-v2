@@ -30,7 +30,7 @@ using Printf
 using JSON3
 
 const ROOT = normpath(joinpath(@__DIR__, ".."))
-const FIG = joinpath(ROOT, "report", "figures")
+const FIG = joinpath(ROOT, "figures")
 const DATA = joinpath(ROOT, "data")
 mkpath(FIG)
 mkpath(DATA)
