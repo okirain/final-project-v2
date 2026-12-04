@@ -26,10 +26,15 @@ dapat disimpulkan bahwa:
 3. **Tiga opsi arsitektur telah dikuantifikasi.** Opsi A (perluasan kanal
    menjadi 1,55 cm) memberikan massa total 453,7 kg dan massa spesifik
    0,907 kg/kWth, tetapi kehilangan 18,0% volume bahan bakar dan menuntut
-   pengayaan sekitar 63,4%, melampaui target 60%. Opsi B (matriks 72
-   *heat pipe* interstitial 1,42 cm) mampu membawa 500 kWth secara pasif
-   dengan pitch 5,02 cm, massa total 634,8 kg, dan massa spesifik
-   1,270 kg/kWth (+11,9% dari Mark 1). Opsi C (61 pipa 0,6 cm) yang
+   pengayaan sekitar 63,4% (nominal) hingga 67,1% (batas inventori),
+   melampaui kriteria desain kurang dari 60% [@khandaq2020]. Opsi B (kisi
+   heksagonal diperlebar dengan 54–96 *heat pipe*) mampu membawa 500 kWth
+   secara pasif; karena kelongsong pin heksagonal tersusun rapat pada pitch
+   awal, tidak ada rongga interstitial dan Opsi B bekerja dengan memperlebar
+   pitch. Massa totalnya 552,9–587,0 kg (1,106–1,174 kg/kWth), yaitu
+   antara 2,5% lebih ringan dan 3,5% lebih berat dari Mark 1—kira-kira
+   netral massa, bukan +11,9% seperti pada estimasi pitch sebaris yang
+   keliru. Opsi C (61 pipa 0,6 cm) yang
    diturunkan dayanya hanya menangani 75,1 kWth (massa total 452,3 kg;
    6,021 kg/kWth), tetapi cukup untuk panas peluruhan dan cocok sebagai
    sistem cadangan hibrida; varian hibridanya berdaya 500 kWth dengan massa
@@ -37,12 +42,17 @@ dapat disimpulkan bahwa:
 
 4. **Eliminasi pompa mengurangi massa subsistem pendingin dan titik
    tunggal kegagalan.** Sistem pompa Na-78K membutuhkan daya 286 W dan
-   bermassa sekitar 120 kg. Sistem *heat pipe* Opsi B bermassa 34,6 kg,
+   bermassa sekitar 120 kg (estimasi orde pertama; massa ini tidak termasuk
+   dalam 447,12 kg struktur reaktor dari Khandaq dkk.). Sistem *heat pipe*
+   Opsi B bermassa 34,6 kg,
    sehingga menghemat **85,4 kg (71%)** massa subsistem pendingin. Setelah
-   memperhitungkan pembesaran teras dan reflektor, massa total Opsi B naik
-   67,7 kg; namun pompa, pengontrol, dan manifold yang menjadi titik tunggal
-   kegagalan berhasil dihilangkan, dan redundansi N$- $ 2 tersedia melalui 72
-   pipa independen.
+   memperhitungkan pembesaran teras dan reflektor, massa total Opsi B
+   berubah antara −14,2 kg dan +19,9 kg dari Mark 1 (lihat butir 3); pompa,
+   pengontrol, dan manifold yang menjadi titik tunggal kegagalan berhasil
+   dihilangkan. Konfigurasi dasar $n$ pipa membawa tepat 500 kWth pada
+   margin nol sehingga belum menyediakan redundansi N$- $ 2; dengan
+   menambah pipa cadangan (mis. 56 pipa pada kasus 54 situs, sekitar
+   0,6 kg per pipa) redundansi tersebut baru terpenuhi.
 
 5. **Rekomendasi utama** adalah Opsi B untuk operasi pasif penuh 500 kWth
    pada suhu mendekati 1200 K, atau Opsi C hibrida apabila batas pengayaan

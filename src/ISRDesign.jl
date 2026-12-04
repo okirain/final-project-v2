@@ -28,6 +28,37 @@ export ISRCore, isr_core, isr_pin_power, isr_heatpipe, isr_feasibility,
        isr_required_diameter, isr_diameter_sweep, isr_fluid_comparison,
        isr_options, isr_mass_balance, channel_area, fuel_annulus_area
 
+# ---------------------------------------------------------------------------
+# Mark 1 mass breakdown.
+#
+# All values are from Khandaq et al. (2020), Table 2 ("Estimation of the ISR
+# mass"), and refer to the *reactor structure only* -- that table contains no
+# pumps or coolant-loop hardware.  Its rows sum to the quoted 447.12 kg:
+#   61 fuel-pin assemblies (incl. 155.65 kg fuel)  195.74 kg
+#   core block                                      50.80 kg
+#   multifoil insulation                             1.25 kg
+#   radial reflector + 6 control drums             194.37 kg
+#   reinforcement material                           4.96 kg
+#   ----------------------------------------------------------
+#   total                                          447.12 kg
+#
+# FUEL_MASS_KG is the UN mass *as reported by Khandaq*.  Note that the pure
+# geometry 61 * pi*(1.6325^2 - 0.38^2) * 25 cm * 14.264 g/cm^3 gives 172.26 kg,
+# i.e. Khandaq's 155.65 kg corresponds to about 90.4 % of the UN theoretical
+# density (12.89 g/cm^3) or a 22.6 cm active height.  The provenance of this
+# discrepancy is not stated in the source paper; see the thesis limitations.
+const MASS_TOTAL_KG       = 447.12
+const FUEL_MASS_KG        = 155.65
+const CORE_BLOCK_MASS_KG  = 50.80
+const REFLECTOR_MASS_KG   = 194.37
+
+# Pump / coolant-loop mass is NOT part of Khandaq's 447.12 kg (that figure is
+# reactor structure only).  The Mark 1 pumped loop is therefore modelled as the
+# 447.12 kg structure PLUS this allowance, which is a first-order estimate, not
+# a literature value: two EM pumps (2 x 30 kg), a controller (20 kg) and
+# manifolds (40 kg).
+const PUMP_SYSTEM_MASS_KG = 2 * 30.0 + 20.0 + 40.0
+
 """
     ISRCore
 
@@ -260,45 +291,69 @@ function isr_options(; T::Real = 1200.0)
     A_old = pi * (r_fuel_out^2 - r_fuel_in_old^2)
     A_new = max(pi * (r_fuel_out^2 - r_ch^2), 0.0)
     fuel_retained = A_new / A_old
+    # Upper bound: reactivity proportional to U-235 inventory, so enrichment
+    # scales as 1/fuel_retained.  This is the conservative (no extra factor)
+    # inventory-limit estimate, reported as `enrichment_inventory_pct`.
     enrichment_needed = c.enrichment / max(fuel_retained, 1e-6)
-    equiv_enrichment = c.enrichment * (1 + (1 - fuel_retained) * 0.85)
+    # Nominal screening estimate: a linear attenuation with a = 0.85, i.e. the
+    # enrichment rise is only 85 % as fast as the lost fuel fraction implies.
+    # The factor 0.85 is an ASSUMPTION with no literature basis (screening
+    # only); it must be replaced by a Monte Carlo neutronic calculation.  Since
+    # 0.85 < 1, this nominal value is a lower bound (optimistic) relative to
+    # the inventory limit above.
+    enrichment_attenuation = 0.85
+    equiv_enrichment = c.enrichment * (1 + (1 - fuel_retained) * enrichment_attenuation)
     optionA = (D_required = a.D_required, achieved = a.achieved,
                fuel_fraction_retained = fuel_retained,
                fuel_loss_pct = 100 * (1 - fuel_retained),
-               enrichment_naive_pct = enrichment_needed,
-               enrichment_realistic_pct = equiv_enrichment,
+               enrichment_inventory_pct = enrichment_needed,
+               enrichment_nominal_pct = equiv_enrichment,
                note = "Enlarging the channel consumes the annular fuel; " *
-                      "restoring reactivity needs ~30 % more U-235 or a longer core.")
+                      "restoring reactivity needs ~15 % (nominal) or " *
+                      "~22 % (inventory bound) more U-235, or a longer core.")
 
     # ---- Option B ---------------------------------------------------------
-    # A 4-ring (61-pin) hexagonal array has 6R^2 = 96 triangular interstices;
-    # the 6R = 24 sites on the outer boundary are excluded (not fully ringed by
-    # three pins), leaving 72 fully interior sites for interstitial heat pipes.
-    n_int = 72                       # interior interstitial sites, 61-pin array
-    Q_int_req = c.P_th / n_int
-    bsize = isr_required_diameter(Na; T = T, Q_req = Q_int_req,
-                                  wick = :arterial)
-    D_int = bsize.D_required
-    hp_int = isr_heatpipe(Na; D_out = D_int, wick = :arterial)
-    Q_int = max_power(hp_int, T)
-    Q_B = n_int * Q_int
-    pitch_B = c.pin_ff + D_int + 0.002   # 2 mm assembly clearance
-    width_old = (2 * 4 + 1) * c.pitch
-    width_new = (2 * 4 + 1) * pitch_B
-    core_block_mass_new = 50.8 * (width_new / width_old)^2
-    # The radial reflector and drums are annular: at constant thickness their
-    # mass scales with the circumference, not with the enclosed area.
-    reflector_mass_new = 194.37 * (width_new / width_old)
-    optionB = (D_interstitial = D_int, Q_per_pipe = Q_int, n_pipes = n_int,
-               Q_total = Q_B, margin = Q_B / c.P_th - 1,
-               pitch_new = pitch_B, width_old = width_old, width_new = width_new,
-               core_block_mass_delta = core_block_mass_new - 50.8,
-               reflector_mass_delta = reflector_mass_new - 194.37,
-               D_required_for_500kW = D_int,
-               note = "72 interstitial pipes sized for 500 kWth/72 each can " *
-                      "carry the full thermal power; the penalty is a larger, " *
-                      "heavier core.")
-
+    # The 4-ring (61-pin) hexagonal lattice has exactly 6R^2 = 96 elementary
+    # triangles.  However the pins are hexagonal prisms that tile face-to-face
+    # at pitch = flat-to-flat (3.4 cm), so at the baseline pitch there are NO
+    # interstitial voids: Option B works only by *widening* the pitch, which is
+    # what produces the mass penalty.  Because the number of usable sites is
+    # itself ambiguous (all 96 triangles vs the 54 that lie fully inside the
+    # outer ring -- the previously assumed 72 matches neither), Option B is
+    # reported as a sensitivity range rather than a single figure.
+    option_b_variant = function (n_int)
+        D_int = isr_required_diameter(Na; T = T, Q_req = c.P_th / n_int,
+                                      wick = :arterial).D_required
+        # A pipe at a triangle centre is p/sqrt(3) from each pin centre, and the
+        # hexagonal cell extends half the flat-to-flat (pin_ff/2) toward it, so
+        # the triangular-fit condition is
+        #   p/sqrt(3) >= pin_ff/2 + D/2 + clearance
+        # i.e. p = sqrt(3)*(pin_ff/2 + D/2 + clearance).  The old in-line form
+        # pin_ff + D + 2*clearance ignored the sqrt(3) and overstated the pitch.
+        pitch_B = sqrt(3) * (c.pin_ff / 2 + D_int / 2 + 0.001)
+        width_old = (2 * 4 + 1) * c.pitch
+        width_new = (2 * 4 + 1) * pitch_B
+        core_block_mass_new = CORE_BLOCK_MASS_KG * (width_new / width_old)^2
+        # The radial reflector and drums are annular: at constant thickness
+        # their mass scales with the circumference, not the enclosed area.
+        reflector_mass_new = REFLECTOR_MASS_KG * (width_new / width_old)
+        hp_int = isr_heatpipe(Na; D_out = D_int, wick = :arterial)
+        Q_int = max_power(hp_int, T)
+        (D_interstitial = D_int, Q_per_pipe = Q_int, n_pipes = n_int,
+         Q_total = n_int * Q_int, margin = n_int * Q_int / c.P_th - 1,
+         pitch_new = pitch_B, width_old = width_old,
+         width_new = width_new,
+         core_block_mass_delta = core_block_mass_new - CORE_BLOCK_MASS_KG,
+         reflector_mass_delta = reflector_mass_new - REFLECTOR_MASS_KG,
+         D_required_for_500kW = D_int)
+    end
+    optionB = merge(option_b_variant(54),
+                    (all = option_b_variant(96),
+                     note = "The pipes sit at the centres of a widened hexagonal " *
+                            "lattice; with hexagonal cladding there are no " *
+                            "pre-existing interstices at the baseline pitch. " *
+                            "Site count is uncertain (54 interior or 96 total), " *
+                            "so the mass penalty is a range."))
     # ---- Option C ---------------------------------------------------------
     hp_c = isr_heatpipe(Na; D_out = c.channel_id, wick = :arterial)
     Q_C = c.n_pins * max_power(hp_c, T)
@@ -341,7 +396,7 @@ function isr_mass_balance(; T::Real = 1200.0)
     mdot = Q / (cp_nak * dT)
     P_pump = mdot * dP / (rho_nak * eta_pump)
 
-    pump_mass = 2 * 30.0 + 20.0 + 40.0   # two EM pumps, controller, manifolds
+    pump_mass = PUMP_SYSTEM_MASS_KG
 
     hp_system(D, n) = begin
         t_wall = 0.06 * D
@@ -361,7 +416,9 @@ function isr_mass_balance(; T::Real = 1200.0)
     m_C = hp_system(c.channel_id, c.n_pins)
 
     mark1_total = c.mass + pump_mass
-    massA = c.mass - 0.01 * o.A.fuel_loss_pct * 155.65 + m_A
+    # Option A removes fuel in proportion to the lost annulus, valued at
+    # Khandaq's reported fuel mass (see the FUEL_MASS_KG note above).
+    massA = c.mass - 0.01 * o.A.fuel_loss_pct * FUEL_MASS_KG + m_A
     massB = c.mass + o.B.core_block_mass_delta + o.B.reflector_mass_delta + m_B
     massC = c.mass + m_C
 

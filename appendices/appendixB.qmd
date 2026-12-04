@@ -29,7 +29,7 @@
 | Tebal dinding kanal | 0,08 | cm |
 | Suhu masuk | 750 | K |
 | Suhu keluar | 950 | K |
-| Massa reaktor | 447,12 | kg |
+| Massa struktur reaktor (tanpa pompa) | 447,12 | kg |
 | Reaktivitas berlebih | 4023 | pcm |
 | $\beta_{\mathrm{eff}}$ | 0,00642 | - |
 

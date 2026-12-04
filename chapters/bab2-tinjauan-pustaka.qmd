@@ -47,8 +47,14 @@ dan suhu keluar 950 K.
 Parameter utama ISR dirangkum pada @tbl-isr. Reaktor memiliki reaktivitas
 berlebih 4023 pcm pada kondisi dingin bersih dan margin padam 4852 pcm.
 Estimasi massa total reaktor adalah 447,12 kg, dengan bahan bakar 155,65 kg.
-Koefisien reaktivitas suhu dan void bernilai negatif, sehingga reaktor
-memiliki umpan balik inherent yang stabil [@khandaq2020].
+Angka 447,12 kg ini adalah massa **struktur reaktor** menurut Tabel 2
+Khandaq dkk. dan **tidak** mencakup pompa maupun sistem pendingin:
+rinciannya ialah 195,74 kg rakitan 61 pin (termasuk 155,65 kg bahan bakar),
+50,80 kg blok teras, 1,25 kg insulasi multifoil, 194,37 kg reflektor radial
+dan drum kendali, serta 4,96 kg material penguat [@khandaq2020]. Massa
+sistem pompa Na-78K tidak dilaporkan dalam sumber tersebut dan diperkirakan
+terpisah pada Bab V. Koefisien reaktivitas suhu dan void bernilai negatif,
+sehingga reaktor memiliki umpan balik inherent yang stabil [@khandaq2020].
 
 | Parameter | Nilai | Satuan |
 |:----------|------:|:-------|
@@ -60,7 +66,7 @@ memiliki umpan balik inherent yang stabil [@khandaq2020].
 | Diameter dalam kanal pendingin | 0,6 | cm |
 | Tebal dinding kanal renium | 0,08 | cm |
 | Suhu masuk / keluar Na-78K | 750 / 950 | K |
-| Massa reaktor | 447,12 | kg |
+| Massa struktur reaktor (tanpa pompa) | 447,12 | kg |
 | Reaktivitas berlebih | 4023 | pcm |
 
 : Parameter utama ISR Mark 1 [@khandaq2020]. {#tbl-isr}

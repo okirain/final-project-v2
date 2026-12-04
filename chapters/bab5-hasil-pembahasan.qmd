@@ -122,7 +122,7 @@ dinaikkan dari 950 K menuju 1200 K agar retrofit pasif mungkin dilakukan.
 suhu uap, dibandingkan dengan kanal yang ada (0,6 cm) dan rongga bahan bakar
 (3,265 cm).](figures/isr_required_diameter.png){#fig-diameter width=85%}
 
-## Kelayakan Kanal 0,6 cm
+## Kelayakan Kanal 0,6 cm {#sec-feasibility}
 
 Daya per pin ISR adalah
 
@@ -159,16 +159,43 @@ bergantung pada asumsi laminar tersebut.
 
 ## Opsi Arsitektur ISR Mark 2
 
-### Opsi A — Perluasan Kanal
+### Opsi A — Perluasan Kanal {#sec-opsi-a}
 
-Untuk membawa 8,2 kW pada 1200 K, kanal pusat harus diperbesar dari 0,6 cm
-menjadi **1,55 cm** (natrium, wick arterial). Perluasan ini memakan anulus
-bahan bakar: fraksi bahan bakar yang tersisa hanya **82,0%**, atau
-kehilangan **18,0%** volume bahan bakar. Dengan asumsi reaktivitas
-sebanding dengan inventori U-235, pengayaan harus dinaikkan dari 55%
-menjadi sekitar **63,4%** (estimasi realistis) atau 67,1% (estimasi
-konservatif). Kedua nilai melampaui target desain ISR sebesar kurang dari
-60% [@khandaq2020].
+Untuk membawa 8,2 kW pada 1200 K, diameter luar (*outer diameter*, OD)
+*heat pipe* natrium dengan wick arterial harus mencapai **1,55 cm**. Kanal
+pusat (rongga bahan bakar) karena itu diperbesar dari **0,76 cm** (0,6 cm
+kanal ditambah dua dinding 0,08 cm) menjadi **1,55 cm**, dengan 1,55 cm
+adalah OD pipa, bukan diameter dalam kanal. Konvensi ini konsisten
+*rongga-ke-rongga*: pada kondisi awal, rongga bahan bakar selebar 0,76 cm
+sama dengan OD kanal, sehingga selubung (*envelope*) pipa dianggap sudah
+termasuk dalam OD 1,55 cm. Dengan demikian dinding rhenium diasumsikan
+terserap ke dalam selubung pipa, berbeda dari kasus kelayakan pada
+@sec-feasibility yang menempatkan pipa 0,6 cm di dalam kanal 0,6 cm tanpa
+menghitung selubung tambahan. Berdasarkan konvensi nominal ini, perluasan
+kanal memakan anulus bahan bakar: fraksi bahan bakar yang tersisa **82,0%**,
+atau kehilangan **18,0%** volume bahan bakar. Dua estimasi pengayaan
+dilaporkan, dan keduanya adalah perkiraan orde pertama dengan asumsi yang
+berbeda. Jika reaktivitas sebanding dengan inventori U-235, pengayaan harus
+naik secara eksak menjadi $55/0{,}820\approx$ **67,1\%**; ini adalah batas
+atas konservatif yang tidak memerlukan faktor tambahan. Nilai nominal
+**63,4\%** adalah bentuk linear dari koreksi yang sama dengan faktor
+atenuasi 0,85, yaitu peningkatan pengayaan hanya 85% secepat yang
+disiratkan oleh fraksi bahan bakar yang hilang. Faktor 0,85 tersebut
+adalah asumsi penapis (*screening*) tanpa acuan pustaka dan harus
+diverifikasi dengan perhitungan neutronik; karena $63{,}4\%<67{,}1\%$,
+nilai nominal bersifat optimistis (batas bawah). Kedua nilai melampaui
+kriteria desain ISR nomor lima, yaitu pengayaan U-235 kurang dari 60%
+[@khandaq2020].
+
+Sebagai sensitivitas konservatif, bila dinding rhenium 0,08 cm dihitung
+sebagai tambahan di luar OD pipa (rongga menjadi $1{,}55+2\times0{,}08=1{,}71$
+cm), volume bahan bakar yang hilang naik menjadi **23,2%** dan pengayaan
+realistis naik menjadi **65,9%**. Massa total Opsi A turun tipis dari
+**453,7 kg** menjadi **445,7 kg** karena hilangnya bahan bakar mengurangi
+massa yang digantikan pipa; massa spesifik menjadi 0,891 kg/kWth. Nilai
+nominal (18,0% dan 63,4%) tetap dipakai di seluruh tabel dan kesimpulan;
+sensitivitas ini hanya menunjukkan seberapa besar hasil bergeser terhadap
+asumsi selubung.
 
 Opsi A memberikan massa total sekitar **453,7 kg** dan massa spesifik
 **0,907 kg/kWth**, lebih ringan 20% dari Mark 1 (567,1 kg; 1,134 kg/kWth),
@@ -179,31 +206,45 @@ sehingga opsi ini praktis tidak layak; operasi harus mendekati 1200 K.
 
 ### Opsi B — Matriks *Heat Pipe* Interstitial
 
-Dengan mempertahankan kanal 0,6 cm dan menempatkan *heat pipe* di celah
-antar-pin, susunan 61 pin (empat cincin) memiliki $6R^2=96$ situs
-interstitial segitiga. Sebanyak $6R=24$ di antaranya berada di batas terluar
-sehingga tidak dikitari tiga pin penuh, menyisakan **72 situs interior** yang
-dapat menampung pipa. Setiap pipa harus membawa $500\,000/72=6944$ W. Pada
-1200 K, diameter yang diperlukan adalah **1,42 cm**, sehingga pitch meningkat
-dari 3,4 cm menjadi **5,02 cm** dan lebar teras dari 30,6 cm menjadi
-**45,2 cm** (faktor 1,48).
+Dengan mempertahankan kanal 0,6 cm, *heat pipe* tambahan ditempatkan pada
+kisi heksagonal yang diperlebar. Berbeda dari deskripsi awal, kelongsong
+pin berbentuk heksagonal [@khandaq2020] dan pada pitch sama dengan
+*flat-to-flat* (3,4 cm) sel-selnya tersusun rapat; **rongga interstitial
+tidak ada** pada geometri awal. Opsi B karena itu hanya bekerja dengan
+memperlebar pitch menjadi minimal
+$p=\sqrt3(d_{\mathrm{ff}}/2+D/2+c)$ dengan $c=1$ mm, dan pelebaran ini
+yang menimbulkan penalti massa. Jumlah situs juga ambigu: susunan memiliki
+96 segitiga elementer, tetapi hanya 54 yang terletak sepenuhnya di dalam
+cincin terluar; angka 72 yang dipakai sebelumnya tidak sesuai dengan
+keduanya. Karena itu hasil Opsi B dilaporkan sebagai rentang, bergantung
+pada asumsi situs:
 
-Total daya yang dapat dibawa adalah **500 kWth** dengan margin desain
-mendekati nol; penambahan satu atau dua pipa cadangan disarankan untuk
-margin operasional. Massa blok teras bertambah **60,2 kg** dan massa
-reflektor serta drum bertambah **92,9 kg** karena kelilingnya membesar.
-Sistem *heat pipe* (72 pipa, 1 m, Haynes 230, termasuk header) memiliki
-massa **34,6 kg**. Massa total menjadi **634,8 kg**, atau **+67,7 kg
-(+11,9%)** dibandingkan Mark 1 beserta sistem pompanya (567,1 kg). Massa
-spesifiknya **1,270 kg/kWth**, sekitar 12% lebih tinggi dari Mark 1.
+| Asumsi situs | $n$ | $D$ (cm) | Pitch (cm) | Lebar teras (cm) | Massa total (kg) | Massa spesifik (kg/kWth) |
+|:--|--:|--:|--:|--:|--:|--:|
+| 54 interior | 54 | 1,65 | 4,54 | 40,9 | 587,0 | 1,174 |
+| 96 seluruh | 96 | 1,23 | 4,19 | 37,7 | 552,9 | 1,106 |
 
-Kenaikan massa ini adalah harga dari operasi pasif penuh. Sebagai
-perbandingan, sistem pompa Mark 1 saja memiliki massa 120 kg; penggantian
-pompa dengan *heat pipe* menghemat **85,4 kg** atau **71%** massa sistem
-pendingin. Namun, konsekuensi geometri—pitch dan reflektor yang lebih
-besar—menghabiskan penghematan tersebut dan menambah sekitar 68 kg. Dengan
-kata lain, klaim ``*heat pipe* lebih ringan'' hanya benar untuk subsistem
-pendingin, bukan untuk seluruh reaktor.
+: Rentang Opsi B terhadap asumsi jumlah situs interstitial. {#tbl-opsi-b}
+
+Dengan kedua asumsi, semua pipa diisi agar totalnya tepat **500 kWth**,
+sehingga margin desainnya **nol**; konsekuensi redundansinya dibahas pada
+bagian keandalan. Penalti massa bergantung kuat pada asumsi situs. Pada
+kasus 54 situs (paling konservatif), massa blok teras bertambah **39,9 kg**
+dan massa reflektor serta drum bertambah **65,3 kg**, sehingga massa total
+menjadi **587,0 kg** (**+19,9 kg; +3,5%** dari Mark 1 beserta sistem
+pompanya, 567,1 kg; massa spesifik 1,174 kg/kWth). Pada kasus 96 situs,
+penalti massa justru berbalik menjadi **penghematan** 14,2 kg (−2,5%; massa
+total 552,9 kg; 1,106 kg/kWth). Sistem *heat pipe* itu sendiri bermassa
+**34,6 kg** pada kedua kasus. Angka penalti massa Opsi B sebelumnya
+(+67,7 kg; +11,9%) berasal dari pitch sebaris yang melebih-lebihkan
+pelebaran kisi, bukan dari geometri heksagonal yang benar; dengan rumus
+pitch yang benar, Opsi B mendekati netral massa, bukan lebih berat 12%.
+
+Kenaikan massa pada kasus konservatif adalah harga dari operasi pasif penuh.
+Sebagai perbandingan, sistem pompa Mark 1 saja memiliki massa 120 kg;
+penggantian pompa dengan *heat pipe* menghemat **85,4 kg** atau **71%**
+massa sistem pendingin. Pada kasus 54 situs, konsekuensi geometri
+menghabiskan sebagian besar penghematan tersebut.
 
 ### Opsi C — Penurunan Daya
 
@@ -226,14 +267,20 @@ total akibat kegagalan pompa.
 | Besaran | Mark 1 | Opsi A | Opsi B | Opsi C |
 |:--------|-------:|-------:|-------:|-------:|
 | Daya tertangani (kWth) | 500 | 500 | 500 | 75,1 |
-| Diameter pipa (cm) | 0,6 (kanal) | 1,55 | 1,42 | 0,6 |
-| Jumlah pipa | 0 (pompa) | 61 | 72 | 61 |
-| Massa total (kg) | 567,1 | 453,7 | 634,8 | 452,3 |
-| Massa spesifik (kg/kWth) | 1,134 | 0,907 | 1,270 | 6,021 |
-| Pengayaan | 55% | $\approx$ 63% | 55–60%* | 55% |
+| Diameter pipa (cm) | 0,6 (kanal) | 1,55 | 1,23–1,65 | 0,6 |
+| Jumlah pipa | 0 (pompa) | 61 | 54–96 | 61 |
+| Massa struktur (kg) | 447,1 | 453,7 | 552,9–587,0 | 452,3 |
+| Massa pompa/loop (kg) | 120 | – | – | – |
+| Massa total (kg) | 567,1 | 453,7 | 552,9–587,0 | 452,3 |
+| Massa spesifik (kg/kWth) | 1,134 | 0,907 | 1,106–1,174 | 6,021 |
+| Pengayaan | 55% | 63,4% (nominal)–67,1% (batas inventori) | 55–60%* | 55% |
 | Status | aktif | pasif | pasif | pasif (*derated*) |
 
-: Perbandingan opsi arsitektur ISR Mark 2. *Perlu verifikasi neutronik. {#tbl-opsi}
+: Perbandingan opsi arsitektur ISR Mark 2. Mark 1 = 447,12 kg struktur
+(Tabel 2 Khandaq dkk., tanpa pompa) + 120 kg estimasi sistem pompa; Opsi
+A/B/C menggantikan loop pompa sehingga hanya massa struktur yang dihitung.
+*Perlu verifikasi neutronik; nilai Opsi A adalah estimasi penapis dengan
+faktor atenuasi 0,85 tanpa acuan pustaka (lihat @sec-opsi-a). {#tbl-opsi}
 
 Varian **hibrida** Opsi C—mempertahankan sistem pompa Na-78K untuk daya
 nominal dan menambahkan 61 *heat pipe* 0,6 cm sebagai jalur cadangan—menangani
@@ -285,6 +332,17 @@ panas laten peleburan).](figures/startup_transient.png){#fig-transien width=80%}
 
 ## Massa, Daya Parasitik, dan Keandalan
 
+Dasar massa yang dipakai di sini perlu dinyatakan secara eksplisit karena
+angka 447,12 kg sering disalahartikan sebagai massa total reaktor. Nilai
+tersebut adalah massa **struktur** dari Tabel 2 Khandaq dkk. (195,74 kg
+rakitan pin termasuk 155,65 kg bahan bakar, 50,80 kg blok teras, 1,25 kg
+insulasi, 194,37 kg reflektor dan drum, serta 4,96 kg penguat) dan **tidak**
+mencakup pompa. Mark 1 yang dibandingkan di sini karena itu didefinisikan
+sebagai 447,12 kg struktur ditambah estimasi sistem pompa; totalnya
+**567,1 kg**. Estimasi pompa (dua pompa EM, pengontrol, dan manifold) sebesar
+**120 kg** adalah perkiraan orde pertama, bukan nilai pustaka, sehingga
+angka 567,1 kg memiliki ketidakpastian pada komponen tersebut.
+
 Sistem pompa Na-78K Mark 1 membutuhkan laju aliran 2,5 kg/s untuk
 $\Delta T=200$ K. Dengan penurunan tekanan 30 kPa dan efisiensi pompa 0,35,
 daya pompa adalah **286 W**, atau 0,057% dari daya termal dan sekitar 0,23%
@@ -295,17 +353,29 @@ daya, melainkan penghapusan komponen bergerak dan titik tunggal kegagalan.
 Sistem pompa (dua pompa EM, pengontrol, dan manifold) diperkirakan
 **120 kg**. Sistem *heat pipe* Opsi B sebesar **34,6 kg**, sehingga
 penghematan subsistem pendingin adalah **85,4 kg (71%)**. Namun, setelah
-memperhitungkan pembesaran teras dan reflektor, massa total Opsi B justru
-naik 67,7 kg. Untuk Opsi A, massa total turun 113,4 kg, tetapi dengan
-pengayaan 63,4%.
+memperhitungkan pembesaran teras dan reflektor, massa total Opsi B berubah
+antara **−14,2 kg** (96 situs) dan **+19,9 kg** (54 situs) dari Mark 1;
+dengan rumus pitch yang benar, Opsi B tidak lagi lebih berat 67,7 kg. Untuk
+Opsi A, massa total turun 113,4 kg, tetapi dengan pengayaan 63,4%.
 
 Dari sisi keandalan, Mark 1 memiliki dua pompa EM yang keduanya harus
 bekerja; kegagalan total aliran menyebabkan pemanasan teras dan potensi
-pelelehan. Opsi B dengan 72 pipa independen memiliki redundansi N$- $ 2:
-kegagalan dua pipa (2,8% kapasitas) hanya menaikkan suhu pipa tetangga dan
-tidak menghentikan reaktor. KRUSTY telah mendemonstrasikan bahwa reaktor
-tetap dapat beroperasi dengan beberapa *heat pipe* gagal
-[@poston2020design]. Namun, *heat pipe* memperkenalkan mode kegagalan baru:
+pelelehan. Opsi B dengan $n$ pipa independen memang menghilangkan titik
+tunggal kegagalan tersebut, tetapi karena diameter dipilih agar $n$ pipa
+membawa tepat 500 kWth, konfigurasi ini beroperasi pada margin nol dan
+**belum** memberikan redundansi N$- $ 2. Kegagalan satu pipa memaksa $n-1$
+pipa lain naik $1/(n-1)$ di atas rating (pada $n=54$, sekitar 1,9%;
+pada $n=96$, sekitar 1,1%); kegagalan dua pipa menuntut $n-2$ pipa
+membawa $500\,000/(n-2)$ W, yaitu $2/(n-2)$ di atas rating—di luar
+kemampuan *entrainment* pipa. Redundansi N$- $ 2 baru terpenuhi bila
+jumlah pipa ditingkatkan sehingga $n-2$ pipa masih menutup 500 kWth pada
+rating desain; untuk kasus 54 situs ini berarti sekitar 56 pipa. Penambahan
+pipa cadangan hanya menambah sekitar **0,6 kg per pipa**, jauh lebih murah
+daripada penalti geometri. KRUSTY
+telah mendemonstrasikan bahwa reaktor tetap dapat beroperasi dengan beberapa
+*heat pipe* gagal [@poston2020design], tetapi demonstrasi itu dilakukan pada
+sistem yang *oversized* dengan margin daya, bukan pada konfigurasi margin
+nol. Namun, *heat pipe* memperkenalkan mode kegagalan baru:
 *de-priming* arteri, pembekuan/pencairan berulang, dan migrasi natrium
 selama peluncuran. Mode ini perlu diuji secara eksperimental.
 
@@ -313,12 +383,19 @@ selama peluncuran. Mode ini perlu diuji secara eksperimental.
 
 Berdasarkan hasil di atas, rekomendasi untuk ISR Mark 2 adalah:
 
-1. **Untuk operasi pasif penuh 500 kWth:** gunakan **Opsi B**—matriks 72
-   *heat pipe* natrium interstitial berdiameter 1,42 cm pada pitch 5,02 cm,
-   dengan suhu operasi mendekati 1200 K. Opsi ini menghilangkan pompa dan
-   titik tunggal kegagalan, dengan konsekuensi massa total +11,9% dan
-   kebutuhan verifikasi neutronik karena pitch dan reflektor berubah.
-2. **Untuk mempertahankan pengayaan di bawah 60%:** gunakan **Opsi C
+1. **Untuk operasi pasif penuh 500 kWth:** gunakan **Opsi B**—*heat pipe*
+   natrium pada kisi heksagonal yang diperlebar, dengan suhu operasi
+   mendekati 1200 K. Bergantung pada asumsi situs, massa totalnya
+   **552,9–587,0 kg** (1,106–1,174 kg/kWth), yaitu antara 2,5% lebih ringan
+   dan 3,5% lebih berat dari Mark 1; jadi Opsi B kira-kira netral massa,
+   bukan lebih berat 12% seperti pada estimasi pitch sebaris yang keliru.
+   Ukuran dasar membawa tepat 500 kWth pada margin nol; **tambahkan pipa
+   cadangan** (mis. 56 pipa pada kasus 54 situs, +0,6 kg per pipa) agar
+   redundansi N$- $ 2 terpenuhi. Opsi ini menghilangkan pompa dan titik
+   tunggal kegagalan, dengan kebutuhan verifikasi neutronik karena pitch dan
+   reflektor berubah.
+2. **Untuk mempertahankan pengayaan di bawah 60%** (kriteria desain ISR
+   [@khandaq2020]): gunakan **Opsi C
    hibrida**—pertahankan pompa Na-78K untuk daya nominal dan tambahkan 61
    *heat pipe* 0,6 cm sebagai sistem pendingin pasif cadangan. Kapasitas
    75,1 kWth cukup untuk panas peluruhan dan memberikan waktu tambahan
@@ -327,7 +404,7 @@ Berdasarkan hasil di atas, rekomendasi untuk ISR Mark 2 adalah:
 3. **Untuk mempertahankan daya 500 kWth dan menurunkan massa:** **Opsi A**
    dengan kanal 1,55 cm memberikan massa terendah (453,7 kg; 0,907 kg/kWth),
    tetapi memerlukan pengayaan sekitar 63% atau perpanjangan teras. Opsi ini
-   hanya layak jika batas pengayaan 60% dilonggarkan.
+   hanya layak jika batas pengayaan 60% [@khandaq2020] dilonggarkan.
 
 ## Keterbatasan Penelitian
 
@@ -354,9 +431,39 @@ Keterbatasan utama penelitian ini adalah:
    (Blasius) atau model aliran uap yang lebih lengkap diperlukan untuk
    desain akhir. Limit *entrainment* yang mengendalikan pada studi ini tidak
    terpengaruh asumsi tersebut.
-6. **Tidak ada analisis radiator, perisai, dan konversi daya.** Massa total
-   yang dilaporkan hanya mencakup reaktor dan sistem pendingin, bukan
-   radiator atau konverter Stirling.
-7. **Keandalan tidak dikuantifikasi secara probabilistik.** Diperlukan
-   data MTBF dan analisis pohon kegagalan untuk klaim keandalan yang lebih
-   kuat.
+6. **Konvensi diameter memengaruhi Opsi A dan hasil kelayakan.** Hasil
+   Opsi C dan studi kelayakan bergantung pada konvensi yang sama, yaitu
+   pipa diperlakukan seolah menempati kanal tanpa selubung tambahan; bila
+   dinding rhenium dihitung terpisah, angka Opsi A bergeser seperti pada
+   sensitivitas di atas.
+7. **Geometri kisi Opsi B bersifat asumsi.** Kelongsong pin berbentuk
+   heksagonal sehingga pada pitch 3,4 cm tidak ada rongga interstitial;
+   Opsi B hanya berlaku dengan memperlebar pitch. Nilai pitch 3,4 cm itu
+   sendiri tidak tercantum dalam teks Khandaq dkk. dan berasal dari
+   `data/isr_specs.json`, sehingga harus diverifikasi terhadap gambar
+   desain asli. Jumlah situs yang dapat dipakai (54–96) juga belum pasti,
+   karena itu Opsi B dilaporkan sebagai rentang.
+8. **Massa bahan bakar dalam sumber tidak konsisten dengan geometri.**
+   Massa UN yang dilaporkan Khandaq dkk. adalah 155,65 kg, sedangkan
+   geometri anulus (61 pin, rongga 3,265 cm, lubang 0,76 cm, tinggi aktif
+   25 cm, $\rho=14{,}264$ g/cm$^3$) menghasilkan sekitar **172,3 kg**;
+   selisih 10,7% ini setara dengan kepadatan efektif 90,4% dari nilai
+   teoretis atau tinggi aktif 22,6 cm. Sumber tidak menjelaskan
+   penyebabnya. Analisis massa memakai nilai 155,65 kg (konsisten dengan
+   angka komponen lain di Tabel 2). Sensitivitasnya kecil: dengan 172,3 kg,
+   massa Opsi A berubah dari 453,7 menjadi 450,7 kg ($-3$ kg).
+9. **Baseline massa Mark 1 mencakup estimasi pompa yang tidak bersumber.**
+   Angka 447,12 kg adalah struktur reaktor saja; perbandingan total
+   menambahkan 120 kg estimasi sistem pompa. Blok teras (50,80 kg) dan
+   reflektor (194,37 kg) memang berasal dari Tabel 2 Khandaq dkk., tetapi
+   massa pompa 120 kg **tidak** tercantum dalam sumber tersebut dan
+   merupakan asumsi orde pertama, sehingga selisih massa Opsi B bergantung
+   pada asumsi itu.
+10. **Tidak ada analisis radiator, perisai, dan konversi daya.** Massa total
+    yang dilaporkan hanya mencakup reaktor dan sistem pendingin, bukan
+    radiator atau konverter Stirling.
+11. **Keandalan tidak dikuantifikasi secara probabilistik.** Diperlukan
+    data MTBF dan analisis pohon kegagalan untuk klaim keandalan yang lebih
+    kuat. Selain itu, Opsi B dirancang pada margin daya nol, sehingga
+    degradasi kinerja pipa (mis. penuaan wick, akumulasi gas tak-terkondensasi)
+    belum tercakup; margin operasional harus ditambahkan sebelum desain akhir.

@@ -178,18 +178,34 @@ Tiga opsi didefinisikan sebagai berikut.
 **Opsi A — perluasan kanal.** Kanal pusat diperbesar sampai diameter yang
 diperlukan untuk membawa 8,2 kW pada 1200 K dengan wick arterial natrium.
 Konsekuensi terhadap bahan bakar dihitung dari luas anulus bahan bakar:
-$A_f=\pi(r_{f,o}^2-r_{f,i}^2)$. Fraksi bahan bakar yang tersisa dan
-perkiraan pengayaan yang diperlukan dihitung secara orde pertama.
+$A_f=\pi(r_{f,o}^2-r_{f,i}^2)$. Fraksi bahan bakar yang tersisa
+$f_r=A_{f,\mathrm{baru}}/A_{f,\mathrm{lama}}$ menjadi dasar dua estimasi
+pengayaan orde pertama: batas inventori $e_{\mathrm{inv}}=55\%/f_r$, yaitu
+asumsi reaktivitas sebanding dengan inventori U-235, dan estimasi nominal
+$e_{\mathrm{nom}}=55\%\,[1+(1-f_r)\,a]$ dengan $a=0{,}85$. Faktor
+atenuasi $a$ adalah asumsi penapis, bukan hasil perhitungan neutronik:
+nilai ini menyatakan bahwa peningkatan pengayaan hanya 85% secepat yang
+disiratkan oleh fraksi bahan bakar yang hilang, dan nilainya harus
+diverifikasi ulang. Kedua estimasi dibandingkan dengan kriteria desain ISR
+nomor lima, yaitu pengayaan U-235 kurang dari 60% [@khandaq2020].
 
 **Opsi B — matriks interstitial.** Kanal 0,6 cm dipertahankan, dan
-*heat pipe* tambahan ditempatkan di celah antar-pin. Susunan heksagonal
-61 pin (empat cincin, $R=4$) memiliki $6R^2=96$ situs interstitial
-segitiga; sebanyak $6R=24$ situs terletak di batas terluar (berimpit dengan
-keliling susunan), sehingga tersisa $96-24=72$ situs interior penuh untuk
-menampung pipa. Diameter *heat pipe* dipilih agar total 72 pipa membawa
-500 kWth. Pitch baru dihitung dari *flat-to-flat* pin ditambah diameter
-pipa dan celah perakitan 2 mm. Massa blok teras diskalakan dengan luas,
-sedangkan massa reflektor dan drum diskalakan dengan keliling (tebal tetap).
+*heat pipe* tambahan ditempatkan pada kisi heksagonal yang diperlebar.
+Perlu dicatat bahwa kelongsong pin berbentuk heksagonal
+[@khandaq2020]; pada pitch sama dengan *flat-to-flat* (3,4 cm) sel-sel
+heksagonal tersusun rapat sehingga **tidak ada rongga interstitial** pada
+geometri awal. Opsi ini karena itu bekerja dengan memperlebar pitch, dan
+justru pelebaran inilah yang menimbulkan penalti massa. Susunan 61 pin
+(empat cincin, $R=4$) memiliki $6R^2=96$ segitiga elementer; jumlah situs
+yang dapat dipakai bersifat ambigu—seluruh 96 segitiga, atau hanya 54 yang
+terletak sepenuhnya di dalam cincin terluar—sehingga hasil Opsi B
+dilaporkan sebagai rentang sensitivitas, bukan satu angka. Jarak minimum
+untuk pipa di pusat segitiga adalah
+$p=\sqrt{3}(d_{\mathrm{ff}}/2+D/2+c)$ dengan $c=1$ mm, karena pipa
+terletak pada garis bagi tegak lurus sisi sel heksagonal; bentuk sebaris
+$d_{\mathrm{ff}}+D+2c$ melebih-lebihkan pitch. Massa blok teras diskalakan
+dengan luas, sedangkan massa reflektor dan drum diskalakan dengan keliling
+(tebal tetap).
 
 **Opsi C — penurunan daya.** Geometri dipertahankan; hanya 61 *heat pipe*
 0,6 cm yang dipasang. Total daya yang dapat dibuang menjadi

@@ -138,10 +138,10 @@ savefig(plt4, joinpath(FIG, "core_temp_profile.png"))
 # ---------------------------------------------------------------------------
 o = isr_options()
 # The three architectural options A, B and C, compared with the 500 kWth
-# nominal power.  Option A (enlarged channel) and Option B (interstitial
-# matrix) both carry the full 500 kWth; only the derated Option C falls short.
+# nominal power.  Option A (enlarged channel) and Option B (widened hexagonal
+# lattice) both carry the full 500 kWth; only the derated Option C falls short.
 capacities = [o.C.Q_total, o.B.Q_total, 500e3]
-names = ["C: 0.6 cm\n(down-rated)", "B: interstitial\nmatrix",
+names = ["C: 0.6 cm\n(down-rated)", "B: widened\nlattice",
          "A: enlarged\nchannel"]
 plt5 = bar(names, capacities ./ 1e3, color = [:gray60, :seagreen, :firebrick],
            ylabel = "Thermal power (kWth)", legend = false,
@@ -191,8 +191,10 @@ open(joinpath(DATA, "results_isr_options.csv"), "w") do io
     println(io, "option,quantity,value,unit")
     @printf(io, "A,D_required,%.4f,m\n", o.A.D_required)
     @printf(io, "A,fuel_loss,%.2f,%%\n", o.A.fuel_loss_pct)
-    @printf(io, "A,enrichment_realistic,%.2f,%%\n", o.A.enrichment_realistic_pct)
+    @printf(io, "A,enrichment_nominal,%.2f,%%\n", o.A.enrichment_nominal_pct)
+    @printf(io, "A,enrichment_inventory,%.2f,%%\n", o.A.enrichment_inventory_pct)
     @printf(io, "B,D_interstitial,%.4f,m\n", o.B.D_interstitial)
+    @printf(io, "B,D_all,%.4f,m\n", o.B.all.D_interstitial)
     @printf(io, "B,Q_per_pipe,%.1f,W\n", o.B.Q_per_pipe)
     @printf(io, "B,Q_total,%.1f,W\n", o.B.Q_total)
     @printf(io, "B,pitch,%.4f,m\n", o.B.pitch_new)
@@ -211,10 +213,14 @@ summary = (krusty_max_err = v.max_err,
            isr_max_06cm_W = maximum(r.Q_max for r in isr_feasibility()),
            optionA_D_m = o.A.D_required,
            optionA_fuel_loss_pct = o.A.fuel_loss_pct,
-           optionA_enrichment_pct = o.A.enrichment_realistic_pct,
+           optionA_enrichment_nominal_pct = o.A.enrichment_nominal_pct,
+           optionA_enrichment_inventory_pct = o.A.enrichment_inventory_pct,
            optionB_D_m = o.B.D_interstitial,
            optionB_Q_total_W = o.B.Q_total,
            optionB_pitch_m = o.B.pitch_new,
+           optionB_total_all_kg = 447.12 + o.B.all.core_block_mass_delta +
+                                  o.B.all.reflector_mass_delta + m.hp_mass_B_kg,
+           optionB_pitch_all_m = o.B.all.pitch_new,
            optionC_Q_total_W = o.C.Q_total,
            pump_power_W = m.pump_power_W,
            pump_mass_kg = m.pump_system_mass_kg,
