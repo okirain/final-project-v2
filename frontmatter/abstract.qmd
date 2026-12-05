@@ -29,9 +29,15 @@ correlations. It is validated against KRUSTY and the Walker et al. arterial
 heat pipe, then applied to the ISR Mark 2 design space for Na, K, and Li at
 900–1200 K outlet temperature.
 
-The KRUSTY validation gives a maximum error of 1.29% over 550–800 °C, while
-the nominal 310 W operating point at 810 °C shows a 14.1 K temperature
-difference. For the existing 0.6 cm channel, the maximum single-pipe power is
+The KRUSTY validation gives a maximum error of 3.45% over 500–800 °C against
+Poston et al.'s empirical throughput-limit curve; the reference points are
+digitised from that model curve, not from direct measurement. The largest error
+at 500 °C compares a first-principles viscous limit (Busse correlation, 31.0 W)
+with the 30 W of the curve's viscous branch. The 600–800 °C points lie exactly
+on the empirical flooding fit we implemented, so the zero error there only
+confirms the curve implementation rather than the accuracy of a theoretical
+flooding correlation. The nominal 310 W operating point at 810 °C shows a
+14.1 K temperature difference. For the existing 0.6 cm channel, the maximum single-pipe power is
 only 1.23 kW (15.0% of the 8.2 kW per-pin requirement); lithium is unsuitable
 below 1300 K. Three architectures are quantified: channel enlargement to
 1.55 cm (18% fuel loss), a 72-pipe interstitial matrix of 1.42 cm pipes

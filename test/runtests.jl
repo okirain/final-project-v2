@@ -57,7 +57,7 @@ using Test
         @test v.pass
         @test v.max_err <= 0.15
         for (T, err) in zip(v.T_C, v.rel_err)
-            if T >= 550.0
+            if T >= 500.0
                 @test abs(err) <= 0.15
             end
         end

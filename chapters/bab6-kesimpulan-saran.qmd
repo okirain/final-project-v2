@@ -7,9 +7,17 @@ dapat disimpulkan bahwa:
 
 1. **Simulator 1D non-CFD berhasil dibangun dan divalidasi.** Simulator
    terdiri atas modul properti fluida, geometri wick, limit operasional,
-   jaringan resistansi termal, validasi, dan desain ISR. Seluruh 74 uji
-   satuan lulus. Terhadap data KRUSTY, galat maksimum pada rentang
-   550–800 °C adalah **1,29%**; titik operasi nominal 310 W pada 800 °C
+   jaringan resistansi termal, validasi, dan desain ISR. Seluruh 75 uji
+   satuan lulus. Terhadap kurva limit *throughput* empiris KRUSTY, galat
+   maksimum pada rentang 500–800 °C adalah **3,45%**; titik acuannya
+   didigitalisasi dari kurva model Poston dkk., bukan pengukuran langsung.
+   Galat terbesar ini justru berasal dari titik 500 °C, yaitu limit viskos
+   pertama-prinsip (korelasi Busse, 31,0 W) yang dibandingkan dengan 30 W
+   pada cabang viskos kurva tersebut, sehingga merupakan prediksi fisika
+   yang independen. Titik 600–800 °C berada tepat pada kecocokan kurva
+   *flooding* empiris yang dipublikasikan, sehingga kesesuaiannya
+   membuktikan implementasi kurva dan properti fluida, bukan keunggulan
+   korelasi *flooding* teoretis. Titik operasi nominal 310 W pada 800 °C
    menghasilkan suhu uap 810,3 °C dan beda suhu evaporator–kondensor
    **14,1 K**. Terhadap *heat pipe* arterial Walker, galat adalah
    **+11,45%** dengan limit *entrainment* sebagai pengendali.

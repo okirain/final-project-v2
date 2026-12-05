@@ -30,8 +30,15 @@ dilakukan terhadap data KRUSTY dan *heat pipe* arterial Walker dkk. Simulator
 kemudian diterapkan pada ruang desain ISR Mark 2 untuk fluida Na, K, dan Li
 pada rentang suhu keluar 900–1200 K.
 
-Validasi KRUSTY menghasilkan galat maksimum 1,29% pada 550–800 °C, sedangkan
-titik operasi nominal 310 W pada 810 °C menunjukkan $\Delta T$ sebesar 14,1 K.
+Validasi KRUSTY menghasilkan galat maksimum 3,45% pada 500–800 °C terhadap
+kurva limit *throughput* empiris Poston dkk.; titik acuannya didigitalisasi
+dari kurva model tersebut, bukan dari pengukuran langsung. Galat terbesar di
+500 °C membandingkan limit viskos pertama-prinsip (korelasi Busse, 31,0 W)
+dengan 30 W pada cabang viskos kurva itu. Titik 600–800 °C berada tepat pada
+kecocokan kurva *flooding* empiris yang kita implementasikan sendiri, sehingga
+galat nol di sana hanya membuktikan implementasi kurva, bukan keunggulan
+korelasi *flooding* teoretis. Titik operasi nominal 310 W pada 810 °C
+menunjukkan $\Delta T$ sebesar 14,1 K.
 Untuk kanal 0,6 cm, daya maksimum satu *heat pipe* natrium hanya 1,23 kW atau
 15,0% dari kebutuhan 8,2 kW per pin; litium bahkan tidak layak di bawah 1300 K.
 Tiga opsi arsitektural dikuantifikasi: perluasan kanal menjadi 1,55 cm

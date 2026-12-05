@@ -5,11 +5,14 @@ Benchmark definitions and validation metrics.
 
 Two independent data sets are used:
 
-1. **KRUSTY / Kilopower sodium thermosyphon** (Gibson et al. 2020;
-   Poston et al. 2020).  Eight Haynes-230 heat pipes, 1.27 cm OD, 0.089 cm
-   wall, 15 g sodium, ~1 m long, screen wick in the evaporator and
-   gravity-assisted condensate return.  The measured transport limit rises
-   from about 30 W at 500 degC to roughly 700 W at 800 degC.
+1. **KRUSTY / Kilopower sodium thermosyphon** (Poston et al. 2020 results).
+   Eight Haynes-230 heat pipes, 1.27 cm OD, 0.089 cm wall, 15 g sodium,
+   ~1 m long, screen wick in the evaporator and gravity-assisted condensate
+   return. The reference is the *empirical throughput-limit curve* of Poston
+   et al. Fig. 7 (an Excel curve fit to individual GRC heat-pipe tests, not a
+   first-principles prediction), digitised at 500-800 degC; the curve rises
+   from about 30 W at 500 degC to roughly 700 W at 800 degC. These values are
+   curve points, not direct measurements.
 
 2. **Self-venting arterial sodium heat pipe** (Walker et al. 2013).
    1.91 cm OD, 1 m long, tested at 725 degC against gravity.  The measured
@@ -129,13 +132,13 @@ end
 """Rows of the benchmark CSV that belong to the KRUSTY power-limit curve."""
 function krusty_benchmark(path::AbstractString = joinpath(@__DIR__, "..", "data", "benchmark.csv"))
     rows = read_benchmark(path)
-    return filter(r -> r.source == "Gibson2020", rows)
+    return filter(r -> r.source == "Poston2020results", rows)
 end
 
 """Benchmark rows for the nominal KRUSTY operating point."""
 function nominal_rows(path::AbstractString = joinpath(@__DIR__, "..", "data", "benchmark.csv"))
     rows = read_benchmark(path)
-    return filter(r -> r.source == "Poston2020", rows)
+    return filter(r -> r.source == "Poston2020nominal", rows)
 end
 
 """
@@ -190,7 +193,7 @@ Returns a named tuple with vectors `T_C`, `Q_meas`, `Q_model`, `rel_err`,
 the controlling limit names, `max_err`, `pass` and the raw `rows`.
 """
 function krusty_validation(; path::AbstractString = joinpath(@__DIR__, "..", "data", "benchmark.csv"),
-                           tol::Real = 0.15, assert_T_min::Real = 550.0)
+                           tol::Real = 0.15, assert_T_min::Real = 500.0)
     hp = krusty_heatpipe()
     rows = krusty_benchmark(path)
     T_C = Float64[]
@@ -263,7 +266,7 @@ function validation_table(; path::AbstractString = joinpath(@__DIR__, "..", "dat
     kv = krusty_validation(path = path)
     out = NamedTuple[]
     for i in eachindex(kv.T_C)
-        push!(out, (source = "KRUSTY (Gibson 2020)", T_C = kv.T_C[i],
+        push!(out, (source = "KRUSTY (Poston 2020 Fig. 7)", T_C = kv.T_C[i],
                     Q_meas = kv.Q_meas[i], Q_model = kv.Q_model[i],
                     rel_err = kv.rel_err[i], controlling = kv.controlling[i]))
     end

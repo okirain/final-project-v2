@@ -3,3 +3,27 @@
 
 /.quarto/
 **/*.quarto_ipynb
+
+# ---------- Hasil build (dapat dibuat ulang) ----------
+# Quarto menjalankan xelatex di sini dan menyalin PDF akhir ke _output/.
+# Semua isi _output/ adalah keluaran build, bukan sumber; dibangun ulang
+# dengan `quarto render skripsi.qmd`.
+_output/
+
+# ---------- Berkas sementara LaTeX ----------
+# Ditulis oleh xelatex selama render. `skripsi.tex` juga dihasilkan Quarto
+# karena format memakai keep-tex: false, jadi bukan sumber (sumbernya .qmd).
+skripsi.tex
+*.aux
+*.log
+*.out
+*.toc
+*.lof
+*.lot
+*.fls
+*.fdb_latexmk
+*.bbl
+*.blg
+*.xdv
+*.run.xml
+*.synctex.gz

@@ -70,25 +70,28 @@ max_power(hp, 1073.15)
 Data validasi dikumpulkan dari literatur dan disimpan pada
 `data/benchmark.csv`. Nilai limit KRUSTY didigitalisasi dari Gambar 7
 Poston dkk. (2020), yang memuat kurva limit viskos, sonik, dan *flooding*
-beserta titik operasi pada fraksi suhu ternormalisasi
+serta limit *throughput* total pada fraksi suhu ternormalisasi
 $\tau=T/T_{\mathrm{nom}}$, dengan $T_{\mathrm{nom}}=1073{,}15$ K
-($\approx 800$ °C): yaitu $\tau\approx0{,}7$ (500 °C), $\approx0{,}9$
-(700 °C), $1{,}0$ (800 °C), dan titik nominal 310 W
-[@poston2020results]. Ketidakpastian digitalisasi diperkirakan 5–10%
-tergantung kemiringan kurva. Data Walker dkk. diambil dari Tabel 4 dan
-Tabel 5 publikasi mereka [@walker2013].
+($\approx 800$ °C). Kurva tersebut naik dari sekitar 30 W pada 500 °C
+($\tau\approx0{,}7$) hingga sekitar 700 W pada 800 °C
+($\tau=1{,}0$) [@poston2020results]; titik-titik ini diperlakukan sebagai
+limit *throughput*, bukan sebagai titik operasi. Ketidakpastian
+digitalisasi diperkirakan 5–10% tergantung kemiringan kurva. Data Walker
+dkk. diambil dari Tabel 4 dan Tabel 5 publikasi mereka [@walker2013].
 
 | Sumber | Kasus | $T$ (°C) | $Q$ (W) | $u_Q$ (W) |
 |:-------|:------|--------:|--------:|----------:|
-| Gibson dkk. (2020) | Titik operasi KRUSTY ($\tau\approx0{,}7$) | 500 | 30 | 5 |
-| Gibson dkk. (2020) | Limit KRUSTY | 550 | 200 | 20 |
-| Gibson dkk. (2020) | Limit KRUSTY | 600 | 300 | 30 |
-| Gibson dkk. (2020) | Limit KRUSTY | 700 | 500 | 50 |
-| Gibson dkk. (2020) | Limit KRUSTY | 800 | 700 | 70 |
+| Poston dkk. (2020) | Limit KRUSTY, cabang viskos ($\tau\approx0{,}7$) | 500 | 30 | 5 |
+| Poston dkk. (2020) | Limit KRUSTY | 550 | 200 | 20 |
+| Poston dkk. (2020) | Limit KRUSTY | 600 | 300 | 30 |
+| Poston dkk. (2020) | Limit KRUSTY | 700 | 500 | 50 |
+| Poston dkk. (2020) | Limit KRUSTY | 800 | 700 | 70 |
 | Poston dkk. (2020) | Operasi nominal | 800 | 310 | 15 |
 | Walker dkk. (2013) | Arterial 1,91 cm | 725 | 2600 | 200 |
 
-: Titik benchmark yang digunakan untuk validasi. {#tbl-bench}
+: Titik benchmark yang digunakan untuk validasi. Nilai KRUSTY adalah titik
+pada kurva limit *throughput* model (Gambar 7 Poston dkk.), bukan pengukuran
+langsung. {#tbl-bench}
 
 Parameter ISR disimpan pada `data/isr_specs.json` dan dibaca oleh modul
 `ISRDesign`. Pemisahan data dari kode memudahkan pembaruan apabila desain

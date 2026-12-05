@@ -73,8 +73,7 @@ Batasan masalah dalam penelitian ini adalah:
    layar (*screen*), serbuk sinter (*sintered powder*), dan celah annular
    dengan permukaan berpori halus.
 4. Rentang operasi dibatasi pada 900–1200 K untuk ISR, sedangkan validasi
-   KRUSTY memakai asersi kuantitatif pada 550–800 °C; titik 500 °C
-   diperlakukan sebagai titik operasi di bawah limit (bukan asersi).
+   KRUSTY memakai asersi kuantitatif pada 500–800 °C.
 5. Validasi menggunakan data yang didigitalisasi dari literatur; ketidak-
    pastian digitalisasi diperhitungkan dalam analisis galat.
 6. Aspek material jangka panjang (korosi, kompatibilitas, fluks neutron,

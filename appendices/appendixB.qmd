@@ -4,15 +4,17 @@
 
 | Sumber | Kasus | Fluida | $T$ (°C) | $Q$ (W) | $u_Q$ (W) |
 |:-------|:------|:-------|--------:|--------:|----------:|
-| Gibson dkk. (2020) | Titik operasi KRUSTY ($\tau\approx0{,}7$) | Na | 500 | 30 | 5 |
-| Gibson dkk. (2020) | Limit KRUSTY | Na | 550 | 200 | 20 |
-| Gibson dkk. (2020) | Limit KRUSTY | Na | 600 | 300 | 30 |
-| Gibson dkk. (2020) | Limit KRUSTY | Na | 700 | 500 | 50 |
-| Gibson dkk. (2020) | Limit KRUSTY | Na | 800 | 700 | 70 |
+| Poston dkk. (2020) | Limit KRUSTY, cabang viskos ($\tau\approx0{,}7$) | Na | 500 | 30 | 5 |
+| Poston dkk. (2020) | Limit KRUSTY | Na | 550 | 200 | 20 |
+| Poston dkk. (2020) | Limit KRUSTY | Na | 600 | 300 | 30 |
+| Poston dkk. (2020) | Limit KRUSTY | Na | 700 | 500 | 50 |
+| Poston dkk. (2020) | Limit KRUSTY | Na | 800 | 700 | 70 |
 | Poston dkk. (2020) | Operasi nominal | Na | 800 | 310 | 15 |
 | Walker dkk. (2013) | Arterial 1,91 cm | Na | 725 | 2600 | 200 |
 
-: Data benchmark lengkap (`data/benchmark.csv`). {#tbl-benchB}
+: Data benchmark lengkap (`data/benchmark.csv`). Nilai KRUSTY adalah titik kurva
+limit *throughput* model (Gambar 7 Poston dkk.), bukan pengukuran langsung.
+{#tbl-benchB}
 
 ## Parameter ISR
 

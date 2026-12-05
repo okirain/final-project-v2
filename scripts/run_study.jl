@@ -54,16 +54,17 @@ v = krusty_validation()
 plt1 = plot(T_C, visc, lw = 2, color = :firebrick, label = "Viscous (Busse)",
             ylims = (0, 1000), xlims = (400, 850),
             xlabel = "Vapour temperature (°C)", ylabel = "Power limit (W)",
-            title = "KRUSTY sodium thermosyphon: model vs. experiment",
+            title = "KRUSTY sodium thermosyphon: model vs. Poston throughput curve",
             legend = :topleft)
 plot!(plt1, T_C, son, lw = 2, color = :royalblue, label = "Sonic (Levy)")
 plot!(plt1, T_C, floo, lw = 2, color = :seagreen,
       label = "Flooding (published fit)")
 plot!(plt1, T_C, env, lw = 3, color = :black, ls = :dash, label = "Controlling limit")
 scatter!(plt1, v.T_C, v.Q_meas, mc = :white, ms = 7, msc = :black,
-         msw = 1.5, label = "Measured", yerror = [r.uncertainty_W for r in v.rows])
+         msw = 1.5, label = "Poston 2020 curve (digitised)",
+         yerror = [r.uncertainty_W for r in v.rows])
 hline!(plt1, [625.0], ls = :dot, color = :gray40, label = "5 kWth / 8 pipes")
-annotate!(plt1, 500, 60, text("operating point\n(below limit)", 7, :gray30))
+annotate!(plt1, 500, 60, text("viscous limit", 7, :gray30))
 
 savefig(plt1, joinpath(FIG, "krusty_val.png"))
 

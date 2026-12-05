@@ -5,35 +5,41 @@
 ### KRUSTY
 
 Hasil validasi terhadap kurva limit KRUSTY ditunjukkan pada
-@fig-krusty dan @tbl-valid. Model mereproduksi limit viskos pada suhu
-rendah dan limit *flooding* pada suhu tinggi. Titik 500 °C merupakan titik
-operasi pada fraksi suhu ternormalisasi $\tau=T/T_{\mathrm{nom}}\approx0{,}7$
-($T_{\mathrm{nom}}=1073{,}15$ K) yang berada di bawah limit; model memprediksi
-limit viskos 31,0 W, konsisten dengan titik operasi 30 W. Titik 550–800 °C
-digunakan untuk asersi kuantitatif.
+@fig-krusty dan @tbl-valid. Pembandingnya adalah kurva limit *throughput*
+tunak pada Gambar 7 Poston dkk., yang dibuat dengan mencocokkan kurva
+terhadap hasil uji *heat pipe* individual [@poston2020results]; titik-titik
+acuan karena itu merupakan nilai kurva model, bukan pengukuran langsung.
+Model mereproduksi limit viskos pada suhu rendah dan limit *flooding* pada
+suhu tinggi. Titik 500 °C berada pada cabang viskos, yang menurut Poston
+dkk. berlaku ketika *heat pipe* mendekati isotermal; model memprediksi
+limit viskos 31,0 W, yang dibandingkan dengan 30 W pada cabang viskos
+kurva tersebut (galat $+3{,}45\%$). Seluruh titik 500–800 °C digunakan
+untuk asersi kuantitatif.
 
-Galat maksimum pada rentang 550–800 °C adalah **1,29%**, jauh di bawah
-batas 15%. Pada 600, 700, dan 800 °C, limit *flooding* yang digunakan
-merupakan kecocokan kurva empiris yang dipublikasikan, sehingga kesesuaian
-yang sangat tinggi pada ketiga titik tersebut menunjukkan bahwa
-implementasi kurva dan properti fluida telah benar. Validasi yang bersifat
-prediktif adalah titik 550 °C (galat $-1{,}29\%$), di mana limit viskos
-fisik dan limit *flooding* empiris bertemu.
+Galat maksimum pada rentang 500–800 °C adalah **3,45%**, jauh di bawah
+batas 15%. Galat terbesar justru berada pada titik 500 °C, di mana limit
+viskos dihitung dari teori pertama-prinsip (korelasi Busse) dan karenanya
+merupakan prediksi fisika yang independen terhadap kecocokan empiris.
+Pada 600, 700, dan 800 °C, limit *flooding* yang digunakan merupakan
+kecocokan kurva empiris yang dipublikasikan, sehingga kesesuaian yang
+sangat tinggi pada ketiga titik tersebut menunjukkan bahwa implementasi
+kurva dan properti fluida telah benar, bukan bahwa korelasi *flooding*
+teoretis unggul.
 
-![Limit daya KRUSTY: perbandingan model dan data eksperimen. Kurva hitam
-putus-putus adalah limit yang mengendalikan; titik putih adalah data
-terdigitalisasi.](figures/krusty_val.png){#fig-krusty width=88%}
+![Limit daya KRUSTY: perbandingan model dan kurva limit empiris Poston dkk.
+Kurva hitam putus-putus adalah limit yang mengendalikan; titik putih adalah
+nilai kurva terdigitalisasi (bukan pengukuran langsung).](figures/krusty_val.png){#fig-krusty width=88%}
 
-| Sumber | $T$ (°C) | $Q_{\mathrm{data}}$ (W) | $Q_{\mathrm{model}}$ (W) | Galat (%) | Limit |
+| Sumber | $T$ (°C) | $Q_{\mathrm{kurva}}$ (W) | $Q_{\mathrm{model}}$ (W) | Galat (%) | Limit |
 |:-------|--------:|------------------------:|-------------------------:|----------:|:--------------|
-| KRUSTY | 500 | 30 | 31,0 | +3,45 | viskos |
+| KRUSTY | 500 | 30 | 31,0 | $+$ 3,45 | viskos |
 | KRUSTY | 550 | 200 | 197,4 | $-$ 1,29 | viskos |
 | KRUSTY | 600 | 300 | 300,0 | 0,00 | *flooding* |
 | KRUSTY | 700 | 500 | 500,0 | 0,00 | *flooding* |
 | KRUSTY | 800 | 700 | 700,0 | 0,00 | *flooding* |
 | Walker | 725 | 2600 | 2897,8 | +11,45 | *entrainment* |
 
-: Hasil validasi model terhadap data KRUSTY dan Walker. {#tbl-valid}
+: Hasil validasi model terhadap kurva limit empiris KRUSTY dan data Walker. {#tbl-valid}
 
 Pada titik operasi nominal 310 W dan 800 °C, model tunak memberikan suhu
 uap **810,3 °C**, beda suhu evaporator–kondensor **14,1 K**, dan resistansi
@@ -58,10 +64,18 @@ bahwa korelasi *entrainment* Cotter cukup akurat untuk desain awal.
 
 Validasi KRUSTY perlu dibaca dengan hati-hati. Model *throughput* yang
 dipublikasikan oleh Poston dkk. adalah kecocokan kurva empiris, bukan
-prediksi pertama-prinsip [@poston2020results]. Oleh karena itu, kesesuaian
-0% pada 600–800 °C membuktikan implementasi kurva, bukan keunggulan
-korelasi *flooding* teoritis. Sebaliknya, limit viskos pada 500–550 °C dan
-limit *entrainment* Walker merupakan prediksi fisik yang independen.
+prediksi pertama-prinsip [@poston2020results]; titik 500–800 °C karena itu
+merupakan nilai kurva, bukan pengukuran. Pada 600–800 °C, limit yang
+mengendalikan adalah cabang *flooding* empiris itu sendiri, sehingga
+kesesuaian 0% hanya membuktikan bahwa kurva dan properti fluida telah
+diimplementasikan dengan benar—bukan bahwa korelasi *flooding* teoritis
+akurat. Pada 500 °C, sebaliknya, limit yang mengendalikan adalah limit
+viskos yang dihitung terpisah dengan korelasi Busse dari properti
+termofisika natrium, sehingga kesesuaiannya (galat $+3{,}45\%$, galat
+terbesar pada rentang asersi) merupakan uji independen terhadap cabang
+empiris tersebut. Limit *entrainment* Walker juga merupakan prediksi fisik
+yang independen.
+
 Kombinasi keduanya menunjukkan bahwa kerangka limit dan properti fluida
 telah diimplementasikan dengan benar, sementara korelasi *flooding*
 teoritis tetap memiliki ketidakpastian yang lebih besar.
