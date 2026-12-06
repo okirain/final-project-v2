@@ -26,7 +26,7 @@ limit *throughput* model (Gambar 7 Poston dkk.), bukan pengukuran langsung.
 | Tinggi aktif | 25 | cm |
 | Pitch pin | 3,4 | cm |
 | *Flat-to-flat* pin | 3,4 | cm |
-| Diameter rongga | 3,265 | cm |
+| Diameter luar pelet bahan bakar | 3,265 | cm |
 | Diameter kanal | 0,6 | cm |
 | Tebal dinding kanal | 0,08 | cm |
 | Suhu masuk | 750 | K |

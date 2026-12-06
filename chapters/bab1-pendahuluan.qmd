@@ -69,9 +69,9 @@ Batasan masalah dalam penelitian ini adalah:
 2. Perhitungan neutronik tidak dilakukan ulang. Konsekuensi perubahan
    geometri terhadap reaktivitas hanya diestimasi secara orde pertama dan
    dinyatakan sebagai indikator, bukan hasil Monte Carlo.
-3. Fluida kerja dibatasi pada natrium, kalium, dan litium; wick dibatasi pada
-   layar (*screen*), serbuk sinter (*sintered powder*), dan celah annular
-   dengan permukaan berpori halus.
+3. Fluida kerja dibatasi pada natrium, kalium, dan litium. Wick yang
+   dievaluasi untuk ISR mencakup arterial (kasus utama), celah annular, dan
+   serbuk sinter; wick layar hanya dipakai dalam model validasi KRUSTY.
 4. Rentang operasi dibatasi pada 900–1200 K untuk ISR, sedangkan validasi
    KRUSTY memakai asersi kuantitatif pada 500–800 °C.
 5. Validasi menggunakan data yang didigitalisasi dari literatur; ketidak-
@@ -91,8 +91,8 @@ Tujuan penelitian ini adalah:
 3. Mengevaluasi kelayakan *heat pipe* Na, K, dan Li pada kanal 0,6 cm ISR
    serta menentukan diameter yang diperlukan untuk membawa 8,2 kWth per pin.
 4. Merumuskan dan membandingkan tiga opsi arsitektur ISR Mark 2, yaitu
-   perluasan kanal, matriks *heat pipe* interstitial, dan penurunan daya,
-   beserta estimasi massa dan daya parasitik.
+   perluasan kanal, matriks *heat pipe* interstitial, dan penurunan daya
+   (beserta varian hibridanya), beserta estimasi massa dan daya parasitik.
 
 ## Manfaat Penelitian
 

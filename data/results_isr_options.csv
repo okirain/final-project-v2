@@ -7,6 +7,6 @@ B,D_interstitial,0.0165,m
 B,D_all,0.0123,m
 B,Q_per_pipe,9259.3,W
 B,Q_total,500000.0,W
-B,pitch,0.0454,m
+B,pitch,0.0500,m
 C,Q_total,75122.9,W
 C,fraction,0.150,-

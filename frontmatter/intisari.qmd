@@ -6,10 +6,6 @@
 {\bfseries\MakeUppercase{\judul}}\\[0.4cm]
 \nama\\[0.2cm]
 \nim\\[0.5cm]
-Diajukan kepada Departemen Teknik Nuklir dan Teknik Fisika Fakultas Teknik\\
-Universitas Gadjah Mada pada tanggal \tglujian\\
-untuk memenuhi sebagian persyaratan untuk memperoleh derajat\\
-Sarjana Program Studi \prodi\\[0.6cm]
 {\bfseries INTISARI}
 \end{center}
 \setlength{\parindent}{1.27cm}
@@ -37,25 +33,25 @@ dari kurva model tersebut, bukan dari pengukuran langsung. Galat terbesar di
 dengan 30 W pada cabang viskos kurva itu. Titik 600–800 °C berada tepat pada
 kecocokan kurva *flooding* empiris yang kita implementasikan sendiri, sehingga
 galat nol di sana hanya membuktikan implementasi kurva, bukan keunggulan
-korelasi *flooding* teoretis. Titik operasi nominal 310 W pada 810 °C
-menunjukkan $\Delta T$ sebesar 14,1 K.
+korelasi *flooding* teoretis. Titik operasi nominal 310 W pada suhu 800 °C
+(suhu uap model 810,3 °C) menunjukkan $\Delta T$ sebesar 14,1 K.
 Untuk kanal 0,6 cm, daya maksimum satu *heat pipe* natrium hanya 1,23 kW atau
-15,0% dari kebutuhan 8,2 kW per pin; litium bahkan tidak layak di bawah 1300 K.
-Tiga opsi arsitektural dikuantifikasi: perluasan kanal menjadi 1,55 cm
-(kehilangan bahan bakar 18%), matriks 72 *heat pipe* interstitial 1,42 cm yang
-mampu membawa 500 kWth, dan penurunan daya menjadi 75 kWth. Opsi matriks
+15,0% dari kebutuhan 8,2 kW per pin; litium baru mencapai daya ini pada
+sekitar 1400 K, di luar rentang studi 900–1200 K. Tiga opsi arsitektural
+dikuantifikasi: perluasan kanal menjadi 1,55 cm (kehilangan bahan bakar 18%),
+matriks 54–96 *heat pipe* interstitial berdiameter 1,23–1,65 cm yang mampu
+membawa 500 kWth, dan penurunan daya menjadi 75,1 kWth (dengan varian hibrida
+yang mempertahankan pompa sebagai sistem cadangan). Opsi matriks
 menghilangkan sistem pompa 120 kg dan menghemat 85,4 kg (71%) massa subsistem
-pendingin; setelah pembesaran teras, massa total naik 67,7 kg (11,9%), tetapi
-titik tunggal kegagalan pompa berhasil dihilangkan.
+pendingin; setelah pembesaran teras, massa totalnya naik 29,5–65,0 kg
+(+5,2% hingga +11,5%) dari Mark 1. Pada ukuran margin nol, redundansi $N-2$
+baru terpenuhi bila pipa diperbesar untuk membawa $500/(n-2)$ kW.
 
 **Kata kunci:** *heat pipe*, reaktor luar angkasa, ISR, natrium, pendinginan
 pasif
 
 ```{=latex}
 \vspace{0.3cm}
-\noindent\textbf{\textit{Kata kunci:}} \textit{kata kunci 1, kata kunci 2, kata kunci 3, kata kunci 4}
-
-\bigskip
 \noindent
 \begin{tabular}{@{}l@{\hspace{0.3cm}}l@{\hspace{0.3cm}}l}
 Pembimbing Utama      & : & \pembimbingutama \\[4pt]

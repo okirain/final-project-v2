@@ -298,7 +298,13 @@ desain ISR tetap menggunakan Persamaan @eq-flooding.
 
 ## Korelasi Wick
 
-Tiga arsitektur wick dimodelkan dengan korelasi tertutup.
+Empat arsitektur wick dimodelkan dengan korelasi tertutup. Wick layar
+(*screen*) dipakai untuk mereproduksi KRUSTY; studi desain ISR menggunakan
+arterial (kasus utama), annular, dan sinter. Wick arterial tidak memiliki
+korelasi porositas-tertutup seperti tiga lainnya; geometrinya ditentukan
+langsung (permeabilitas tinggi pada saluran arteri dan permukaan berpori
+halus), sehingga merupakan *input* bukan hasil korelasi—hal ini dinyatakan
+eksplisit agar tidak disalahartikan sebagai prediksi.
 
 ### Layar (*Screen*)
 
@@ -345,6 +351,19 @@ dengan:
 - $r_{\mathrm{eff}}$ adalah jari-jari pori efektif wick (m);
 - $r_{\mathrm{pore}}$ adalah jari-jari pori permukaan berpori halus (m).
 
+### Arterial
+
+Wick arterial terdiri atas saluran cair berukuran besar (arteri) dengan
+permukaan berpori halus. Karena geometri arteri ditentukan oleh desain
+(mis. permeabilitas $K=10^{-7}$ m² dan jari-jari pori permukaan
+$r_{\mathrm{eff}}=50$ $\mu$m pada studi ini), tidak ada korelasi
+porositas-tertutup yang seragam seperti @eq-screen–@eq-annular. Nilai
+tersebut diperlakukan sebagai parameter desain yang harus divalidasi
+terhadap pengujian, bukan sebagai prediksi teoretis. Permukaan berpori halus
+menekan *entrainment*, sedangkan permeabilitas arteri yang tinggi menunda
+limit kapiler; keduanya menjadikan arterial wick dengan kinerja tertinggi
+pada pipa kecil.
+
 Konduktivitas termal efektif wick jenuh cairan dihitung dengan korelasi
 Maxwell:
 
@@ -373,9 +392,9 @@ dengan:
 - $B$ adalah konstanta Antoine–Clausius (K);
 - $T$ adalah suhu saturasi (K).
 
-Konstanta $A$ dan $B$ untuk Na, K, dan Li diambil dari data Alcock
-[@incropera2007] dan disesuaikan agar tekanan pada titik didih normal sama
-dengan 101,325 kPa. Massa jenis uap dihitung dengan hukum gas ideal:
+Konstanta $A$ dan $B$ untuk Na, K, dan Li merupakan hasil fitting terhadap
+data tekanan uap logam alkali yang ditabulasikan [@incropera2007] dan
+disesuaikan agar tekanan pada titik didih normal sama dengan 101,325 kPa. Massa jenis uap dihitung dengan hukum gas ideal:
 
 $$ \rho_v = \frac{p_{\mathrm{sat}}M_w}{R_uT} $$ {#eq-rhov}
 

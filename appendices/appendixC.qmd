@@ -19,16 +19,20 @@ sehingga $n=60$ yang digunakan dalam studi sudah memadai.
 
 ## Keseimbangan Energi
 
-Pada kondisi tunak, daya sumber $Q$ harus sama dengan daya yang dibuang
-ke sink. Untuk KRUSTY 310 W, model memberikan
-$T_v=1083{,}43$ K, $T_{\mathrm{sink}}=1063$ K, dan
-$R_{eq}=0{,}0659$ K/W, sehingga daya yang dibuang adalah
-$(T_v-T_{\mathrm{sink}})/R_{eq}=310$ W. Keseimbangan ini dipenuhi
-secara numerik hingga galat di bawah $10^{-6}$ W.
+Besaran $R_{eq}=(T_v-T_{\mathrm{sink}})/Q$ adalah **definisi**, bukan hasil
+pengukuran, sehingga menyatakan ulang $Q=(T_v-T_{\mathrm{sink}})/R_{eq}=Q$
+bersifat tautologis dan tidak menguji apa pun. Pemeriksaan yang
+sesungguhnya adalah residual neraca energi node uap pada solusi
+$\Sigma_i G_{rad,i}(T_i-T_v)=0$, yang menjadi kriteria konvergensi biseksi
+(toleransi $10^{-6}$ W); ini memastikan daya yang masuk ke uap dari dinding
+evaporator sama dengan daya yang keluar di kondensor. Uji satuan pada
+kelompok jaringan tunak hanya memeriksa sifat kualitatif ($T_v>T_{\mathrm{sink}}$,
+$R_{eq}>0$, $\Delta T_{ec}<30$ K, dan independensi mesh), bukan keseimbangan
+energi kuantitatif.
 
 ## Uji Satuan
 
-`test/runtests.jl` menjalankan 74 asersi dalam lima kelompok:
+`test/runtests.jl` menjalankan 75 asersi dalam delapan kelompok:
 
 1. **Properti fluida (26 asersi):** monotonisitas $p_{\mathrm{sat}}$,
    positivitas $h_{fg}$, $\rho$, $\sigma$, dan $\mu$; tekanan pada titik
@@ -37,13 +41,18 @@ secara numerik hingga galat di bawah $10^{-6}$ W.
    pori untuk layar, sinter, dan annular.
 3. **Limit operasional (13 asersi):** positivitas dan kemonotonan limit;
    limit *flooding* tak hingga untuk pipa tanpa gravitasi.
-4. **Validasi (11 asersi):** KRUSTY $\le15\%$, titik nominal $\Delta T\le20$ K,
-   Walker $\le15\%$, dan limit *entrainment* sebagai pengendali.
-5. **Jaringan dan desain ISR (19 asersi):** keseimbangan energi,
-   konvergensi mesh, respons transien, kelayakan 0,6 cm, ketiga opsi, dan
+4. **KRUSTY (10 asersi):** galat $\le15\%$ pada seluruh titik, titik
+   nominal $\Delta T\le20$ K.
+5. **Walker (2 asersi):** galat $\le15\%$ dan limit *entrainment* sebagai
+   pengendali.
+6. **Jaringan tunak (4 asersi):** $T_v>T_{\mathrm{sink}}$, $R_{eq}>0$,
+   $\Delta T_{ec}<30$ K, dan independensi mesh.
+7. **Respons transien (4 asersi):** kondisi tunak tercapai dan konsisten
+   dengan solusi tunak.
+8. **Desain ISR (11 asersi):** kelayakan 0,6 cm, ketiga opsi, dan
    penghematan massa.
 
-Seluruh 74 asersi lulus dalam waktu sekitar 6 detik.
+Seluruh 75 asersi lulus dalam waktu sekitar 6 detik.
 
 ## Perintah Reproduksi
 
@@ -55,7 +64,7 @@ julia --project=. -e 'using Pkg; Pkg.test()'
 julia --project=. scripts/run_study.jl
 
 # 3. Render laporan
-quarto render report/skripsi.qmd --to pdf
+quarto render skripsi.qmd
 ```
 
 Keluaran numerik tersimpan pada `data/results_summary.json`,

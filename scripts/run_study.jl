@@ -39,6 +39,9 @@ default(size = (820, 520), dpi = 200, fontfamily = "sans-serif",
         guidefontsize = 11, tickfontsize = 9, legendfontsize = 9,
         titlefontsize = 12, margin = 4Plots.mm)
 colors = [:firebrick, :royalblue, :seagreen, :darkorange, :purple]
+fluidlabel(f) = f.name == "Sodium" ? "Na" :
+                f.name == "Potassium" ? "K" :
+                f.name == "Lithium" ? "Li" : f.name
 
 # ---------------------------------------------------------------------------
 # 1. KRUSTY validation
@@ -51,20 +54,20 @@ floo = [krusty_flood_empirical(T) for T in T_C]
 env = [krusty_limit(hp, T + 273.15).minimum for T in T_C]
 
 v = krusty_validation()
-plt1 = plot(T_C, visc, lw = 2, color = :firebrick, label = "Viscous (Busse)",
+plt1 = plot(T_C, visc, lw = 2, color = :firebrick, label = "Viskos (Busse)",
             ylims = (0, 1000), xlims = (400, 850),
-            xlabel = "Vapour temperature (°C)", ylabel = "Power limit (W)",
-            title = "KRUSTY sodium thermosyphon: model vs. Poston throughput curve",
+            xlabel = "Suhu uap (°C)", ylabel = "Limit daya (W)",
+            title = "Thermosyphon natrium KRUSTY: model vs. kurva Poston",
             legend = :topleft)
-plot!(plt1, T_C, son, lw = 2, color = :royalblue, label = "Sonic (Levy)")
+plot!(plt1, T_C, son, lw = 2, color = :royalblue, label = "Sonik (Levy)")
 plot!(plt1, T_C, floo, lw = 2, color = :seagreen,
-      label = "Flooding (published fit)")
-plot!(plt1, T_C, env, lw = 3, color = :black, ls = :dash, label = "Controlling limit")
+      label = "Flooding (kecocokan terpublikasi)")
+plot!(plt1, T_C, env, lw = 3, color = :black, ls = :dash, label = "Limit pengendali")
 scatter!(plt1, v.T_C, v.Q_meas, mc = :white, ms = 7, msc = :black,
-         msw = 1.5, label = "Poston 2020 curve (digitised)",
+         msw = 1.5, label = "Kurva Poston 2020 (digitalisasi)",
          yerror = [r.uncertainty_W for r in v.rows])
-hline!(plt1, [625.0], ls = :dot, color = :gray40, label = "5 kWth / 8 pipes")
-annotate!(plt1, 500, 60, text("viscous limit", 7, :gray30))
+hline!(plt1, [625.0], ls = :dot, color = :gray40, label = "5 kWth / 8 pipa")
+annotate!(plt1, 500, 60, text("limit viskos", 7, :gray30))
 
 savefig(plt1, joinpath(FIG, "krusty_val.png"))
 
@@ -72,27 +75,27 @@ savefig(plt1, joinpath(FIG, "krusty_val.png"))
 # 2. ISR: 0.6 cm channel, fluid and temperature sweep
 # ---------------------------------------------------------------------------
 Tisr = 900.0:10.0:1200.0
-plt2 = plot(xlabel = "Heat-pipe vapour temperature (K)",
-            ylabel = "Power limit per pipe (W)",
-            title = "Existing 0.6 cm channel: single-pipe capability",
+plt2 = plot(xlabel = "Suhu uap heat pipe (K)",
+            ylabel = "Limit daya per pipa (W)",
+            title = "Kanal 0,6 cm yang ada: kemampuan satu pipa (Na, K, Li)",
             yscale = :log10, ylims = (1, 1e5), xlims = (900, 1200),
             legend = :right)
 for (i, f) in enumerate((Na, K, Li))
     q = [max(max_power(isr_heatpipe(f; D_out = 0.006, wick = :arterial), T), 1e-2)
          for T in Tisr]
-    plot!(plt2, Tisr, q, lw = 2.5, color = colors[i], label = f.name)
+    plot!(plt2, Tisr, q, lw = 2.5, color = colors[i], label = fluidlabel(f))
 end
 hline!(plt2, [isr_pin_power(isr_core())], ls = :dash, color = :black,
-       label = "8.2 kW per pin")
-annotate!(plt2, 930, 2e4, text("8.2 kW requirement", 8, :black))
+       label = "8,2 kW per pin")
+annotate!(plt2, 930, 2e4, text("kebutuhan 8,2 kW", 8, :black))
 savefig(plt2, joinpath(FIG, "isr_limits_sweep.png"))
 
 # ---------------------------------------------------------------------------
 # 3. ISR: diameter required to carry 8.2 kW
 # ---------------------------------------------------------------------------
-plt3 = plot(xlabel = "Vapour temperature (K)",
-            ylabel = "Required outer diameter (cm)",
-            title = "Diameter required for 8.2 kW per pin (Na, arterial wick)",
+plt3 = plot(xlabel = "Suhu uap (K)",
+            ylabel = "Diameter luar yang diperlukan (cm)",
+            title = "Diameter untuk 8,2 kW per pin (Na dan K, wick arterial)",
             ylims = (0.5, 6.0), xlims = (900, 1200), legend = :topleft)
 for (i, f) in enumerate((Na, K))
     dd = Float64[]
@@ -100,10 +103,10 @@ for (i, f) in enumerate((Na, K))
         r = isr_required_diameter(f; T = T, wick = :arterial)
         push!(dd, isnan(r.D_required) ? NaN : 100 * r.D_required)
     end
-    plot!(plt3, Tisr, dd, lw = 2.5, color = colors[i], label = f.name)
+    plot!(plt3, Tisr, dd, lw = 2.5, color = colors[i], label = fluidlabel(f))
 end
-hline!(plt3, [0.6], ls = :dash, color = :black, label = "existing channel (0.6 cm)")
-hline!(plt3, [3.265], ls = :dot, color = :gray40, label = "fuel cavity (3.265 cm)")
+hline!(plt3, [0.6], ls = :dash, color = :black, label = "kanal yang ada (0,6 cm)")
+hline!(plt3, [3.265], ls = :dot, color = :gray40, label = "pelet bahan bakar (3,265 cm)")
 savefig(plt3, joinpath(FIG, "isr_required_diameter.png"))
 
 # ---------------------------------------------------------------------------
@@ -118,17 +121,17 @@ is_lo = minimum(is.T_wall) - 273.15 - 8.0
 is_hi = maximum(is.T_wall) - 273.15 + 8.0
 
 p4a = plot(kr_z, kr.T_wall .- 273.15, lw = 2.5, color = :firebrick,
-           xlabel = "Normalised axial position", ylabel = "Wall temperature (°C)",
-           title = "KRUSTY pipe at 310 W", legend = false,
+           xlabel = "Posisi aksial ternormalisasi", ylabel = "Suhu dinding (°C)",
+           title = "Pipa KRUSTY pada 310 W", legend = false,
            ylims = (700, 820))
 vline!(p4a, [0.25, 0.80], ls = :dash, color = :gray50)
 annotate!(p4a, 0.13, 715, text("evap.", 7, :gray30))
-annotate!(p4a, 0.52, 715, text("adiabatic", 7, :gray30))
-annotate!(p4a, 0.90, 715, text("cond.", 7, :gray30))
+annotate!(p4a, 0.52, 715, text("adiabatik", 7, :gray30))
+annotate!(p4a, 0.90, 715, text("kond.", 7, :gray30))
 
 p4b = plot(is_z, is.T_wall .- 273.15, lw = 2.5, color = :royalblue,
-           xlabel = "Normalised axial position", ylabel = "Wall temperature (°C)",
-           title = "ISR pipe at 1.0 kW (Na, 0.6 cm)", legend = false,
+           xlabel = "Posisi aksial ternormalisasi", ylabel = "Suhu dinding (°C)",
+           title = "Pipa ISR pada 1,0 kW (Na, 0,6 cm)", legend = false,
            ylims = (is_lo, is_hi))
 vline!(p4b, [0.25, 0.55], ls = :dash, color = :gray50)
 plt4 = plot(p4a, p4b, layout = (1, 2), size = (1000, 430))
@@ -142,11 +145,11 @@ o = isr_options()
 # nominal power.  Option A (enlarged channel) and Option B (widened hexagonal
 # lattice) both carry the full 500 kWth; only the derated Option C falls short.
 capacities = [o.C.Q_total, o.B.Q_total, 500e3]
-names = ["C: 0.6 cm\n(down-rated)", "B: widened\nlattice",
-         "A: enlarged\nchannel"]
+names = ["C: 0,6 cm\n(diturunkan)", "B: kisi\ndiperlebar",
+         "A: kanal\ndiperbesar"]
 plt5 = bar(names, capacities ./ 1e3, color = [:gray60, :seagreen, :firebrick],
-           ylabel = "Thermal power (kWth)", legend = false,
-           title = "ISR Mark 2 cooling capacity at 1200 K",
+           ylabel = "Daya termal (kWth)", legend = false,
+           title = "Kapasitas pendinginan ISR Mark 2 pada 1200 K",
            ylims = (0, 600))
 hline!(plt5, [500.0], ls = :dash, color = :black)
 annotate!(plt5, 1.5, 520, text("500 kWth", 8, :black))
@@ -158,15 +161,15 @@ savefig(plt5, joinpath(FIG, "isr_options.png"))
 hp_tr = krusty_heatpipe(T_sink = 1063.0)
 tr = transient_response(hp_tr, t -> 310.0, (0.0, 600.0); n = 20, dt = 0.1)
 plt6 = plot(tr.t ./ 60, tr.T_v .- 273.15, lw = 2.5, color = :firebrick,
-            xlabel = "Time (min)", ylabel = "Vapour temperature (°C)",
-            title = "Pipe-only thermal response to a 310 W step",
-            label = "Vapour", ylims = (0, 900))
+            xlabel = "Waktu (menit)", ylabel = "Suhu uap (°C)",
+            title = "Respons termal pipa terhadap langkah daya 310 W",
+            label = "Uap", ylims = (0, 900))
 plot!(plt6, tr.t ./ 60, tr.T_evap .- 273.15, lw = 1.8, ls = :dash,
-      color = :darkorange, label = "Evaporator wall")
+      color = :darkorange, label = "Dinding evaporator")
 plot!(plt6, tr.t ./ 60, tr.T_cond .- 273.15, lw = 1.8, ls = :dot,
-      color = :royalblue, label = "Condenser wall")
+      color = :royalblue, label = "Dinding kondensor")
 hline!(plt6, [T_melt(Na) - 273.15], ls = :dot, color = :gray40,
-       label = "Na melting point")
+       label = "Titik leleh Na")
 savefig(plt6, joinpath(FIG, "startup_transient.png"))
 
 # ---------------------------------------------------------------------------

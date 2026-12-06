@@ -269,8 +269,9 @@ Quantify the three retrofit architectures.
 
 * **Option A** - retain 61 pins and enlarge the central channel to the
   diameter required for 8.2 kW per pin (arterial sodium wick).
-* **Option B** - keep the 0.6 cm channels and add 1.27 cm interstitial heat
-  pipes in a widened hexagonal matrix.
+* **Option B** - keep the 0.6 cm channels and add interstitial heat pipes of
+  the diameter required per pipe (1.23-1.65 cm for 96-54 sites) in a widened
+  hexagonal matrix.
 * **Option C** - keep the existing geometry and down-rate the reactor to the
   capacity of 61 central heat pipes (or operate a hybrid passive/pumped
   system).
@@ -318,19 +319,21 @@ function isr_options(; T::Real = 1200.0)
     # at pitch = flat-to-flat (3.4 cm), so at the baseline pitch there are NO
     # interstitial voids: Option B works only by *widening* the pitch, which is
     # what produces the mass penalty.  Because the number of usable sites is
-    # itself ambiguous (all 96 triangles vs the 54 that lie fully inside the
-    # outer ring -- the previously assumed 72 matches neither), Option B is
+    # itself ambiguous (all 96 triangles, the 72 without an edge on the outer
+    # perimeter, or the 54 that lie fully inside the outer ring), Option B is
     # reported as a sensitivity range rather than a single figure.
     option_b_variant = function (n_int)
         D_int = isr_required_diameter(Na; T = T, Q_req = c.P_th / n_int,
                                       wick = :arterial).D_required
-        # A pipe at a triangle centre is p/sqrt(3) from each pin centre, and the
-        # hexagonal cell extends half the flat-to-flat (pin_ff/2) toward it, so
-        # the triangular-fit condition is
-        #   p/sqrt(3) >= pin_ff/2 + D/2 + clearance
-        # i.e. p = sqrt(3)*(pin_ff/2 + D/2 + clearance).  The old in-line form
-        # pin_ff + D + 2*clearance ignored the sqrt(3) and overstated the pitch.
-        pitch_B = sqrt(3) * (c.pin_ff / 2 + D_int / 2 + 0.001)
+        # Hexagonal pins, flat-to-flat d_ff, tile flat-to-face, so the
+        # triangular-lattice centroid lies along the *corner* direction at a
+        # distance d_ff/sqrt(3) from each pin centre -- exactly the pin
+        # circumradius. The pin corners therefore bound the interstitial site,
+        # not the inscribed circle: with a pipe of radius D/2 and clearance c,
+        #   p/sqrt(3) >= d_ff/sqrt(3) + D/2 + c   =>   p = d_ff + sqrt(3)(D/2 + c).
+        # (The inscribed-circle form sqrt(3)(d_ff/2 + D/2 + c) ignored that the
+        # corners protrude toward the triangle centre and understated the pitch.)
+        pitch_B = c.pin_ff + sqrt(3) * (D_int / 2 + 0.001)
         width_old = (2 * 4 + 1) * c.pitch
         width_new = (2 * 4 + 1) * pitch_B
         core_block_mass_new = CORE_BLOCK_MASS_KG * (width_new / width_old)^2
@@ -349,11 +352,13 @@ function isr_options(; T::Real = 1200.0)
     end
     optionB = merge(option_b_variant(54),
                     (all = option_b_variant(96),
+                     mid = option_b_variant(72),
                      note = "The pipes sit at the centres of a widened hexagonal " *
                             "lattice; with hexagonal cladding there are no " *
                             "pre-existing interstices at the baseline pitch. " *
-                            "Site count is uncertain (54 interior or 96 total), " *
-                            "so the mass penalty is a range."))
+                            "Site count is uncertain (54 interior, 72 without a " *
+                            "perimeter edge, or 96 total), so the mass penalty " *
+                            "is a range."))
     # ---- Option C ---------------------------------------------------------
     hp_c = isr_heatpipe(Na; D_out = c.channel_id, wick = :arterial)
     Q_C = c.n_pins * max_power(hp_c, T)

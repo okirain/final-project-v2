@@ -15,8 +15,9 @@
     "reactor_mass_kg": 447.12,
     "mass_note": "Khandaq Table 2 reactor STRUCTURE only: 195.74 (61 pin assemblies incl. 155.65 kg fuel) + 50.80 core block + 1.25 insulation + 194.37 reflector/drums + 4.96 reinforcement. No pumps or coolant loop included.",
     "fuel_mass_kg": 155.65,
-    "fuel_mass_note": "UN mass as reported in Khandaq Table 2. Pure geometry (61 pins, 3.265 cm cavity, 0.76 cm hole, 25 cm, 14.264 g/cm3) gives 172.3 kg; reported value implies ~90.4% TD or 22.6 cm active height. Discrepancy not explained in the source.",
+    "fuel_mass_note": "UN mass as reported in Khandaq Table 2. Khandaq Fig. 2 gives a 25 cm UN column (axial: 7+0.1+25+0.1+5+6 = 43.2 cm = cladding height). At 25 cm the annulus geometry (61 pins, 3.265 cm OD, 0.76 cm hole) at theoretical 14.264 g/cm3 is 172.3 kg; the reported 155.65 kg is 90.3% of that, i.e. a normal ~90% TD fabrication density, consistent with the 25 cm height.",
     "core_block_mass_kg": 50.80,
+    "pin_pitch_note": "3.4 cm is a back-calculation, not stated in Khandaq text or figure: a solid-filler core-block model gives ~50 kg at p=3.4 cm (vs 50.80 kg reported, ~3% error), ~33 kg at 3.3 cm and ~70 kg at 3.5 cm.",
     "reflector_mass_kg": 194.37,
     "pump_system_mass_kg": 120.0,
     "pump_mass_note": "First-order estimate NOT from Khandaq: 2x30 kg EM pumps + 20 kg controller + 40 kg manifolds. Added to the 447.12 kg structure to form the Mark 1 comparison baseline (567.1 kg)."

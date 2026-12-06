@@ -69,7 +69,10 @@ sehingga reaktor memiliki umpan balik inherent yang stabil [@khandaq2020].
 | Massa struktur reaktor (tanpa pompa) | 447,12 | kg |
 | Reaktivitas berlebih | 4023 | pcm |
 
-: Parameter utama ISR Mark 1 [@khandaq2020]. {#tbl-isr}
+: Parameter utama ISR Mark 1. Nilai bersumber dari Khandaq dkk.
+[@khandaq2020] kecuali pitch 3,4 cm, yang tidak tercantum eksplisit dalam
+teks maupun gambar sumber dan direkonstruksi dari massa blok teras Tabel 2
+(lihat keterbatasan 7 pada Bab V). {#tbl-isr}
 
 Pada bagian diskusi, Khandaq dkk. menyatakan bahwa *heat pipe* natrium
 merupakan alternatif menjanjikan untuk menggantikan sistem pompa, karena

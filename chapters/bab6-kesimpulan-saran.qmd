@@ -13,8 +13,10 @@ dapat disimpulkan bahwa:
    didigitalisasi dari kurva model Poston dkk., bukan pengukuran langsung.
    Galat terbesar ini justru berasal dari titik 500 °C, yaitu limit viskos
    pertama-prinsip (korelasi Busse, 31,0 W) yang dibandingkan dengan 30 W
-   pada cabang viskos kurva tersebut, sehingga merupakan prediksi fisika
-   yang independen. Titik 600–800 °C berada tepat pada kecocokan kurva
+   pada cabang viskos kurva tersebut, sehingga merupakan uji yang relatif
+   independen terhadap cabang empiris—dengan catatan bahwa limit viskos
+   berskala $r_v^4$ dan jari-jari inti uap efektif (4,5 mm) dipilih, serta
+   ketidakpastian digitalisasi sekitar $\pm5$ W. Titik 600–800 °C berada tepat pada kecocokan kurva
    *flooding* empiris yang dipublikasikan, sehingga kesesuaiannya
    membuktikan implementasi kurva dan properti fluida, bukan keunggulan
    korelasi *flooding* teoretis. Titik operasi nominal 310 W pada 800 °C
@@ -31,41 +33,50 @@ dapat disimpulkan bahwa:
    1200 K, meningkat menjadi 2,92 cm pada 900 K. Litium baru layak pada
    sekitar 1400 K.
 
-3. **Tiga opsi arsitektur telah dikuantifikasi.** Opsi A (perluasan kanal
+3. **Tiga opsi arsitektur dan satu varian hibrida telah dikuantifikasi.**
+   Opsi A (perluasan kanal
    menjadi 1,55 cm) memberikan massa total 453,7 kg dan massa spesifik
    0,907 kg/kWth, tetapi kehilangan 18,0% volume bahan bakar dan menuntut
    pengayaan sekitar 63,4% (nominal) hingga 67,1% (batas inventori),
    melampaui kriteria desain kurang dari 60% [@khandaq2020]. Opsi B (kisi
    heksagonal diperlebar dengan 54–96 *heat pipe*) mampu membawa 500 kWth
-   secara pasif; karena kelongsong pin heksagonal tersusun rapat pada pitch
-   awal, tidak ada rongga interstitial dan Opsi B bekerja dengan memperlebar
-   pitch. Massa totalnya 552,9–587,0 kg (1,106–1,174 kg/kWth), yaitu
-   antara 2,5% lebih ringan dan 3,5% lebih berat dari Mark 1—kira-kira
-   netral massa, bukan +11,9% seperti pada estimasi pitch sebaris yang
-   keliru. Opsi C (61 pipa 0,6 cm) yang
-   diturunkan dayanya hanya menangani 75,1 kWth (massa total 452,3 kg;
+   secara pasif; karena kelongsong pin heksagonal bersisi datar saling
+   berhadapan pada pitch awal, tidak ada rongga interstitial dan Opsi B
+   bekerja dengan memperlebar pitch sehingga sudu pin membatasi situs.
+   Massa totalnya **596,6–632,1 kg** (1,193–1,264 kg/kWth), yaitu
+   **+5,2% hingga +11,5% lebih berat** dari Mark 1. Opsi C (61 pipa 0,6 cm)
+   yang diturunkan dayanya hanya menangani 75,1 kWth (massa total 452,3 kg;
    6,021 kg/kWth), tetapi cukup untuk panas peluruhan dan cocok sebagai
    sistem cadangan hibrida; varian hibridanya berdaya 500 kWth dengan massa
    total sekitar 572,3 kg (1,145 kg/kWth).
 
-4. **Eliminasi pompa mengurangi massa subsistem pendingin dan titik
-   tunggal kegagalan.** Sistem pompa Na-78K membutuhkan daya 286 W dan
+4. **Eliminasi pompa mengurangi massa subsistem pendingin dan mengganti
+   titik tunggal kegagalan dengan kegagalan tersebar.** Sistem pompa Na-78K
+   membutuhkan daya 286 W dan
    bermassa sekitar 120 kg (estimasi orde pertama; massa ini tidak termasuk
    dalam 447,12 kg struktur reaktor dari Khandaq dkk.). Sistem *heat pipe*
    Opsi B bermassa 34,6 kg,
    sehingga menghemat **85,4 kg (71%)** massa subsistem pendingin. Setelah
-   memperhitungkan pembesaran teras dan reflektor, massa total Opsi B
-   berubah antara −14,2 kg dan +19,9 kg dari Mark 1 (lihat butir 3); pompa,
-   pengontrol, dan manifold yang menjadi titik tunggal kegagalan berhasil
-   dihilangkan. Konfigurasi dasar $n$ pipa membawa tepat 500 kWth pada
-   margin nol sehingga belum menyediakan redundansi N$- $ 2; dengan
-   menambah pipa cadangan (mis. 56 pipa pada kasus 54 situs, sekitar
-   0,6 kg per pipa) redundansi tersebut baru terpenuhi.
+   memperhitungkan pembesaran teras, reflektor, dan drum, massa total Opsi B
+   berubah antara +29,5 kg dan +65,0 kg dari Mark 1 (lihat butir 3). Pompa,
+   pengontrol, dan manifold yang menjadi titik tunggal kegagalan memang
+   dihilangkan, tetapi pada ukuran margin nol setiap pipa beroperasi tepat
+   pada limit *entrainment*-nya, sehingga satu kegagalan pipa sudah
+   mendorong pipa lain di atas rating: risiko kegagalan terdistribusi, bukan
+   hilang. Konfigurasi dasar $n$ pipa karena itu belum menyediakan
+   redundansi $N-2$; redundansi tersebut baru terpenuhi bila pipa
+   **diperbesar** pada $n$ situs yang ada agar membawa $500/(n-2)$ kW
+   (mis. OD 1,68 cm pada 54 situs)—bukan dengan menambah pipa melebihi
+   jumlah situs maksimum.
 
-5. **Rekomendasi utama** adalah Opsi B untuk operasi pasif penuh 500 kWth
-   pada suhu mendekati 1200 K, atau Opsi C hibrida apabila batas pengayaan
-   60% dipertahankan. Opsi A hanya layak jika pengayaan dapat dinaikkan
-   atau teras diperpanjang.
+5. **Rekomendasi utama** adalah Opsi B dengan ukuran redundansi $N-2$ untuk
+   operasi pasif penuh 500 kWth pada suhu mendekati 1200 K, atau Opsi C
+   hibrida apabila batas pengayaan 60% dipertahankan. Ukuran margin nol
+   (+5,2% hingga +11,5% massa dari Mark 1) tidak dianjurkan karena satu
+   kegagalan pipa sudah melampaui limit; memperbesar pipa agar $n-2$ pipa
+   masih membawa 500 kWth menaikkan massa hanya sedikit (598,5–636,0 kg;
+   1,197–1,272 kg/kWth) dan menjadi rekomendasi desain. Opsi A hanya layak
+   jika pengayaan dapat dinaikkan atau teras diperpanjang.
 
 ## Saran
 
