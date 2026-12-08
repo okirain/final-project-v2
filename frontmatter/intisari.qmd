@@ -36,8 +36,8 @@ galat nol di sana hanya membuktikan implementasi kurva, bukan keunggulan
 korelasi *flooding* teoretis. Titik operasi nominal 310 W pada suhu 800 °C
 (suhu uap model 810,3 °C) menunjukkan $\Delta T$ sebesar 14,1 K.
 Untuk kanal 0,6 cm, daya maksimum satu *heat pipe* natrium hanya 1,23 kW atau
-15,0% dari kebutuhan 8,2 kW per pin; litium baru mencapai daya ini pada
-sekitar 1400 K, di luar rentang studi 900–1200 K. Tiga opsi arsitektural
+15,0% dari kebutuhan 8,2 kW per pin; litium baru mencapai 8,2 kW pada
+sekitar 1400 K (dengan diameter 1,36 cm), di luar rentang studi 900–1200 K. Tiga opsi arsitektural
 dikuantifikasi: perluasan kanal menjadi 1,55 cm (kehilangan bahan bakar 18%),
 matriks 54–96 *heat pipe* interstitial berdiameter 1,23–1,65 cm yang mampu
 membawa 500 kWth, dan penurunan daya menjadi 75,1 kWth (dengan varian hibrida
@@ -45,7 +45,9 @@ yang mempertahankan pompa sebagai sistem cadangan). Opsi matriks
 menghilangkan sistem pompa 120 kg dan menghemat 85,4 kg (71%) massa subsistem
 pendingin; setelah pembesaran teras, massa totalnya naik 29,5–65,0 kg
 (+5,2% hingga +11,5%) dari Mark 1. Pada ukuran margin nol, redundansi $N-2$
-baru terpenuhi bila pipa diperbesar untuk membawa $500/(n-2)$ kW.
+baru terpenuhi bila pipa diperbesar untuk membawa $500/(n-2)$ kW, sehingga
+konfigurasi yang direkomendasikan bermassa 598,5–636,0 kg (+5,5% hingga
++12,1%).
 
 **Kata kunci:** *heat pipe*, reaktor luar angkasa, ISR, natrium, pendinginan
 pasif

@@ -35,15 +35,16 @@ confirms the curve implementation rather than the accuracy of a theoretical
 flooding correlation. The nominal 310 W operating point at 800 °C (model
 vapour temperature 810.3 °C) shows a 14.1 K temperature difference. For the
 existing 0.6 cm channel, the maximum single-pipe power is only 1.23 kW (15.0%
-of the 8.2 kW per-pin requirement); lithium reaches this power only near
-1400 K, outside the 900–1200 K study range. Three architectures are quantified:
+of the 8.2 kW per-pin requirement); lithium reaches 8.2 kW only near
+1400 K (with a 1.36 cm diameter), outside the 900–1200 K study range. Three architectures are quantified:
 channel enlargement to 1.55 cm (18% fuel loss), a 54–96 pipe interstitial
 matrix of 1.23–1.65 cm pipes capable of 500 kWth, and down-rating to 75.1 kWth
 (with a hybrid variant that retains the pump as a backup system). The matrix
 option removes the 120 kg pumped system and saves 85.4 kg (71%) of
 cooling-system mass; after core enlargement the total mass increases by
 29.5–65.0 kg (+5.2% to +11.5%) relative to Mark 1. At the zero-margin size,
-$N-2$ redundancy is met only if the pipes are enlarged to carry $500/(n-2)$ kW.
+$N-2$ redundancy is met only if the pipes are enlarged to carry $500/(n-2)$ kW,
+giving the recommended 598.5–636.0 kg (+5.5% to +12.1%).
 
 **Keywords:** heat pipe, space reactor, ISR, sodium, passive cooling
 

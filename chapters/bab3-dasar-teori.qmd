@@ -16,7 +16,7 @@ dengan:
 - $Q$ adalah daya termal yang ditransfer melalui *heat pipe* (W);
 - $h_{fg}$ adalah kalor laten penguapan (J/kg).
 
-Persamaan @eq-mdot menjadi penghubung antara daya termal dan laju aliran yang
+@eq-mdot menjadi penghubung antara daya termal dan laju aliran yang
 menentukan semua penurunan tekanan.
 
 Pengembalian kondensat digerakkan oleh tekanan kapiler pada meniskus.
@@ -294,7 +294,7 @@ Untuk KRUSTY, model throughput yang dipublikasikan merupakan kecocokan
 kurva empiris terhadap data uji individual, bukan korelasi *flooding*
 murni [@poston2020results]. Oleh karena itu, pada validasi KRUSTY digunakan
 cabang *flooding* empiris yang dinyatakan pada Bab IV, sedangkan studi
-desain ISR tetap menggunakan Persamaan @eq-flooding.
+desain ISR tetap menggunakan @eq-flooding.
 
 ## Korelasi Wick
 

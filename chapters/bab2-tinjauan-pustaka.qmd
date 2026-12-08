@@ -11,14 +11,16 @@ juga kesederhanaan sistem termal, massa, dan keandalan [@elgenk2009].
 SNAP-10A (1965) merupakan reaktor fisi pertama yang dioperasikan di orbit.
 Sistem ini menggunakan paduan NaK sebagai pendingin, konversi termoelektrik,
 dan menghasilkan sekitar 500 W listrik. Uni Soviet mengembangkan BUK dan
-TOPAZ untuk misi radar laut; TOPAZ-I menghasilkan sekitar 5–6 kWe dengan
-pendingin NaK dan moderator zirkonium hidrida, sedangkan TOPAZ-II
-menggunakan konversi termionik. Reaktor-reaktor tersebut membuktikan
+TOPAZ untuk misi radar laut; BUK menggunakan konversi termoelektrik,
+sedangkan kedua reaktor TOPAZ (TOPAZ-I dan TOPAZ-II) menggunakan konversi
+termionik. TOPAZ-I menghasilkan sekitar 5–6 kWe dengan pendingin NaK dan
+moderator zirkonium hidrida. Reaktor-reaktor tersebut membuktikan
 kelayakan pendingin logam cair, tetapi juga memperlihatkan kerumitan sistem
 pompa, radiator, dan kontrol.
 
 Program SP-100 pada 1980-an merancang reaktor 100 kWe berpendingin litium
-dengan konversi Stirling, namun tidak pernah diterbangkan. Pada 1990–2000-an,
+dengan konversi termoelektrik sebagai baseline, sementara konversi Stirling
+dikaji sebagai alternatif; program ini tidak pernah diterbangkan. Pada 1990–2000-an,
 konsep reaktor kecil seperti SAIR, S4, HOMER, dan HP-STMC beralih ke
 *heat pipe* logam alkali untuk menghilangkan pompa dan menyederhanakan
 sistem [@elgenk2004; @mason2011]. SAFE-400, misalnya, menggunakan modul

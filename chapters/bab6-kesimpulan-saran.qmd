@@ -28,10 +28,11 @@ dapat disimpulkan bahwa:
    daya maksimum satu *heat pipe* natrium dengan wick arterial adalah
    **1,23 kW (15,0%)**; kalium 0,79 kW (9,6%); litium 25 W (0,3%); dan wick
    sinter natrium 8,65 W (0,1%). Limit yang mengendalikan adalah
-   *entrainment* untuk wick arterial/annular dan kapiler untuk wick sinter.
+   *entrainment* (1,23 kW arterial dan 1,12 kW annular) dan kapiler untuk
+   wick sinter.
    Diameter yang diperlukan untuk 8,2 kW adalah **1,55 cm** (Na) pada
-   1200 K, meningkat menjadi 2,92 cm pada 900 K. Litium baru layak pada
-   sekitar 1400 K.
+   1200 K, meningkat menjadi 2,92 cm pada 900 K. Litium baru mencapai
+   8,2 kW pada sekitar 1400 K dengan **diameter 1,36 cm**.
 
 3. **Tiga opsi arsitektur dan satu varian hibrida telah dikuantifikasi.**
    Opsi A (perluasan kanal

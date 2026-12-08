@@ -153,7 +153,10 @@ persamaan limit (mis. @eq-viscous, @eq-sonic, @eq-entrainment, @eq-boiling)
 hanya bergantung pada $T_v$, bukan pada $T_{\mathrm{sink}}$. Suhu sink baru
 berpengaruh pada model jaringan termal tunak/transien; untuk profil suhu
 pada @fig-profil digunakan $T_{\mathrm{sink}}=1150$ K agar kondensor dinding
-berada di sekitar 887 °C pada 1,0 kW.
+berada di sekitar 887 °C pada 1,0 kW. Pada bagian kondensor, suku wick pada
+konduktansi radial digantikan oleh resistansi film kondensasi dengan
+koefisien perpindahan panas $h_{\mathrm{cond}}=5000$ W/(m$^2\cdot$K) yang
+diasumsikan tetap.
 
 Tiga jenis wick dibandingkan:
 

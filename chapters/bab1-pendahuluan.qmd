@@ -13,10 +13,10 @@ panel surya tidak lagi mampu menyediakan daya yang memadai untuk misi
 *deep space*. Reaktor fisi nuklir menjadi satu-satunya sumber energi yang
 mampu memberikan daya tinggi, masa pakai panjang, dan independensi dari
 cahaya Matahari [@elgenk2009]. Reaktor luar angkasa generasi awal seperti
-SNAP-10A, BUK, dan TOPAZ membuktikan bahwa pendingin logam cair dan
-konversi termoelektrik dapat dioperasikan di orbit, tetapi sistem pompa dan
-sirkuit pendingin aktif menambah massa, daya parasitik, dan titik tunggal
-kegagalan.
+SNAP-10A dan BUK (konversi termoelektrik) serta TOPAZ (konversi termionik)
+membuktikan bahwa pendingin logam cair dan konversi termal dapat
+dioperasikan di orbit, tetapi sistem pompa dan sirkuit pendingin aktif
+menambah massa, daya parasitik, dan titik tunggal kegagalan.
 
 *Heat pipe*—perangkat perpindahan panas dua fase yang bersifat pasif—telah
 lama dipertimbangkan sebagai alternatif pendingin reaktor luar angkasa
@@ -74,8 +74,8 @@ Batasan masalah dalam penelitian ini adalah:
    serbuk sinter; wick layar hanya dipakai dalam model validasi KRUSTY.
 4. Rentang operasi dibatasi pada 900–1200 K untuk ISR, sedangkan validasi
    KRUSTY memakai asersi kuantitatif pada 500–800 °C.
-5. Validasi menggunakan data yang didigitalisasi dari literatur; ketidak-
-   pastian digitalisasi diperhitungkan dalam analisis galat.
+5. Validasi menggunakan data yang didigitalisasi dari literatur;
+   ketidakpastian digitalisasi diperhitungkan dalam analisis galat.
 6. Aspek material jangka panjang (korosi, kompatibilitas, fluks neutron,
    *creep*) dan integrasi radiator tidak dimodelkan secara rinci.
 

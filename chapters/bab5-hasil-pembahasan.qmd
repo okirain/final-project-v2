@@ -44,7 +44,8 @@ nilai kurva terdigitalisasi (bukan pengukuran langsung).](figures/krusty_val.png
 | KRUSTY | 800 | 700 | 700,0 | 0,00 | *flooding* |
 | Walker | 725 | 2600 | 2897,8 | +11,45 | *entrainment* |
 
-: Hasil validasi model terhadap kurva limit empiris KRUSTY dan data Walker. {#tbl-valid}
+: Hasil validasi model terhadap kurva limit empiris KRUSTY dan data Walker.
+Galat dihitung sebelum nilai daya dibulatkan. {#tbl-valid}
 
 Pada titik operasi nominal 310 W dan 800 °C, model tunak memberikan suhu
 uap **810,3 °C**, beda suhu evaporator–kondensor **14,1 K**, dan resistansi
@@ -120,6 +121,11 @@ celahnya tinggi, tetapi permukaan berpori halus menekan *entrainment*.
 Hasil ini menunjukkan bahwa untuk pipa kecil, permeabilitas lintasan cair
 lebih penting daripada ukuran pori permukaan.
 
+Perlu dicatat bahwa studi ISR mengasumsikan jari-jari pori permukaan
+arterial **50 µm**, jauh lebih halus daripada benchmark Walker dkk. sebesar
+**0,35 mm**; angka 1,23 kW dan diameter 1,55 cm karena itu mengandaikan
+fabrikasi pori halus yang masih memerlukan pengujian eksperimental.
+
 | Fluida | Arterial | Annular | Sinter |
 |:-------|---------:|--------:|-------:|
 | Na | 1232 | 1124 | 8,65 |
@@ -156,10 +162,10 @@ wick sinter natrium 8,65 W (0,1%). Dengan demikian, jawaban atas pertanyaan
 kedua adalah **tidak**: satu *heat pipe* 0,6 cm tidak mampu membawa
 8,2 kWth, bahkan pada suhu operasi tertinggi dalam envelope desain.
 
-Kegagalan ini bukan disebabkan oleh limit sonik—limit sonik pada 1200 K
-masih sekitar 7,9 kW—maupun limit kapiler (4,9 kW), melainkan oleh
-**limit *entrainment*** sebesar 1,23 kW untuk wick arterial/annular dan
-**limit kapiler** untuk wick sinter. Pada pipa
+Selain limit sonik (7,9 kW) dan limit kapiler (4,9 kW) yang juga berada di
+bawah 8,2 kW, pembatas utama yang paling rendah (mengendalikan) adalah
+**limit *entrainment*** sebesar 1,23 kW (arterial) dan 1,12 kW (annular),
+sedangkan untuk wick sinter yang mengendalikan adalah **limit kapiler**. Pada pipa
 kecil, kecepatan uap tinggi dan permeabilitas lintasan cair terbatas,
 sehingga daya yang dapat dibawa jauh di bawah kebutuhan. Konsekuensinya,
 retrofit pasif penuh tidak mungkin dilakukan tanpa mengubah geometri atau
@@ -170,10 +176,11 @@ untuk pipa 0,6 cm pada 1232 W ($T_v=1200$ K), $Re_v\approx5{,}1\times10^3$,
 jauh melampaui batas transisi sekitar 2300. Untuk Opsi A ($D=1{,}55$ cm,
 8,2 kW) $Re_v\approx1{,}3\times10^4$; untuk Opsi B, $Re_v\approx1{,}4\times10^4$
 (54 pipa, 9,3 kW per pipa) dan $1{,}0\times10^4$ (96 pipa, 5,2 kW per pipa). Karena @eq-dp memakai korelasi
-laminar Hagen–Poiseuille, penurunan tekanan uap dan limit kapiler
-**sesungguhnya lebih rendah** daripada prediksi; nilai limit kapiler yang
-dilaporkan bersifat **optimistis (non-konservatif)** dan perlu dikoreksi
-dengan korelasi turbulen (mis. Blasius) untuk desain akhir. Limit yang
+laminar Hagen–Poiseuille, penurunan tekanan uap **sesungguhnya lebih tinggi**
+daripada prediksi, sehingga limit kapiler menjadi **lebih rendah**; nilai
+limit kapiler yang dilaporkan bersifat **optimistis (non-konservatif)** dan
+perlu dikoreksi dengan korelasi turbulen (mis. Blasius) untuk desain akhir.
+Limit yang
 mengendalikan pada studi ini (*entrainment*), bagaimanapun, tidak
 bergantung pada asumsi laminar tersebut.
 
@@ -260,9 +267,10 @@ reflektor serta drum bertambah **91,4 kg**, sehingga massa total menjadi
 567,1 kg; massa spesifik 1,264 kg/kWth). Kasus 72 situs di antaranya:
 **613,0 kg** (+45,8 kg; +8,1%; 1,226 kg/kWth). Kasus 96 situs paling ringan:
 **596,6 kg** (+29,5 kg; +5,2%; 1,193 kg/kWth). Sistem *heat pipe* itu sendiri
-bermassa **34,6 kg** pada ketiga kasus. Jadi pada geometri heksagonal yang
-benar dengan sudu tajam, Opsi B **lebih berat** 5,2–11,5% dari Mark 1; angka
-ini adalah batas atas karena sudu pin yang dibulatkan akan memperkecil pitch.
+bermassa **34,6 kg** pada ketiga kasus. Jadi berdasarkan asumsi kelongsong
+heksagonal penuh dengan sudu tajam, Opsi B **lebih berat** 5,2–11,5% dari
+Mark 1; angka ini adalah batas atas karena sudu pin yang dibulatkan akan
+memperkecil pitch.
 
 Kenaikan massa ini adalah harga dari operasi pasif penuh. Sebagai
 perbandingan, sistem pompa Mark 1 saja memiliki massa 120 kg; penggantian
@@ -288,6 +296,17 @@ pipe* pada Mark 1, sehingga massa totalnya sekitar **572,3 kg** dengan massa
 spesifik **1,145 kg/kWth**, dan menghilangkan risiko kehilangan pendinginan
 total akibat kegagalan pompa.
 
+Perlu ditegaskan bahwa angka massa hibrida **572,3 kg** bersifat estimasi
+orde pertama yang mengasumsikan tata letak kanal/pin dimodifikasi—misalnya
+kanal khusus pembuangan panas peluruhan atau *bypass* anular di sekeliling
+*heat pipe*—bukan sekadar memasang pipa 0,6 cm ke dalam lubang pompa yang
+sudah ada tanpa rancang ulang, karena aliran Na-78K yang dipompa tidak dapat
+berbagi ruang yang sama secara literal. Perlu juga dicatat bahwa kapasitas
+**75,1 kWth** berlaku pada suhu uap 1200 K; pada suhu nominal Mark 1 (950 K),
+kapasitas pipa 0,6 cm **kurang dari 30 kWth** hingga teras memanas menuju
+1000–1200 K, sehingga peran jalur pasif ini terutama relevan pada fase
+pendinginan setelah padam ketika suhu masih tinggi.
+
 | Besaran | Mark 1 | Opsi A | Opsi B | Opsi C |
 |:--------|-------:|-------:|-------:|-------:|
 | Daya tertangani (kWth) | 500 | 500 | 500 | 75,1 |
@@ -297,15 +316,17 @@ total akibat kegagalan pompa.
 | Massa pompa/loop (kg) | 120 | – | – | – |
 | Massa total (kg) | 567,1 | 453,7 | 596,6–632,1 | 452,3 |
 | Massa spesifik (kg/kWth) | 1,134 | 0,907 | 1,193–1,264 | 6,021 |
-| Pengayaan | 55% | 63,4% (nominal)–67,1% (batas inventori) | 55–60%* | 55% |
+| Pengayaan | 55% | 63,4% (nominal)–67,1% (batas inventori)* | ~55% (perlu verifikasi neutronik akibat pelebaran pitch) | 55% |
 | Status | aktif | pasif | pasif | pasif (*derated*) |
 
 : Perbandingan opsi arsitektur ISR Mark 2. Mark 1 = 447,12 kg struktur
 (Tabel 2 Khandaq dkk., tanpa pompa) + 120 kg estimasi sistem pompa. Untuk
 Opsi B, "Massa struktur" adalah struktur reaktor yang diperbesar (blok teras,
 reflektor, dan drum) *tanpa* massa *heat pipe*; "Massa total" menambahkan
-massa *heat pipe* (34,6 kg) sehingga total = struktur + 34,6 kg. Opsi A/C
-menggantikan loop pompa sehingga hanya massa struktur yang dihitung.
+massa *heat pipe* (34,6 kg) sehingga total = struktur + 34,6 kg. Untuk Opsi A
+dan C, massa *heat pipe* (masing-masing 34,6 kg dan 5,2 kg) sudah termasuk
+dalam baris "Massa struktur"; untuk Opsi B massa *heat pipe* dipisahkan agar
+penalti pembesaran struktur terlihat.
 *Perlu verifikasi neutronik; nilai Opsi A adalah estimasi penapis dengan
 faktor atenuasi 0,85 tanpa acuan pustaka (lihat @sec-opsi-a). {#tbl-opsi}
 
@@ -326,7 +347,7 @@ suhu dinding evaporator sekitar 812,0 °C dan kondensor sekitar 797,9 °C;
 bagian adiabatik berada di antara keduanya, dekat suhu uap 810,3 °C
 (sekitar 810 °C), sehingga beda suhu total evaporator–kondensor
 $812{,}0-797{,}9\approx14{,}1$ K. Profil ISR dihitung dengan
-$T_{\mathrm{sink}}=1150$ K dan $\dot{Q}=1{,}0$ kW, dan menunjukkan
+$T_{\mathrm{sink}}=1150$ K dan $Q=1{,}0$ kW, dan menunjukkan
 penurunan yang lebih besar di kondensor—sekitar 41 K—karena fluks panas per
 satuan luas lebih tinggi dan koefisien film kondensasi yang diasumsikan
 5000 W/(m$^2$$\cdot$K).
@@ -433,9 +454,11 @@ Berdasarkan hasil di atas, rekomendasi untuk ISR Mark 2 adalah:
    [@khandaq2020]): gunakan **Opsi C
    hibrida**—pertahankan pompa Na-78K untuk daya nominal dan tambahkan 61
    *heat pipe* 0,6 cm sebagai sistem pendingin pasif cadangan. Kapasitas
-   75,1 kWth cukup untuk panas peluruhan dan memberikan waktu tambahan
-   dalam skenario kehilangan aliran; varian hibrida ini berdaya 500 kWth
-   dengan massa total sekitar 572,3 kg (1,145 kg/kWth).
+   75,1 kWth (pada 1200 K; kurang dari 30 kWth pada 950 K) cukup untuk panas
+   peluruhan dan memberikan waktu tambahan dalam skenario kehilangan aliran;
+   angka massa 572,3 kg adalah estimasi orde pertama yang mengasumsikan
+   tata letak kanal/*bypass* yang dimodifikasi, bukan penyisipan pipa ke
+   lubang pompa tanpa rancang ulang.
 3. **Untuk mempertahankan daya 500 kWth dan menurunkan massa:** **Opsi A**
    dengan kanal 1,55 cm memberikan massa terendah (453,7 kg; 0,907 kg/kWth),
    tetapi memerlukan pengayaan sekitar 63% atau perpanjangan teras. Opsi ini
