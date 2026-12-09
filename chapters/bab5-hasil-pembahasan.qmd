@@ -196,9 +196,10 @@ menjadi **1,55 cm**, dengan 1,55 cm adalah OD pipa, bukan diameter dalam
 kanal. Konvensi ini konsisten *lubang-ke-lubang*: pada kondisi awal, lubang
 pusat selebar 0,76 cm sama dengan OD kanal, sehingga selubung (*envelope*)
 pipa dianggap sudah termasuk dalam OD 1,55 cm. Dengan demikian dinding rhenium
-diasumsikan terserap ke dalam selubung pipa, berbeda dari kasus kelayakan pada
-@sec-feasibility yang menempatkan pipa 0,6 cm di dalam kanal 0,6 cm tanpa
-menghitung selubung tambahan. Berdasarkan konvensi nominal ini, perluasan
+diasumsikan terserap ke dalam selubung pipa (untuk perhitungan massa pada
+Tabel 5.5, massa rhenium awal secara konservatif tidak dikurangkan), berbeda
+dari kasus kelayakan pada @sec-feasibility yang menempatkan pipa 0,6 cm di
+dalam kanal 0,6 cm tanpa menghitung selubung tambahan. Berdasarkan konvensi nominal ini, perluasan
 kanal memakan anulus bahan bakar: fraksi bahan bakar yang tersisa **82,0%**,
 atau kehilangan **18,0%** volume bahan bakar. Dua estimasi pengayaan
 dilaporkan, dan keduanya adalah perkiraan orde pertama dengan asumsi yang
@@ -234,13 +235,15 @@ sehingga opsi ini praktis tidak layak; operasi harus mendekati 1200 K.
 ### Opsi B — Matriks *Heat Pipe* Interstitial
 
 Dengan mempertahankan kanal 0,6 cm, *heat pipe* tambahan ditempatkan pada
-kisi heksagonal yang diperlebar. Kelongsong pin berbentuk heksagonal dengan
-*flat-to-flat* $d_{\mathrm{ff}}=3{,}4$ cm [@khandaq2020], dan pada pitch sama
+kisi heksagonal yang diperlebar. Dalam rekonstruksi Penulis, kelongsong pin
+berbentuk heksagonal dengan *flat-to-flat* $d_{\mathrm{ff}}=3{,}4$ cm
+(nilai ini tidak tercantum eksplisit pada Khandaq dkk.; lihat Keterbatasan 7
+pada Bagian V.9), dan pada pitch sama
 dengan $d_{\mathrm{ff}}$ sel-selnya tersusun rapat; **rongga interstitial
 tidak ada** pada geometri awal. Opsi B karena itu hanya bekerja dengan
 memperlebar pitch. Karena pin heksagonal bersisi datar saling berhadapan,
-sudu pin (*circumradius* $=d_{\mathrm{ff}}/\sqrt3$) mengarah ke pusat
-segitiga elementer, sehingga situs dibatasi oleh sudu—bukan lingkaran
+sudut pin (*circumradius* $=d_{\mathrm{ff}}/\sqrt3$) mengarah ke pusat
+segitiga elementer, sehingga situs dibatasi oleh sudut—bukan lingkaran
 dalamnya. Jarak minimum bagi pipa berjari-jari $D/2$ dengan celah $c$ adalah
 
 $$ p = d_{\mathrm{ff}} + \sqrt3\left(\tfrac{D}{2} + c\right), \qquad c = 1\ \mathrm{mm}. $$
@@ -268,15 +271,16 @@ reflektor serta drum bertambah **91,4 kg**, sehingga massa total menjadi
 **613,0 kg** (+45,8 kg; +8,1%; 1,226 kg/kWth). Kasus 96 situs paling ringan:
 **596,6 kg** (+29,5 kg; +5,2%; 1,193 kg/kWth). Sistem *heat pipe* itu sendiri
 bermassa **34,6 kg** pada ketiga kasus. Jadi berdasarkan asumsi kelongsong
-heksagonal penuh dengan sudu tajam, Opsi B **lebih berat** 5,2–11,5% dari
-Mark 1; angka ini adalah batas atas karena sudu pin yang dibulatkan akan
+heksagonal penuh dengan sudut tajam, Opsi B **lebih berat** 5,2–11,5% dari
+Mark 1; angka ini adalah batas atas karena sudut pin yang dibulatkan akan
 memperkecil pitch.
 
 Kenaikan massa ini adalah harga dari operasi pasif penuh. Sebagai
 perbandingan, sistem pompa Mark 1 saja memiliki massa 120 kg; penggantian
 pompa dengan *heat pipe* menghemat **85,4 kg** atau **71%** massa sistem
-pendingin, tetapi penalti pelebaran kisi menghabiskan sebagian besar
-penghematan itu.
+pendingin, tetapi penalti pelebaran kisi bahkan **melampaui** penghematan
+itu: pada kasus paling ringan pun struktur bertambah sekitar 114,9 kg
+dibandingkan penghematan 85,4 kg.
 
 ### Opsi C — Penurunan Daya
 
@@ -348,9 +352,10 @@ bagian adiabatik berada di antara keduanya, dekat suhu uap 810,3 °C
 (sekitar 810 °C), sehingga beda suhu total evaporator–kondensor
 $812{,}0-797{,}9\approx14{,}1$ K. Profil ISR dihitung dengan
 $T_{\mathrm{sink}}=1150$ K dan $Q=1{,}0$ kW, dan menunjukkan
-penurunan yang lebih besar di kondensor—sekitar 41 K—karena fluks panas per
-satuan luas lebih tinggi dan koefisien film kondensasi yang diasumsikan
-5000 W/(m$^2$$\cdot$K).
+beda suhu total evaporator–kondensor yang lebih besar—sekitar 41 K
+(terutama penurunan sekitar 34 K di kondensor, dari 921 °C ke 887 °C)—karena
+fluks panas per satuan luas lebih tinggi dan koefisien film kondensasi yang
+diasumsikan 5000 W/(m$^2$$\cdot$K).
 Penurunan tajam pada awal kondensor merupakan konsekuensi diskretisasi
 peralihan dari konduksi wick ke film kondensasi; model 1D terpusat tidak
 dapat menangkap gradien aksial halus di daerah transisi.
@@ -401,10 +406,12 @@ daya, melainkan penghapusan komponen bergerak dan titik tunggal kegagalan.
 Sistem pompa (dua pompa EM, pengontrol, dan manifold) diperkirakan
 **120 kg**. Sistem *heat pipe* Opsi B sebesar **34,6 kg**, sehingga
 penghematan subsistem pendingin adalah **85,4 kg (71%)**. Namun, setelah
-memperhitungkan pembesaran teras, reflektor, dan drum, massa total Opsi B
-berubah antara **+29,5 kg** (96 situs) dan **+65,0 kg** (54 situs) dari
-Mark 1, yaitu **+5,2% hingga +11,5%**. Untuk
-Opsi A, massa total turun 113,4 kg, tetapi dengan pengayaan 63,4%.
+memperhitungkan pembesaran teras, reflektor, dan drum, perubahan massa total
+Opsi B **bergantung pada geometri rekonstruksi**: pada batas atas sudut tajam
+massa berubah antara **+29,5 kg** (96 situs) dan **+65,0 kg** (54 situs) dari
+Mark 1 (**+5,2% hingga +11,5%**), sedangkan geometri pin bulat yang lebih
+mungkin diperkirakan sekitar **−2,5% hingga +3,5%** (lihat Keterbatasan 7).
+Untuk Opsi A, massa total turun 113,4 kg, tetapi dengan pengayaan 63,4%.
 
 Dari sisi keandalan, Mark 1 memiliki dua pompa EM yang keduanya harus
 bekerja; kegagalan total aliran menyebabkan pemanasan teras dan potensi
@@ -447,7 +454,11 @@ Berdasarkan hasil di atas, rekomendasi untuk ISR Mark 2 adalah:
    (OD 1,68 cm pada 54 situs; OD 1,25 cm pada 96 situs), dengan massa total
    **598,5–636,0 kg** (1,197–1,272 kg/kWth). Angka ini hanya sedikit di atas
    ukuran margin nol (596,6–632,1 kg) dan merupakan rekomendasi desain,
-   bukan sekadar opsi. Opsi ini menghilangkan pompa dan mengganti titik
+   bukan sekadar opsi. Perlu ditegaskan bahwa angka-angka massa ini adalah
+   **batas atas untuk geometri sudut tajam**; perubahan massa Opsi B secara
+   keseluruhan bergantung pada geometri (sekitar −2,5% hingga +11,5%, lihat
+   Keterbatasan 7), sehingga pada geometri pin bulat yang lebih mungkin
+   penalti massa jauh lebih kecil. Opsi ini menghilangkan pompa dan mengganti titik
    tunggal kegagalannya dengan kegagalan tersebar; kebutuhan verifikasi
    neutronik tetap ada karena pitch dan reflektor berubah.
 2. **Untuk mempertahankan pengayaan di bawah 60%** (kriteria desain ISR
@@ -495,7 +506,7 @@ Keterbatasan utama penelitian ini adalah:
    dinding rhenium dihitung terpisah, angka Opsi A bergeser seperti pada
    sensitivitas di atas.
 7. **Geometri kisi Opsi B adalah rekonstruksi, bukan nilai eksplisit.**
-   Khandaq dkk. tidak mencantumkan pitch maupun bentuk sudu pin secara
+   Khandaq dkk. tidak mencantumkan pitch maupun bentuk sudut pin secara
    eksplisit; keduanya direkonstruksi di sini. *Pitch* $3{,}4$ cm adalah
    hasil hitung-balik: model pengisi padat (61 sel heksagonal pada pitch
    dikurangi lubang berkelongsong, ditambah dinding luar 0,1 cm) pada
@@ -504,15 +515,15 @@ Keterbatasan utama penelitian ini adalah:
    memberi sekitar 33 kg dan $p=3{,}5$ cm sekitar 70 kg. Massa kelongsong
    0,13 kg per pin juga menunjukkan selubung tipis sekitar 0,25 mm di
    sekeliling lubang 3,265 cm, bukan prisma heksagonal penuh (yang akan
-   berbobot sekitar 0,85 kg); dengan demikian sudu heksagonal kemungkinan
+   berbobot sekitar 0,85 kg); dengan demikian sudut heksagonal kemungkinan
    besar merupakan pengisi blok teras, bukan bagian dari tiap pin.
    Konsekuensinya, geometri riil lebih dekat ke *pin bulat berkelongsong
    tipis dalam blok heksagonal*, dengan celah yang dibatasi lingkaran
    sekitar 3,3 cm. Hasil Opsi B karena itu dilaporkan sebagai **rentang**:
-   batas atas (sudu tajam, $p=d_{\mathrm{ff}}+\sqrt3(D/2+c)$; +5,2% hingga
+   batas atas (sudut tajam, $p=d_{\mathrm{ff}}+\sqrt3(D/2+c)$; +5,2% hingga
    +11,5%) dan batas bawah (pin bulat, celah lingkaran; sekitar −2,5%
    hingga +3,5%). Gambar desain asli tetap diperlukan untuk memastikan
-   bentuk sudu. Jumlah situs yang dapat dipakai (54 interior, 72 tanpa sisi
+   bentuk sudut. Jumlah situs yang dapat dipakai (54 interior, 72 tanpa sisi
    perimeter, atau 96 seluruh segitiga) juga belum pasti, karena itu Opsi B
    dilaporkan sebagai rentang.
 8. **Massa bahan bakar mengimplikasikan kepadatan efektif, bukan

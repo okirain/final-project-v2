@@ -161,7 +161,7 @@ diasumsikan tetap.
 Tiga jenis wick dibandingkan:
 
 - **Arterial:** $K=10^{-7}$ m$^2$, $r_{\mathrm{eff}}=50$ $\mu$m, porositas 0,70.
-- **Annular:** $K=t^2/12$, $r_{\mathrm{eff}}=t/8\approx60$ $\mu$m.
+- **Annular:** $K=t^2/12$, dengan asumsi $r_{\mathrm{eff}}=t/8\approx60$ $\mu$m.
 - **Sinter:** $d_p=50$ $\mu$m, $\varepsilon=0{,}40$, $r_{\mathrm{eff}}=10{,}5$ $\mu$m.
 
 Matriks desain yang dievaluasi adalah:
@@ -196,16 +196,18 @@ nomor lima, yaitu pengayaan U-235 kurang dari 60% [@khandaq2020].
 
 **Opsi B — matriks interstitial.** Kanal 0,6 cm dipertahankan, dan
 *heat pipe* tambahan ditempatkan pada kisi heksagonal yang diperlebar.
-Kelongsong pin berbentuk heksagonal [@khandaq2020]; pada pitch sama dengan
-*flat-to-flat* (3,4 cm) sel-sel heksagonal tersusun rapat sehingga **tidak
-ada rongga interstitial** pada geometri awal. Opsi ini karena itu bekerja
+Dalam rekonstruksi Penulis, kelongsong pin diasumsikan berbentuk heksagonal
+dengan *flat-to-flat* 3,4 cm (pitch dan bentuk kelongsong tidak tercantum
+eksplisit pada Khandaq dkk.; lihat Keterbatasan 7 di Bab V); pada pitch sama
+dengan *flat-to-flat* (3,4 cm) sel-sel heksagonal tersusun rapat sehingga
+**tidak ada rongga interstitial** pada geometri awal. Opsi ini karena itu bekerja
 dengan memperlebar pitch, dan justru pelebaran inilah yang menimbulkan
 penalti massa. Susunan 61 pin (empat cincin, $R=4$) memiliki $6R^2=96$
 segitiga elementer; jumlah situs yang dapat dipakai bersifat ambigu—seluruh
 96 segitiga, 72 tanpa sisi pada perimeter luar, atau hanya 54 yang terletak
 sepenuhnya di dalam cincin terluar—sehingga hasil Opsi B dilaporkan sebagai
 rentang sensitivitas, bukan satu angka. Karena pin bersisi datar saling
-berhadapan, sudu pin (jari-jari luar $d_{\mathrm{ff}}/\sqrt3$) mengarah ke
+berhadapan, sudut pin (jari-jari luar $d_{\mathrm{ff}}/\sqrt3$) mengarah ke
 pusat segitiga, sehingga jarak minimum untuk pipa berjari-jari $D/2$ adalah
 $p=d_{\mathrm{ff}}+\sqrt{3}(D/2+c)$ dengan $c=1$ mm. Massa blok teras
 diskalakan dengan luas, sedangkan massa reflektor dan drum diskalakan dengan

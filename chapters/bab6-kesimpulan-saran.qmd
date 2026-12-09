@@ -43,9 +43,12 @@ dapat disimpulkan bahwa:
    heksagonal diperlebar dengan 54–96 *heat pipe*) mampu membawa 500 kWth
    secara pasif; karena kelongsong pin heksagonal bersisi datar saling
    berhadapan pada pitch awal, tidak ada rongga interstitial dan Opsi B
-   bekerja dengan memperlebar pitch sehingga sudu pin membatasi situs.
-   Massa totalnya **596,6–632,1 kg** (1,193–1,264 kg/kWth), yaitu
-   **+5,2% hingga +11,5% lebih berat** dari Mark 1. Opsi C (61 pipa 0,6 cm)
+   bekerja dengan memperlebar pitch sehingga sudut pin membatasi situs.
+   Perubahan massanya bergantung pada geometri hasil rekonstruksi: sekitar
+   **−2,5% hingga +11,5%** dari Mark 1. Untuk kasus batas atas sudut tajam,
+   massa totalnya **596,6–632,1 kg** (1,193–1,264 kg/kWth), yaitu
+   **+5,2% hingga +11,5% lebih berat** dari Mark 1, sedangkan geometri pin
+   bulat yang lebih mungkin diperkirakan sekitar −2,5% hingga +3,5%. Opsi C (61 pipa 0,6 cm)
    yang diturunkan dayanya hanya menangani 75,1 kWth (massa total 452,3 kg;
    6,021 kg/kWth), tetapi cukup untuk panas peluruhan dan cocok sebagai
    sistem cadangan hibrida; varian hibridanya berdaya 500 kWth dengan massa
@@ -59,7 +62,9 @@ dapat disimpulkan bahwa:
    Opsi B bermassa 34,6 kg,
    sehingga menghemat **85,4 kg (71%)** massa subsistem pendingin. Setelah
    memperhitungkan pembesaran teras, reflektor, dan drum, massa total Opsi B
-   berubah antara +29,5 kg dan +65,0 kg dari Mark 1 (lihat butir 3). Pompa,
+   berubah bergantung pada geometri: pada batas atas sudut tajam sebesar
+   +29,5 kg hingga +65,0 kg, sedangkan geometri pin bulat yang lebih mungkin
+   berkisar sekitar −2,5% hingga +3,5% (lihat butir 3). Pompa,
    pengontrol, dan manifold yang menjadi titik tunggal kegagalan memang
    dihilangkan, tetapi pada ukuran margin nol setiap pipa beroperasi tepat
    pada limit *entrainment*-nya, sehingga satu kegagalan pipa sudah
@@ -73,10 +78,11 @@ dapat disimpulkan bahwa:
 5. **Rekomendasi utama** adalah Opsi B dengan ukuran redundansi $N-2$ untuk
    operasi pasif penuh 500 kWth pada suhu mendekati 1200 K, atau Opsi C
    hibrida apabila batas pengayaan 60% dipertahankan. Ukuran margin nol
-   (+5,2% hingga +11,5% massa dari Mark 1) tidak dianjurkan karena satu
-   kegagalan pipa sudah melampaui limit; memperbesar pipa agar $n-2$ pipa
-   masih membawa 500 kWth menaikkan massa hanya sedikit (598,5–636,0 kg;
-   1,197–1,272 kg/kWth) dan menjadi rekomendasi desain. Opsi A hanya layak
+   (batas atas +5,2% hingga +11,5% massa dari Mark 1, bergantung geometri
+   seperti pada butir 3) tidak dianjurkan karena satu kegagalan pipa sudah
+   melampaui limit; memperbesar pipa agar $n-2$ pipa masih membawa 500 kWth
+   menaikkan massa hanya sedikit (598,5–636,0 kg; 1,197–1,272 kg/kWth, batas
+   atas sudut tajam) dan menjadi rekomendasi desain. Opsi A hanya layak
    jika pengayaan dapat dinaikkan atau teras diperpanjang.
 
 ## Saran

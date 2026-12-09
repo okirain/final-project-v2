@@ -41,10 +41,13 @@ channel enlargement to 1.55 cm (18% fuel loss), a 54–96 pipe interstitial
 matrix of 1.23–1.65 cm pipes capable of 500 kWth, and down-rating to 75.1 kWth
 (with a hybrid variant that retains the pump as a backup system). The matrix
 option removes the 120 kg pumped system and saves 85.4 kg (71%) of
-cooling-system mass; after core enlargement the total mass increases by
-29.5–65.0 kg (+5.2% to +11.5%) relative to Mark 1. At the zero-margin size,
+cooling-system mass; the net mass change after core enlargement is strongly
+geometry-dependent, ranging from about −2.5% to +11.5% relative to Mark 1
+under the reconstructed pin/cladding geometry. The +5.2% to +11.5% range
+(29.5–65.0 kg added) is the sharp-corner upper bound. At the zero-margin size,
 $N-2$ redundancy is met only if the pipes are enlarged to carry $500/(n-2)$ kW,
-giving the recommended 598.5–636.0 kg (+5.5% to +12.1%).
+giving 598.5–636.0 kg (+5.5% to +12.1%), again the sharp-corner upper-bound
+estimate.
 
 **Keywords:** heat pipe, space reactor, ISR, sodium, passive cooling
 

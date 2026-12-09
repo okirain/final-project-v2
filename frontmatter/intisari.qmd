@@ -43,11 +43,13 @@ matriks 54–96 *heat pipe* interstitial berdiameter 1,23–1,65 cm yang mampu
 membawa 500 kWth, dan penurunan daya menjadi 75,1 kWth (dengan varian hibrida
 yang mempertahankan pompa sebagai sistem cadangan). Opsi matriks
 menghilangkan sistem pompa 120 kg dan menghemat 85,4 kg (71%) massa subsistem
-pendingin; setelah pembesaran teras, massa totalnya naik 29,5–65,0 kg
-(+5,2% hingga +11,5%) dari Mark 1. Pada ukuran margin nol, redundansi $N-2$
-baru terpenuhi bila pipa diperbesar untuk membawa $500/(n-2)$ kW, sehingga
-konfigurasi yang direkomendasikan bermassa 598,5–636,0 kg (+5,5% hingga
-+12,1%).
+pendingin; perubahan massa total setelah pembesaran teras sangat bergantung
+pada geometri, yaitu sekitar −2,5% hingga +11,5% dari Mark 1 pada geometri
+pin/kelongsong hasil rekonstruksi. Rentang +5,2% hingga +11,5% (tambahan
+29,5–65,0 kg) adalah batas atas untuk kasus sudut tajam. Pada ukuran margin
+nol, redundansi $N-2$ baru terpenuhi bila pipa diperbesar untuk membawa
+$500/(n-2)$ kW, sehingga konfigurasi 598,5–636,0 kg (+5,5% hingga +12,1%)
+juga merupakan estimasi batas atas kasus sudut tajam.
 
 **Kata kunci:** *heat pipe*, reaktor luar angkasa, ISR, natrium, pendinginan
 pasif
